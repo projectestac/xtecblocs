@@ -2,3 +2,7 @@
 	path = html/wp-content/plugins/xtec-ldap-login
 	url = https://github.com/projectestac/wordpress-xtec-ldap-login.git
 	branch = master
+[submodule "html/wp-content/plugins/wordpress-importer"]
+	path = html/wp-content/plugins/wordpress-importer
+	url = https://github.com/projectestac/wordpress-importer.git
+	branch = upstream
