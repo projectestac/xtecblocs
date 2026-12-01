@@ -18,3 +18,7 @@
 	path = html/wp-content/plugins/blogger-importer
 	url = https://github.com/projectestac/wordpress-blogger-importer.git
 	branch = master
+[submodule "html/wp-content/plugins/tinymce-advanced"]
+	path = html/wp-content/plugins/tinymce-advanced
+	url = https://github.com/projectestac/wordpress-tinymce-advanced.git
+	branch = master
