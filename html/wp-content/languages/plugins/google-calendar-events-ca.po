@@ -1,0 +1,1379 @@
+# Translation of Plugins - Simple Calendar &#8211; Google Calendar, Events, &amp; ICS Feeds - Stable (latest release) in Catalan
+# This file is distributed under the same license as the Plugins - Simple Calendar &#8211; Google Calendar, Events, &amp; ICS Feeds - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-07-30 06:51:45+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: ca\n"
+"Project-Id-Version: Plugins - Simple Calendar &#8211; Google Calendar, Events, &amp; ICS Feeds - Stable (latest release)\n"
+
+#: includes/calendars/admin/default-calendar-admin.php:318
+msgid "For events spanning multiple days, you can display them on each day of the event, only on the first day of the event, or on all days of the event, but only up to the current day. Third option applies to list views only."
+msgstr "Per a esdeveniments que abasten diversos dies, els podeu mostrar cada dia de l’esdeveniment, només el primer dia de l’esdeveniment o tots els dies de l’esdeveniment, però només fins al dia actual. La tercera opció només s'aplica a les vistes de llista."
+
+#: includes/admin/metaboxes/settings.php:985
+msgid "Checking this box will use the spacing contained in the separator field above. Otherwise one space on each side of the separator will be used instead."
+msgstr "Marcant aquesta casella s'usarà l'espai contingut en el camp separador de sobre. Si no, s'usarà un espai a cada costat del separador."
+
+#: includes/admin/metaboxes/settings.php:971
+msgid "Preserve Separator Spacing"
+msgstr "Conserva l’espai entre separadors"
+
+#: includes/admin/pages/system-status.php:388
+msgid "Cannot connect to MySQL database."
+msgstr "No es pot connectar a la base de dades MySQL."
+
+#: includes/functions/admin.php:1153
+msgid "Display private calendar events"
+msgstr "Mostra els events privats"
+
+#: includes/functions/admin.php:1133
+msgid "Display color coded events"
+msgstr "Mostra els events de color"
+
+#: includes/functions/admin.php:1165
+msgid "Priority email support"
+msgstr "Correu prioritari de suport"
+
+#: includes/functions/admin.php:1145
+msgid "Event titles & start times in grid"
+msgstr "Títols dels events i les hores de començament a la graella"
+
+#: includes/functions/admin.php:1174
+msgid "Upgrade to Premium Now"
+msgstr "Actualitzeu a Premium Ara"
+
+#: includes/functions/admin.php:1157
+msgid "Show attendees & RSVP status"
+msgstr "Mostra l'estat dels assistents i del RSVP"
+
+#: includes/functions/admin.php:1149
+msgid "Limit event display times"
+msgstr "Limiteu les hores de visualització dels esdeveniments"
+
+#: includes/functions/admin.php:1141
+msgid "Fast view switching"
+msgstr "Canvi ràpid de vista"
+
+#: includes/functions/admin.php:1129
+msgid "Some of the features included with our premium add-ons"
+msgstr "Algunes de les funcions incloses amb els nostres complements premium"
+
+#: includes/functions/admin.php:1137
+msgid "Show week & day views"
+msgstr "Mostra la vista per setmanes i dies"
+
+#: includes/functions/admin.php:1161
+msgid "Display attachments"
+msgstr "Mostra els adjunts"
+
+#: includes/admin/meta-boxes.php:102
+msgid "Looking for more?"
+msgstr "Busqueu més?"
+
+#: includes/admin/metaboxes/settings.php:860
+msgid "Warning"
+msgstr "Avís"
+
+#: includes/admin/metaboxes/settings.php:862
+msgid "Setting this to <code>Event source default</code> can at times cause unexpected results. Please test thoroughly."
+msgstr "Establint això a <code>Event source default</code> a vegades pot causar resultats inesperats. Proveu a fons si us plau."
+
+#: includes/admin/metaboxes/settings.php:868
+msgid "See details."
+msgstr "Mostra els detalls."
+
+#: includes/admin/pages/system-status.php:375
+msgid "WordPress.org recommends upgrading to PHP 7 or higher for better security."
+msgstr "WordPress.org recomana actualitzar a PHP 7 or posterior per una millor seguretat."
+
+#: includes/admin/pages/system-status.php:377
+msgid "Read more."
+msgstr "Llegeix més"
+
+#: includes/admin/pages/system-status.php:528
+msgid "No version found."
+msgstr "No s'ha trobat la versió."
+
+#: includes/admin/metaboxes/settings.php:723
+#: includes/calendars/views/default-calendar-list.php:778
+msgid "There are no upcoming events."
+msgstr "No hi ha events pròximament."
+
+#: includes/admin/metaboxes/settings.php:759
+msgid "Powered By"
+msgstr "Creat per"
+
+#: includes/admin/ajax.php:371
+msgid "An error has occurred, please try again."
+msgstr "S'ha produït un error, torneu a provar-ho de nou."
+
+#: includes/admin/metaboxes/settings.php:704
+msgid "Yes (hide navigation arrows)"
+msgstr "Sí (amaga les fletxes de navegació)"
+
+#: includes/calendars/admin/default-calendar-admin.php:407
+msgid "This setting will modify the day number background for any days that have events on them."
+msgstr "Aquesta opció modificarà el fons del dia del mes pels dies que tenen events."
+
+#: includes/calendars/admin/default-calendar-admin.php:383
+msgid "This option will set the background color for today's date. It will change the day number background and the border around the current day."
+msgstr "Aquesta opció establirà el color del fons del dia d'avui. Canviarà el fons del dia del mes i el costat al voltant del dia d'avui."
+
+#: includes/functions/admin.php:1104
+msgid "Just take me the add-ons"
+msgstr "Només he de portar-me els complements"
+
+#: includes/functions/admin.php:1070
+msgid "Enter your name and email and we'll send you a coupon code for <strong>20% off</strong> all Pro Add-on purchases."
+msgstr "Introduïu el vostre nom i el vostre correu electrònic i us enviarem un codi de cupó per a <strong> 20% de descompte </strong> totes les compres Pro Add-on."
+
+#: includes/admin/pages/advanced.php:90
+msgid "If ticked, this option will prevent all front end stylesheets to load. This also includes all add-on stylesheets."
+msgstr "Si està marcada, aquesta opció evitarà que es carreguin tots els fulls d’estil de la portada. Això també inclou tots els fulls d’estils addicionals."
+
+#: includes/functions/admin.php:1101
+msgid "No spam. Unsubscribe anytime."
+msgstr "Sense correu brossa. Cancel·leu la subscripció en qualsevol moment."
+
+#: includes/admin/metaboxes/settings.php:375
+msgid "Weeks"
+msgstr "setmanes"
+
+#: includes/admin/metaboxes/settings.php:398
+msgid "Months"
+msgstr "mesos"
+
+#: includes/admin/metaboxes/settings.php:421
+msgid "Years"
+msgstr "anys"
+
+#: includes/admin/metaboxes/settings.php:353
+msgid "Days"
+msgstr "dies"
+
+#: includes/calendars/admin/default-calendar-admin.php:325
+msgid "No, display only on first day of event"
+msgstr "No, mostra només el primer dia de l'esdeveniment"
+
+#: includes/calendars/admin/default-calendar-admin.php:324
+msgid "Yes, display on all days of event"
+msgstr "Sí, mostra a tots els dies de l'esdeveniment"
+
+#: includes/admin/pages/advanced.php:89
+msgid "Disable CSS"
+msgstr "Deshabilita CSS"
+
+#: includes/calendars/admin/default-calendar-admin.php:326
+msgid "No, display on all days of event up to current day (list view only)"
+msgstr "No, mostra a tots els dies de l'esdeveniment fins a la data actual (només a la visualització de llista)"
+
+#: includes/admin/pages/advanced.php:53
+msgid "Manage front end assets that handle the calendars appearance."
+msgstr "Gestioneu els actius del frontal que gestionen l'aparença dels calendaris."
+
+#: includes/admin/pages/advanced.php:50
+msgid "Styles"
+msgstr "Estils"
+
+#: includes/admin/metaboxes/settings.php:729
+msgid "Event Formatting"
+msgstr "Format dels esdeveniments"
+
+#: includes/admin/metaboxes/settings.php:739
+msgid "How to preserve line breaks and paragraphs in the event template builder."
+msgstr "Com preservar els salts de línia i els paràgrafs en el generador de plantilla d'esdeveniments."
+
+#: includes/admin/metaboxes/settings.php:746
+msgid "Preserve line breaks, auto paragraphs (default)"
+msgstr "Conserva els salts de línia, paràgrafs automàtics (per defecte)"
+
+#: includes/admin/metaboxes/settings.php:747
+msgid "No line breaks, auto paragraphs"
+msgstr "No hi ha salts de línia, paràgrafs automàtics"
+
+#: includes/admin/metaboxes/settings.php:748
+msgid "No line breaks, no auto paragraphs"
+msgstr "No hi ha salts de línia, no hi ha paràgrafs automàtics"
+
+#. translators: %s: URL to the Simple Calendar website
+#: includes/abstracts/calendar.php:1099
+msgid "Powered by <a href=\"%s\" target=\"_blank\">Simple Calendar</a>"
+msgstr "Creat per <a href=\"%s\" target=\"_blank\">Simple Calendar</a>"
+
+#: includes/events/event-builder.php:922
+msgctxt "human date event builder code modifier"
+msgid "from now"
+msgstr "des d'ara"
+
+#: includes/events/event-builder.php:920
+msgctxt "human date event builder code modifier"
+msgid "ago"
+msgstr "fa"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: google-calendar-events.php includes/admin/pages/connect/layout.php:22
+#: includes/admin/pages/connect/steps/welcome.php:44
+#: includes/admin/views/page-add-ons.php:27
+#: includes/admin/views/page-misc-settings.php:44
+#: includes/widgets/calendar.php:49
+msgid "Simple Calendar"
+msgstr "Simple Calendar"
+
+#: includes/widgets/calendar.php:152
+msgid "Calendar:"
+msgstr "Calendari:"
+
+#: includes/widgets/calendar.php:158
+msgid "No calendars found."
+msgstr "No s'ha trobat cap calendari"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: google-calendar-events.php
+msgid "https://simplecalendar.io"
+msgstr "https://simplecalendar.io"
+
+#: includes/post-types.php:267
+msgid "Search Calendar"
+msgstr "Cerca calendaris"
+
+#: includes/post-types.php:268
+msgid "Calendars not found"
+msgstr "Calendaris no trobats"
+
+#: includes/post-types.php:269
+msgid "Calendars not found in Trash"
+msgstr "Calendaris no trobats a la paperera"
+
+#: includes/widgets/calendar.php:51
+msgid "Display a calendar of events from one of your calendar feeds."
+msgstr "Mostra un calendari d'esdeveniments d'un dels teus canals."
+
+#: includes/post-types.php:256
+msgctxt "Post Type Singular Name"
+msgid "Calendar"
+msgstr "Calendari"
+
+#: includes/post-types.php:259
+msgid "Parent Calendar:"
+msgstr "Calendari pare:"
+
+#: includes/post-types.php:255
+msgctxt "Post Type General Name"
+msgid "Calendars"
+msgstr "Calendaris"
+
+#: includes/post-types.php:260
+msgid "All Calendars"
+msgstr "Tots els calendaris"
+
+#: includes/post-types.php:263
+msgid "New Calendar"
+msgstr "Calendari nou"
+
+#: includes/calendars/views/default-calendar-grid.php:200
+#: includes/calendars/views/default-calendar-list.php:201
+#: includes/post-types.php:264
+msgid "Edit Calendar"
+msgstr "Edita el calendari"
+
+#: includes/post-types.php:265
+msgid "Update Calendar"
+msgstr "Actualitza el calendari"
+
+#: includes/post-types.php:266
+msgid "View Calendar"
+msgstr "Mostra el calendari"
+
+#: includes/post-types.php:134
+msgid "Separate categories with commas"
+msgstr "Separeu les categories amb comes"
+
+#: includes/post-types.php:135
+msgid "Add or remove categories"
+msgstr "Afegeix o esborra categories"
+
+#: includes/post-types.php:137
+msgid "Popular Categories"
+msgstr "Categories populars"
+
+#: includes/post-types.php:138
+msgid "Search Categories"
+msgstr "Busca categories"
+
+#: includes/post-types.php:133
+msgid "View Category"
+msgstr "Mostra la categoria"
+
+#: includes/post-types.php:132
+msgid "Update Category"
+msgstr "Actualitzar Categoria"
+
+#: includes/post-types.php:129
+msgid "New Category"
+msgstr "Categoria nova"
+
+#: includes/post-types.php:130
+msgid "Add New Category"
+msgstr "Afegeix una categoria nova"
+
+#: includes/post-types.php:131
+msgid "Edit Category"
+msgstr "Edita la categoria"
+
+#: includes/post-types.php:128
+msgid "Parent Category:"
+msgstr "Categoria Principal:"
+
+#: includes/post-types.php:127
+msgid "Parent Category"
+msgstr "Categoria Principal"
+
+#: includes/post-types.php:126
+msgid "All Categories"
+msgstr "Totes les categories"
+
+#: includes/post-types.php:89
+msgid "Calendar Types"
+msgstr "Tipus de calendaris"
+
+#: includes/post-types.php:92
+msgid "All Calendar Types"
+msgstr "Tots els tipus de calendaris"
+
+#: includes/post-types.php:95
+msgid "New Calendar Type"
+msgstr "Tipus de calendari nou"
+
+#: includes/post-types.php:96
+msgid "Add New Calendar Type"
+msgstr "Afegeix un tipus de calendari nou"
+
+#: includes/post-types.php:97
+msgid "Edit Calendar Type"
+msgstr "Edita el tipus de calendari"
+
+#: includes/post-types.php:98
+msgid "Update Calendar Type"
+msgstr "Actualitza el tipus de calendari"
+
+#: includes/post-types.php:99
+msgid "View Calendar Type"
+msgstr "Visualitza el tipus de calendari"
+
+#: includes/post-types.php:93
+msgid "Parent Calendar Type"
+msgstr "Tipus de Calendari principal"
+
+#: includes/post-types.php:94
+msgid "Parent Calendar Type:"
+msgstr "Tipus de Calendari principal:"
+
+#: includes/post-types.php:100
+msgid "Separate calendar types with commas"
+msgstr "Separeu els tipus de calendaris per comes"
+
+#: includes/post-types.php:101
+msgid "Add or remove calendar types"
+msgstr "Afegiu o elimineu tipus de calendaris"
+
+#: includes/post-types.php:103
+msgid "Popular calendar types"
+msgstr "TIpus més populars de calendaris"
+
+#: includes/post-types.php:104
+msgid "Search Calendar Types"
+msgstr "Cerca tipus de calendaris"
+
+#: includes/post-types.php:123 includes/post-types.php:125
+#: includes/post-types.php:159
+msgid "Categories"
+msgstr "Categories"
+
+#: includes/post-types.php:71 includes/post-types.php:105
+#: includes/post-types.php:139
+msgid "Not Found"
+msgstr "No s'ha trobat"
+
+#: includes/post-types.php:55
+msgid "Events Source Types"
+msgstr "Tipus d'origens d'esdeveniments"
+
+#: includes/post-types.php:56 includes/post-types.php:57
+msgid "Events Source Type"
+msgstr "Tipus d'origens d'esdeveniments"
+
+#: includes/post-types.php:58
+msgid "All Events Source Types"
+msgstr "Tots els tipus d'origens d'esdeveniments"
+
+#: includes/post-types.php:59
+msgid "Parent Events Source Type"
+msgstr "Tipus d'origen d'esdeveniment principal"
+
+#: includes/post-types.php:60
+msgid "Parent Events Source Type:"
+msgstr "Tipus d'origen d'esdeveniment principal:"
+
+#: includes/post-types.php:63
+msgid "Edit Events Source Type"
+msgstr "Editeu un tipus d'origen d'esdeveniment"
+
+#: includes/post-types.php:64
+msgid "Update Events Source Type"
+msgstr "Actualitzeu un tipus d'origen d'esdeveniment"
+
+#: includes/post-types.php:61
+msgid "New Events Source Type"
+msgstr "Tipus nou d'origen d'esdeveniment"
+
+#: includes/post-types.php:62
+msgid "Add New Events Source Type"
+msgstr "Afegeix un tipus nou d'origen d'esdeveniment"
+
+#: includes/functions/shared.php:554
+msgid "See more details"
+msgstr "Més detalls"
+
+#: includes/post-types.php:70
+msgid "Search Events Source Types"
+msgstr "Cerqueu els tipus d’origen dels esdeveniments"
+
+#: includes/functions/admin.php:1108
+msgid "Thank you!"
+msgstr "Moltes Gràcies!"
+
+#: includes/functions/admin.php:1081
+msgid "Your Email"
+msgstr "El teu email"
+
+#: includes/functions/admin.php:1089
+msgid "First Name"
+msgstr "Nom"
+
+#: includes/feeds/admin/grouped-calendars-admin.php:178
+msgid "There are no calendar categories yet."
+msgstr "Encara no hi ha categories de calendaris"
+
+#: includes/feeds/grouped-calendars.php:46 includes/objects.php:48
+msgid "Grouped Calendar"
+msgstr "Calendari agrupat"
+
+#: includes/feeds/admin/grouped-calendars-admin.php:144
+#: includes/feeds/admin/grouped-calendars-admin.php:169
+msgid "No results found."
+msgstr "No s'ha trobat cap resultat"
+
+#: includes/feeds/admin/grouped-calendars-admin.php:110
+msgid "Choose from which calendar feeds you want to get events from. Choose them individually or select all those belonging to calendar feed categories."
+msgstr "Esculliu de quin calendari voleu agafar els esdeveniments. Trieu individualment o seleccionant el que pertanyi a la seva categoria."
+
+#: includes/calendars/views/default-calendar-grid.php:522
+#: includes/post-types.php:311 includes/post-types.php:330
+msgid "Event"
+msgstr "Esdeveniment"
+
+#: includes/feeds/admin/google-admin.php:206
+msgid "Calendar ID"
+msgstr "ID del calendari"
+
+#: includes/events/event-builder.php:311
+msgid "No end time"
+msgstr "No hi ha hora de finalització"
+
+#. translators: Someone replied with 'yes' to a rsvp request.
+#: includes/events/event-builder.php:1152
+msgid "Attending"
+msgstr "Assistir"
+
+#. translators: Someone replied with 'no' to a rsvp request.
+#: includes/events/event-builder.php:1155
+msgid "Not attending"
+msgstr "No assistir"
+
+#: includes/calendars/views/default-calendar-grid.php:214
+#: includes/calendars/views/default-calendar-grid.php:217
+msgid "Previous Month"
+msgstr "Mes anterior"
+
+#. translators: Someone did not send yet a rsvp confirmation to join an event.
+#: includes/events/event-builder.php:1161
+msgid "Response pending"
+msgstr "Resposta pendent"
+
+#: includes/feeds/admin/google-admin.php:89
+msgid "To read events from your public Google Calendars you'll need create a Google API key and save it here."
+msgstr "Per poder llegir els esdeveniments d'un calendari públic de Google, cal que creeu una Google API key i que la deseu aquí."
+
+#: includes/feeds/admin/google-admin.php:221
+#: includes/feeds/admin/ics-feed-admin.php:207
+msgid "Type in keywords if you only want display events that match these terms. You can use basic boolean search operators too."
+msgstr "Introduïu paraules claus si només voleu mostrar esdeveniments concrets. Podeu utilitzar operadors booleans de cerca."
+
+#: includes/feeds/admin/google-admin.php:231
+#: includes/feeds/admin/ics-feed-admin.php:217
+msgid "Recurring Events"
+msgstr "Esdeveniments recurrents"
+
+#: includes/feeds/admin/google-admin.php:232
+#: includes/feeds/admin/ics-feed-admin.php:218
+msgid "Events that are programmed to repeat themselves periodically."
+msgstr "Esdeveniments que es repeteixen periòdicament"
+
+#. translators: 1: start date, 2: end date
+#: includes/calendars/views/default-calendar-list.php:545
+msgid "Nothing from %1$s to %2$s."
+msgstr "Res per mostrar entre el %1$s i el %2$s."
+
+#: includes/events/event-builder.php:1129
+msgctxt "No one yet rsvp to attend the event."
+msgid "No one yet"
+msgstr "Encara no n'hi ha cap"
+
+#: includes/feeds/admin/google-admin.php:211
+msgid "Enter a valid Google Calendar ID from a public calendar"
+msgstr "Entreu un identificador d'un calendari de Google vàlid."
+
+#: includes/feeds/admin/google-admin.php:225
+#: includes/feeds/admin/ics-feed-admin.php:211
+msgid "Filter events to display by search terms..."
+msgstr "Esdeveniments filtrats per les paraules següents..."
+
+#: includes/feeds/admin/google-admin.php:243
+#: includes/feeds/admin/ics-feed-admin.php:230
+msgid "Maximum Events"
+msgstr "Nombre màxim d'esdeveniments"
+
+#: includes/feeds/admin/google-admin.php:244
+msgid "Google Calendar only allows to query for a maximum amount of 2500 events from a calendar each time."
+msgstr "Google Calendar només permet consultar un màxim de 2500 esdeveniments d'un calendari cada vegada."
+
+#: includes/feeds/admin/google-admin.php:260
+msgid "Google Calendar Settings"
+msgstr "Configuració de Google Calendar"
+
+#. translators: %s: URL to Simple Calendar settings page
+#: includes/feeds/admin/google-admin.php:384
+msgid "Your Google Calendar events will not show up until you <a href=\"%s\">create and save a Google API key</a>."
+msgstr "Els vostres esdeveniments de Google Calendar no es mostraran fins que no <a href=\"%s\">creeu i deseu una clau a Google API</a>."
+
+#: includes/feeds/admin/google-admin.php:419 includes/feeds/google.php:465
+msgid "While trying to retrieve events, Google returned an error:"
+msgstr "En tractar de recuperar esdeveniments, Google retorna un error:"
+
+#: includes/feeds/admin/google-admin.php:423 includes/feeds/google.php:468
+msgid "Please ensure that both your Google Calendar ID and API Key are valid and that the Google Calendar you want to display is public."
+msgstr "Assegureu-vos que tant la l'ID de Google Calendar com la clau API són vàlids i que el calendari de Google a mostrar és públic."
+
+#: includes/feeds/admin/grouped-calendars-admin.php:86
+msgid "Get Calendars From"
+msgstr "Obtingueu calendaris de"
+
+#: includes/feeds/admin/grouped-calendars-admin.php:82
+msgid "Grouped Calendar Settings"
+msgstr "Configuració del Calendari agrupat"
+
+#: includes/feeds/admin/grouped-calendars-admin.php:103
+msgid "Manual selection"
+msgstr "Selecció manual"
+
+#: includes/feeds/admin/google-admin.php:235
+#: includes/feeds/admin/ics-feed-admin.php:221
+msgid "Only show first occurrence"
+msgstr "Només mostra la primera aparició"
+
+#: includes/feeds/admin/google-admin.php:207
+msgid "Visit your Google Calendar account, copy your public calendar ID, then paste it here."
+msgstr "Obriu el calendari de Google amb el vostre compte, copieu l'identificador públic (ID) i enganxaeu-lo aquí."
+
+#: includes/feeds/admin/google-admin.php:234
+#: includes/feeds/admin/ics-feed-admin.php:220
+msgid "Show all"
+msgstr "Mostra tot(s)"
+
+#: includes/calendars/views/default-calendar-grid.php:259
+#: includes/calendars/views/default-calendar-grid.php:262
+msgid "Next Month"
+msgstr "Mes següent"
+
+#: includes/feeds/admin/grouped-calendars-admin.php:108
+#: includes/frontend/sc-event-single.php:643 includes/post-types.php:124
+msgid "Category"
+msgstr "Categoria"
+
+#: includes/calendars/admin/default-calendar-admin.php:392
+msgid "Days with Events"
+msgstr "Dies amb esdeveniments"
+
+#: includes/calendars/default-calendar.php:127
+msgid "Default"
+msgstr "Per defecte"
+
+#: includes/calendars/admin/default-calendar-admin.php:364
+msgid "Dark"
+msgstr "Fosc"
+
+#: includes/calendars/admin/default-calendar-admin.php:350
+msgid "Theme"
+msgstr "Tema"
+
+#: includes/calendars/admin/default-calendar-admin.php:363
+msgid "Light"
+msgstr "Clar"
+
+#: includes/calendars/admin/default-calendar-admin.php:118
+msgid "Trim Event Titles"
+msgstr "Retalla els títols dels esdeveniments"
+
+#: includes/calendars/admin/default-calendar-admin.php:142
+msgid "Shorten event titles in calendar grid to a specified length in characters."
+msgstr "Escurça els títols dels esdeveniments de la graella fins a la longitud especificada en caràcters."
+
+#: includes/calendars/admin/default-calendar-admin.php:259
+msgid "Limit Visible Events"
+msgstr "Limita els esdeveniments visibles"
+
+#: includes/calendars/admin/default-calendar-admin.php:286
+msgid "Limit the number of initial visible events on each day to a set maximum."
+msgstr "Limita el nombre d'esdeveniments visibles inicials de cada dia a un màxim establert."
+
+#: includes/calendars/admin/default-calendar-admin.php:300
+msgid "Expand Multi-day Events"
+msgstr "Estén els esdeveniments de més d'un dia"
+
+#: includes/calendars/admin/default-calendar-admin.php:361
+msgid "Choose a calendar theme to match your site theme."
+msgstr "Tria un tema del calendari que cassi amb el tema del lloc."
+
+#: includes/calendars/admin/default-calendar-admin.php:249
+msgid "Make an events list more compact by grouping together events from different days in a single list."
+msgstr "Feu la llista dels esdeveniments més compacta mitjançant l'agrupació d'esdeveniments de diferents dies en una sola llista."
+
+#: includes/calendars/admin/default-calendar-admin.php:208
+msgid "Month(s)"
+msgstr "Mes(os)"
+
+#: includes/calendars/admin/default-calendar-admin.php:230
+msgid "You can use this to hide the month header for this calendar."
+msgstr "Podeu fer servir això per amagar el mes a la capçalera d'aquest calendari."
+
+#: includes/calendars/admin/default-calendar-admin.php:204
+msgid "Range of events to show on each calendar page."
+msgstr "Rang d'esdeveniments a mostrar a cada pàgina de calendari."
+
+#: includes/calendars/admin/default-calendar-admin.php:211
+msgid "Event(s)"
+msgstr "Esdeveniment(s)"
+
+#: includes/calendars/admin/default-calendar-admin.php:218
+msgid "Hide Header"
+msgstr "Amaga la capçalera"
+
+#: includes/calendars/admin/default-calendar-admin.php:237
+msgid "Compact List"
+msgstr "Llista compacta"
+
+#: includes/calendars/admin/default-calendar-admin.php:181
+msgid "Span"
+msgstr "Span"
+
+#: includes/calendars/admin/default-calendar-admin.php:85
+msgid "Default Calendar"
+msgstr "Calendari per defecte"
+
+#: includes/calendars/admin/default-calendar-admin.php:90
+msgid "Event Bubbles"
+msgstr "Bombolles d'esdeveniments"
+
+#: includes/calendars/admin/default-calendar-admin.php:103
+msgid "Open event bubbles in calendar grid by clicking or hovering on event titles. On mobile devices it will always default to tapping."
+msgstr "Obre les bombolles d'esdeveniment de la graella fent clic o passant per sobre dels títols dels esdeveniments. En els dispositius mòbils sempre serà fent clic."
+
+#: includes/calendars/admin/default-calendar-admin.php:110
+msgid "Click"
+msgstr "En fer clic"
+
+#: includes/calendars/admin/default-calendar-admin.php:111
+msgid "Hover"
+msgstr "En passar el ratolí"
+
+#: includes/admin/assets.php:179 includes/admin/updater.php:392
+msgid "Error"
+msgstr "Error"
+
+#: includes/admin/pages/connect/partials/render-connect-fields.php:79
+#: includes/admin/pages/connect/partials/render-connect-fields.php:80
+#: includes/admin/post-types.php:451
+msgid "Copy"
+msgstr "Còpia"
+
+#: includes/admin/post-types.php:406 includes/admin/post-types.php:502
+msgid "Clear cache"
+msgstr "Buida la memòria cau"
+
+#: includes/admin/post-types.php:331
+msgid "Clone"
+msgstr "Clona"
+
+#: includes/admin/pages/system-status.php:580
+msgid "IP Address"
+msgstr "Adreça IP"
+
+#: includes/admin/pages/system-status.php:585
+msgid "Browser"
+msgstr "Navegador"
+
+#: includes/admin/metaboxes/settings.php:198 includes/admin/post-types.php:80
+#: includes/post-types.php:90 includes/post-types.php:91
+msgid "Calendar Type"
+msgstr "Tipus de calendari"
+
+#: includes/admin/post-types.php:79
+msgid "Events Source"
+msgstr "Origen dels esdeveniments"
+
+#: includes/admin/pages/system-status.php:571
+msgid "Platform:"
+msgstr "Platforma:"
+
+#: includes/admin/post-types.php:81
+msgid "Shortcode"
+msgstr "Codi de substitució"
+
+#: includes/admin/pages/system-status.php:569
+msgid "User Agent:"
+msgstr "User Agent:"
+
+#: includes/admin/pages/system-status.php:567
+msgid "Version:"
+msgstr "Versió:"
+
+#: includes/admin/pages/system-status.php:479
+msgid "MySQL Version"
+msgstr "Versió de MySQL"
+
+#: includes/admin/pages/system-status.php:565
+msgid "Name:"
+msgstr "Nom:"
+
+#: includes/admin/pages/system-status.php:485
+msgid "Server Timezone"
+msgstr "Fus horari del servidor"
+
+#. translators: %s: server timezone name
+#: includes/admin/pages/system-status.php:403
+msgid "Server default timezone is %s - it should be UTC"
+msgstr "El fus horari del servidor per defecte és is %s - hauria de ser UTC"
+
+#: includes/admin/pages/system-status.php:468
+msgid "Web Server"
+msgstr "Servidor web"
+
+#: includes/admin/pages/system-status.php:292
+msgid "Parent Theme"
+msgstr "Tema pare"
+
+#: includes/admin/pages/system-status.php:473
+msgid "PHP Version"
+msgstr "Versió del PHP"
+
+#: includes/admin/pages/system-status.php:280
+msgid "Theme Information"
+msgstr "Informació del tema"
+
+#: includes/admin/pages/system-status.php:286
+msgid "Child Theme"
+msgstr "Tema fill"
+
+#: includes/admin/pages/system-status.php:255
+#: includes/admin/pages/system-status.php:269
+#: includes/admin/pages/system-status.php:346
+msgid "Author"
+msgstr "Autor"
+
+#. translators: %s: available theme version number
+#. translators: %s: available plugin version number
+#: includes/admin/pages/system-status.php:246
+#: includes/admin/pages/system-status.php:336
+msgid "%s is available"
+msgstr "%s disponible"
+
+#: includes/admin/pages/system-status.php:253
+#: includes/admin/pages/system-status.php:267
+msgid "Name"
+msgstr "Nom i cognoms"
+
+#: includes/admin/pages/system-status.php:191
+msgid "Multisite"
+msgstr "Multilloc"
+
+#: includes/admin/pages/system-status.php:197
+msgid "Permalinks"
+msgstr "Enllaços permanents"
+
+#: includes/admin/pages/system-status.php:181
+msgid "Locale"
+msgstr "Configuració regional"
+
+#: includes/admin/pages/system-status.php:176
+#: includes/admin/pages/system-status.php:257
+#: includes/admin/pages/system-status.php:271
+#: includes/admin/pages/system-status.php:348
+msgid "Version"
+msgstr "Versió"
+
+#: includes/admin/pages/system-status.php:161
+msgid "Site Name"
+msgstr "Nom del lloc web"
+
+#: includes/admin/pages/system-status.php:166
+msgid "Home URL"
+msgstr "URL d'inici"
+
+#: includes/admin/pages/system-status.php:171
+msgid "Site URL"
+msgstr "URL del web"
+
+#: includes/admin/pages/system-status.php:110
+msgid "Client Information"
+msgstr "Informació del client"
+
+#: includes/admin/pages/system-status.php:127
+#: includes/admin/pages/system-status.php:193
+#: includes/admin/pages/system-status.php:288
+#: includes/admin/pages/system-status.php:421
+#: includes/admin/pages/system-status.php:441
+#: includes/admin/pages/system-status.php:521
+#: includes/admin/pages/system-status.php:535
+#: includes/admin/pages/system-status.php:542
+msgid "No"
+msgstr "No"
+
+#: includes/admin/pages/system-status.php:98
+msgid "Active Theme"
+msgstr "Tema actiu"
+
+#: includes/admin/pages/system-status.php:106
+msgid "Server Environment"
+msgstr "Entorn del servidor"
+
+#: includes/admin/pages/feeds.php:42
+msgid "Event Sources"
+msgstr "Orígens dels esdeveniments"
+
+#: includes/admin/pages/system-status.php:94
+msgid "WordPress Installation"
+msgstr "Instal·lació de WordPress"
+
+#: includes/admin/pages/system-status.php:102
+msgid "Active Plugins"
+msgstr "Extensions actives"
+
+#: includes/admin/pages/calendars.php:152
+msgid "Attach Calendars"
+msgstr "Adjunta calendaris"
+
+#: includes/admin/pages/calendars.php:153
+msgid "You can choose on which content types to add the ability to attach calendars."
+msgstr "Podeu triar a quin tipus de contingut afegir la capacitat d'adjuntar calendaris."
+
+#: includes/admin/pages/system-status.php:81
+msgid "Download System Report"
+msgstr "Descarrega l'informe del sistema"
+
+#: includes/admin/metaboxes/settings.php:1121
+msgid "Cache"
+msgstr "Memòria cau"
+
+#: includes/admin/pages/advanced.php:64
+msgid "Installation"
+msgstr "Instaŀlació"
+
+#: includes/admin/metaboxes/settings.php:1110
+msgid "Some calendars may use this setting to display the start of the week. It is recommended to keep the site default setting."
+msgstr "Alguns calendaris poden utilitzar aquesta opció per mostrar l'inici de la setmana. Es recomana mantenir la configuració per defecte del lloc."
+
+#: includes/admin/metaboxes/settings.php:1134
+msgctxt "Cache maximum interval"
+msgid "Refresh Interval"
+msgstr "Interval d'actualització"
+
+#: includes/admin/metaboxes/settings.php:1164
+#: includes/calendars/admin/default-calendar-admin.php:210
+msgid "Day(s)"
+msgstr "Dia(es)"
+
+#: includes/admin/metaboxes/settings.php:1169
+#: includes/calendars/admin/default-calendar-admin.php:209
+msgid "Week(s)"
+msgstr "Setmana(es)"
+
+#: includes/admin/metaboxes/settings.php:1154
+msgid "Minute(s)"
+msgstr "Minut(s)"
+
+#: includes/admin/metaboxes/settings.php:1159
+msgid "Hour(s)"
+msgstr "Hora(es)"
+
+#: includes/admin/pages/advanced.php:119
+msgid "Delete settings"
+msgstr "Esborra els paràmetres"
+
+#: includes/admin/pages/calendars.php:77
+#: includes/admin/views/page-misc-settings.php:18
+msgid "General"
+msgstr "General"
+
+#: includes/admin/metaboxes/settings.php:613
+msgid "Miscellaneous"
+msgstr "Miscel·lània"
+
+#: includes/admin/metaboxes/settings.php:711
+msgid "No Events Message"
+msgstr "Missatge de \"no hi ha esdeveniments\""
+
+#: includes/admin/metaboxes/settings.php:798
+msgid "Date and Time"
+msgstr "Dia i hora"
+
+#: includes/admin/metaboxes/settings.php:470
+msgid "Earliest Event"
+msgstr "Primer esdeveniment"
+
+#: includes/admin/metaboxes/settings.php:533
+msgid "Latest Event"
+msgstr "Darrer esdeveniment"
+
+#: includes/admin/metaboxes/settings.php:689
+msgid "Static Calendar"
+msgstr "Calendari estàtic"
+
+#: includes/admin/metaboxes/settings.php:699
+msgid "Remove the navigation arrows and fix the calendar view to its initial state."
+msgstr "Elimina les fletxes de navegació i fixa la visualització del calendari al seu estat inicial."
+
+#: includes/admin/metaboxes/settings.php:718
+msgid "Some calendars may display a message when no events are found. You can change the default message here."
+msgstr "Alguns calendaris poden mostrar un missatge quan no es troba cap esdeveniment. Podeu canviar el missatge per defecte aquí."
+
+#: includes/admin/metaboxes/settings.php:855
+msgid "Using a different timezone may alter the date and time display of your calendar events. We recommended using the site default timezone."
+msgstr "Si feu servir un fus horari diferent es pot alterar la visualització de la data i l'hora dels esdeveniments del calendari. Es recomana mantenir el fus horari per defecte calendari."
+
+#: includes/admin/metaboxes/settings.php:504
+msgid "Day(s) before start date"
+msgstr "Dia(es) abans de la data d'inici"
+
+#: includes/admin/metaboxes/settings.php:561
+msgid "Day end of start date"
+msgstr "Al final del dia de la data d'inici"
+
+#: includes/admin/metaboxes/settings.php:510
+msgid "Week(s) before start date"
+msgstr "Setmana(es) abans de la data d'inici"
+
+#: includes/admin/metaboxes/settings.php:573
+msgid "Weeks(s) after start date"
+msgstr "Setmana(es) després de la data d'inici"
+
+#: includes/admin/metaboxes/settings.php:579
+msgid "Month(s) after start date"
+msgstr "Mes(os) després de la data d'inici"
+
+#: includes/admin/metaboxes/settings.php:498
+msgid "Same as start date"
+msgstr "El mateix que la data d'inici"
+
+#: includes/admin/metaboxes/settings.php:462
+msgid "The calendar default opening date. It will automatically adapt based on the chosen calendar type."
+msgstr "La data d'obertura predeterminada del calendari. S'adaptarà automàticament basant-se en el tipus de calendari seleccionat."
+
+#: includes/admin/metaboxes/settings.php:522
+msgid "Year(s) before start date"
+msgstr "Any(s) abans de la data d'inici"
+
+#: includes/admin/metaboxes/settings.php:585
+msgid "Year(s) after start date"
+msgstr "Any(s) després de la data d'inici"
+
+#: includes/admin/metaboxes/settings.php:525
+msgid "Set the date for the earliest possible event to show in calendar. There will not be events before this date."
+msgstr "Fixeu la data per al primer esdeveniment que s'ha de mostrar al calendari. No hi haurà esdeveniments abans d'aquesta data."
+
+#: includes/admin/metaboxes/settings.php:588
+msgid "Set the date for the latest possible event to show on calendar. There will not be events after this date."
+msgstr "Fixeu la data per al darrer esdeveniment que s'ha de mostrar al calendari. No hi haurà esdeveniments després d'aquesta data."
+
+#: includes/admin/metaboxes/settings.php:907
+msgid "This option sets how calendars display event dates. It is recommended to keep your site default setting."
+msgstr "Aquesta opció estableix com el calendari mostra les dates dels esdeveniments. Es recomana l'opció per defecte del lloc."
+
+#: includes/admin/metaboxes/settings.php:1029
+msgid "This option sets how calendars display event times. It is recommended to keep your site default setting."
+msgstr "Aquesta opció estableix com el calendari mostra l'hora dels esdeveniments. Es recomana l'opció per defecte del lloc."
+
+#: includes/admin/metaboxes/settings.php:963
+msgid "Used to divide date and time when both are shown."
+msgstr "Es fa servir per separar la data de l'hora quan les dues es mostren alhora."
+
+#. translators: %s: link to PHP date format documentation
+#: includes/admin/metaboxes/settings.php:1058
+msgid "Enter a time format using %s values."
+msgstr "Introduïu un format d'hora utilitzant els valors de %s."
+
+#: includes/admin/metaboxes/settings.php:846
+#: includes/admin/metaboxes/settings.php:898
+#: includes/admin/metaboxes/settings.php:1020
+#: includes/admin/metaboxes/settings.php:1095
+msgctxt "Use a custom setting"
+msgid "Custom"
+msgstr "Personalitzada"
+
+#: includes/admin/metaboxes/settings.php:904
+#: includes/admin/metaboxes/settings.php:1026
+msgid "Custom (PHP format)"
+msgstr "Personalitzada (format PHP)"
+
+#: includes/admin/metaboxes/settings.php:516
+msgid "Month(s) before start date"
+msgstr "Mes(os) després de la data d'inici"
+
+#: includes/admin/metaboxes/settings.php:567
+msgid "Day(s) after start date"
+msgstr "Dia(es) abans d'avui"
+
+#: includes/admin/metaboxes/settings.php:450
+msgid "Specific date"
+msgstr "Data concreta"
+
+#: includes/admin/metaboxes/settings.php:1072
+msgid "Week Starts On"
+msgstr "La setmana comença el"
+
+#: includes/admin/metaboxes/settings.php:428
+msgid "This year"
+msgstr "Aquest any"
+
+#: includes/admin/metaboxes/settings.php:405
+msgid "This month"
+msgstr "Aquest mes"
+
+#: includes/admin/metaboxes/settings.php:366
+msgid "Day(s) before today"
+msgstr "Dia(es) abans d'avui"
+
+#: includes/admin/metaboxes/settings.php:373
+msgid "Day(s) after today"
+msgstr "Dia(es) després d'avui"
+
+#: includes/admin/metaboxes/settings.php:382
+msgid "This week"
+msgstr "Aquesta setmana"
+
+#: includes/admin/metaboxes/settings.php:389
+msgid "Week(s) before current"
+msgstr "Setmana(es) abans de l'actual"
+
+#: includes/admin/metaboxes/settings.php:396
+msgid "Week(s) after current"
+msgstr "Setmana(es) després de l'actual"
+
+#: includes/admin/metaboxes/settings.php:412
+msgid "Month(s) before current"
+msgstr "Mes(os) abans de l'actual"
+
+#: includes/admin/metaboxes/settings.php:419
+msgid "Month(s) after current"
+msgstr "Mes(os) després de l'actual"
+
+#: includes/admin/metaboxes/settings.php:434
+msgid "Year(s) before current"
+msgstr "Any(s) abans de l'actual"
+
+#: includes/admin/metaboxes/settings.php:441
+msgid "Year(s) after current"
+msgstr "Any(s) després de l'actual"
+
+#: includes/admin/metaboxes/settings.php:443
+msgid "Other"
+msgstr "Altres"
+
+#: includes/admin/metaboxes/settings.php:359
+msgid "Now"
+msgstr "Ara"
+
+#: includes/admin/metaboxes/settings.php:320
+msgid "Calendar Start"
+msgstr "Inici del calendari"
+
+#: includes/admin/metaboxes/settings.php:314
+msgid "Event Settings"
+msgstr "Configuració d'esdeveniments"
+
+#: includes/admin/metaboxes/settings.php:356
+#: includes/calendars/admin/default-calendar-admin.php:371
+msgid "Today"
+msgstr "Avui"
+
+#: includes/admin/metaboxes/settings.php:256
+msgid "Appearance"
+msgstr "Aparença"
+
+#: includes/admin/metaboxes/settings.php:267
+#: includes/admin/pages/advanced.php:33
+msgid "Advanced"
+msgstr "Avançades"
+
+#: includes/admin/metaboxes/settings.php:220
+msgid "View to display"
+msgstr "Tipus de visualització"
+
+#: includes/admin/metaboxes/settings.php:250 includes/post-types.php:310
+msgid "Events"
+msgstr "Esdeveniments"
+
+#: includes/admin/metaboxes/settings.php:200
+msgid "Calendar to use"
+msgstr "Calendari a fer servir"
+
+#: includes/admin/metaboxes/settings.php:217
+msgid "View"
+msgstr "Visualitza"
+
+#: includes/admin/metaboxes/attach-calendar.php:59
+msgid "After Content"
+msgstr "Després del contingut"
+
+#: includes/admin/metaboxes/attach-calendar.php:60
+msgid "Before Content"
+msgstr "Abans del contingut"
+
+#: includes/post-types.php:258 includes/post-types.php:287
+#: includes/widgets/calendar.php:128
+msgid "Calendar"
+msgstr "Calendari"
+
+#: includes/admin/meta-boxes.php:90
+msgid "Calendar Settings"
+msgstr "Configuració del calendari"
+
+#: includes/admin/metaboxes/settings.php:169
+msgid "Event Source"
+msgstr "Origen dels esdeveniments"
+
+#: includes/admin/meta-boxes.php:124
+msgid "Calendar Shortcode"
+msgstr "Codi curt del calendari"
+
+#: includes/admin/metaboxes/settings.php:172
+msgctxt "From which calendar source to load events from"
+msgid "Get events from"
+msgstr "Obté esdeveniments de"
+
+#: includes/admin/meta-boxes.php:145
+msgid "Attach Calendar"
+msgstr "Adjunta un calendari"
+
+#: includes/admin/pages/connect/partials/helpful-links.php:47
+msgid "Support"
+msgstr "Suport"
+
+#: includes/admin/menus.php:214 includes/admin/pages/calendars.php:43
+#: includes/post-types.php:257
+msgid "Calendars"
+msgstr "Calendaris"
+
+#: includes/admin/menus.php:165 includes/admin/menus.php:166
+#: includes/admin/menus.php:241 includes/admin/pages/add-ons.php:31
+msgid "Add-ons"
+msgstr "Complements"
+
+#: includes/admin/menus.php:177 includes/admin/menus.php:178
+#: includes/admin/views/page-tools.php:12
+msgid "Tools"
+msgstr "Eines"
+
+#: includes/admin/menus.php:153 includes/admin/menus.php:154
+msgid "Settings"
+msgstr "Configuració"
+
+#: includes/admin/fields/license.php:151
+msgid "(active)"
+msgstr "(actiu)"
+
+#: includes/admin/fields/license.php:140
+msgid "Activate"
+msgstr "Activa"
+
+#: includes/admin/fields/datetime-format.php:307
+msgid "Hours"
+msgstr "Hores"
+
+#: includes/admin/fields/datetime-format.php:339
+msgid "Minutes"
+msgstr "Minuts"
+
+#: includes/admin/fields/license.php:125
+msgid "Deactivate"
+msgstr "Desactiva"
+
+#: includes/admin/fields/datetime-format.php:249
+msgid "Month"
+msgstr "Mes"
+
+#: includes/admin/fields/datetime-format.php:281
+msgid "Year"
+msgstr "Any"
+
+#: includes/admin/fields/datetime-format.php:223
+msgid "Day"
+msgstr "Dia"
+
+#: includes/admin/fields/datetime-format.php:197
+msgid "Weekday"
+msgstr "Dia laborable"
+
+#. translators: %s: error details
+#: includes/admin/ajax.php:246 includes/admin/ajax.php:277
+#: includes/admin/ajax.php:283 includes/admin/ajax.php:387
+#: includes/admin/ajax.php:394
+msgid "An error occurred: %s"
+msgstr "S'ha produït un error: %s"
+
+#. translators: %s: error message
+#: includes/admin/ajax.php:327
+msgid "There was an error processing your request: %s"
+msgstr "S'ha produït un error processant la vostra petició: %s"
+
+#: includes/admin/ajax.php:346
+msgid "License key is invalid."
+msgstr "La clau de llicència no és vàlida"
+
+#: includes/admin/fields/datetime-format.php:95
+#: includes/admin/metaboxes/settings.php:913
+#: includes/admin/metaboxes/settings.php:942
+#: includes/admin/metaboxes/settings.php:1035
+#: includes/admin/metaboxes/settings.php:1064
+msgid "Preview"
+msgstr "Previsualitza"
+
+#: includes/post-types.php:262
+msgid "Add New"
+msgstr "Afegeix"
+
+#: includes/calendars/default-calendar.php:129
+#: includes/calendars/views/default-calendar-grid.php:98
+msgid "Grid"
+msgstr "Graella"
+
+#: includes/calendars/default-calendar.php:130
+#: includes/calendars/views/default-calendar-list.php:116
+msgid "List"
+msgstr "Llista"
+
+#: includes/feeds/admin/google-admin.php:113 includes/functions/admin.php:278
+msgid "Google API Key"
+msgstr "Clau de l'API de Google"
+
+#: includes/admin/metaboxes/settings.php:950
+msgid "Separator"
+msgstr "Separador"
+
+#: includes/admin/metaboxes/sc-event-details.php:73
+#: includes/admin/post-types.php:156
+msgid "Location"
+msgstr "Ubicació"
+
+#: includes/frontend/sc-event-single.php:533
+msgid "Description"
+msgstr "Descripció"
+
+#: includes/feeds/admin/google-admin.php:220
+#: includes/feeds/admin/ics-feed-admin.php:206
+msgid "Search Query"
+msgstr "Consulta de cerca"
+
+#: includes/admin/fields/checkbox.php:91
+#: includes/admin/pages/system-status.php:129
+#: includes/admin/pages/system-status.php:132
+#: includes/admin/pages/system-status.php:193
+#: includes/admin/pages/system-status.php:288
+#: includes/admin/pages/system-status.php:418
+#: includes/admin/pages/system-status.php:438
+#: includes/admin/pages/system-status.php:493
+#: includes/admin/pages/system-status.php:520
+#: includes/admin/pages/system-status.php:535
+#: includes/admin/pages/system-status.php:541
+msgid "Yes"
+msgstr "Sí"
+
+#: includes/admin/metaboxes/settings.php:874
+msgid "Date Format"
+msgstr "Format de la data"
+
+#: includes/admin/metaboxes/settings.php:996
+msgid "Time Format"
+msgstr "Format de l'hora"
+
+#: includes/widgets/calendar.php:140
+msgid "Title:"
+msgstr "Títol:"
+
+#: includes/feeds/google.php:119 includes/functions/admin.php:272
+#: includes/objects.php:47
+msgid "Google Calendar"
+msgstr "Calendari de Google"
+
+#: includes/admin/pages/connect/partials/helpful-links.php:33
+msgid "Documentation"
+msgstr "Documentació"
+
+#: includes/admin/metaboxes/settings.php:828
+#: includes/admin/metaboxes/settings.php:892
+#: includes/admin/metaboxes/settings.php:1014
+#: includes/admin/metaboxes/settings.php:1090
+msgctxt "Use this site default setting"
+msgid "Site default"
+msgstr "Per defecte del lloc"
+
+#: includes/admin/metaboxes/settings.php:804
+#: includes/admin/pages/system-status.php:186
+msgid "Timezone"
+msgstr "Zona horària"
+
+#: includes/admin/post-types.php:337
+msgid "Clear Cache"
+msgstr "Buida la memòria cau"
+
+#: includes/calendars/views/default-calendar-list.php:240
+#: includes/calendars/views/default-calendar-list.php:243
+msgid "Next"
+msgstr "Següent"
+
+#: includes/calendars/views/default-calendar-list.php:215
+#: includes/calendars/views/default-calendar-list.php:218
+msgid "Previous"
+msgstr "Anterior"
+
+#: includes/admin/post-types.php:530 includes/admin/post-types.php:550
+msgid "Add Calendar"
+msgstr "Afegeix calendari"
+
+#: includes/admin/post-types.php:565
+msgid "Insert Calendar"
+msgstr "Insereix calendari"
+
+#: includes/admin/post-types.php:551
+msgid "Add a calendar to your post."
+msgstr "Afegeix un calendari a la teva entrada"
+
+#: includes/admin/post-types.php:570
+msgid "Could not find any calendars to add to this post."
+msgstr "o s'ha pogut trobar cap calendari per afegir a aquest missatge."

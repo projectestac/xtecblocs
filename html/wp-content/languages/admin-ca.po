@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.1.x - Development - Administration package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-08-18 20:51:43+0000\n"
+"PO-Revision-Date: 2026-08-25 20:24:24+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -105,7 +105,7 @@ msgstr "Nombre d'enllaços a permetre en un comentari abans de requerir moderaci
 
 #: wp-admin/options-connectors.php:31
 msgid "The Connectors screen requires JavaScript. Please enable JavaScript in your browser settings to manage your connectors."
-msgstr "La pantalla de connectors necessita el JavaScript. Habiliteu el JavaScript a la configuració del navegador per gestionar els connectors."
+msgstr "La pantalla de connectors necessita el JavaScript. Habiliteu el JavaScript a la configuració del navegador per a gestionar els connectors."
 
 #: wp-admin/includes/template.php:1423 wp-admin/includes/template.php:1430
 msgid "Show or hide panel"
@@ -167,7 +167,7 @@ msgstr "0 elements"
 
 #: wp-admin/font-library.php:32
 msgid "The Fonts screen requires JavaScript. Please enable JavaScript in your browser settings to install and manage fonts."
-msgstr "La pantalla de tipus de lletra necessita el JavaScript. Habiliteu el JavaScript a la configuració del navegador per instal·lar i gestionar els tipus de lletra."
+msgstr "La pantalla de tipus de lletra necessita el JavaScript. Habiliteu el JavaScript a la configuració del navegador per a instal·lar i gestionar els tipus de lletra."
 
 #. translators: Option in the parent comment dropdown, meaning the comment has
 #. no parent.
@@ -832,7 +832,7 @@ msgstr "<a href=\"https://developer.wordpress.org/advanced-administration/server
 msgid "https://developer.wordpress.org/advanced-administration/server/wordpress-in-directory/"
 msgstr "https://developer.wordpress.org/advanced-administration/server/wordpress-in-directory/"
 
-#: wp-admin/includes/ms.php:1216 wp-admin/network/site-new.php:32
+#: wp-admin/includes/ms.php:1217 wp-admin/network/site-new.php:32
 #: wp-admin/network/sites.php:44
 msgid "<a href=\"https://developer.wordpress.org/advanced-administration/multisite/admin/#network-admin-sites-screen\">Documentation on Site Management</a>"
 msgstr "<a href=\"https://developer.wordpress.org/advanced-administration/multisite/admin/#network-admin-sites-screen\">Documentació sobre la gestió del lloc</a>"
@@ -4743,7 +4743,7 @@ msgstr "Aconsegueix ajuda per a resoldre aquest problema."
 
 #: wp-admin/includes/class-wp-site-health.php:1259
 msgid "Learn more about what WordPress requires to run."
-msgstr "Apreneu més sobre què necessita el WordPress per funcionar."
+msgstr "Més informació sobre què necessita el WordPress per a funcionar."
 
 #. translators: Localized version of WordPress requirements if one exists.
 #: wp-admin/includes/class-wp-site-health.php:1258
@@ -5074,7 +5074,7 @@ msgid "Great job!"
 msgstr "Bona feina!"
 
 #: wp-admin/about.php:53 wp-admin/contribute.php:31 wp-admin/credits.php:34
-#: wp-admin/freedoms.php:37 wp-admin/includes/ms.php:1178
+#: wp-admin/freedoms.php:37 wp-admin/includes/ms.php:1179
 #: wp-admin/nav-menus.php:813 wp-admin/options-privacy.php:171
 #: wp-admin/privacy-policy-guide.php:44 wp-admin/privacy.php:31
 #: wp-admin/site-health.php:141
@@ -5411,7 +5411,7 @@ msgstr "Teniu temes en espera per a ser actualitzats"
 
 #: wp-admin/includes/class-wp-site-health.php:509
 msgid "Themes add your site&#8217;s look and feel. It&#8217;s important to keep them up to date, to stay consistent with your brand and keep your site secure."
-msgstr "Els temes afegeixen aspecte al lloc. És important mantenir-los al dia, per seguir coherent amb la vostra marca i mantenir el lloc segur."
+msgstr "Els temes afegeixen aspecte al lloc. És important mantenir-los al dia, per a seguir coherent amb la vostra marca i mantenir el lloc segur."
 
 #: wp-admin/includes/class-wp-site-health.php:501
 msgid "Your themes are all up to date"
@@ -6226,7 +6226,7 @@ msgstr "La tercera llibertat"
 
 #: wp-admin/freedoms.php:66
 msgid "To study how the program works and change it to make it do what you wish."
-msgstr "Per estudiar com funciona el programa i canviar-lo per a fer amb ell el que vulgueu."
+msgstr "Per a estudiar com funciona el programa i canviar-lo per a fer amb ell el que vulgueu."
 
 #: wp-admin/freedoms.php:65
 msgid "The 2nd Freedom"
@@ -7317,24 +7317,24 @@ msgstr "Instal·lacions actives:"
 msgid "Plugin Installation"
 msgstr "Instal·lació de l'extensió"
 
-#: wp-admin/includes/ms.php:1203
+#: wp-admin/includes/ms.php:1204
 msgid "<strong>Settings</strong> &mdash; This page shows a list of all settings associated with this site. Some are created by WordPress and others are created by plugins you activate. Note that some fields are grayed out and say Serialized Data. You cannot modify these values due to the way the setting is stored in the database."
 msgstr "<strong>Configuració</strong> &mdash; Aquesta pàgina mostra una llista de tots els paràmetres associats a aquest lloc web. Alguns són creats pel WordPress i altres per les extensions que activeu. Fixeu-vos que alguns camps estan en gris i hi diu dades serialitzades. Aquests valors no es poden modificar per la forma en què les dades estan emmagatzemades a la base de dades."
 
 #. translators: %s: URL to Network Themes screen.
-#: wp-admin/includes/ms.php:1200
+#: wp-admin/includes/ms.php:1201
 msgid "<strong>Themes</strong> &mdash; This area shows themes that are not already enabled across the network. Enabling a theme in this menu makes it accessible to this site. It does not activate the theme, but allows it to show in the site&#8217;s Appearance menu. To enable a theme for the entire network, see the <a href=\"%s\">Network Themes</a> screen."
 msgstr "<strong>Themes</strong> &mdash; Aquesta àrea mostra els temes que no estan activats encara a tota la xarxa. En activar un tema en aquest menú, els fa accessibles en aquest lloc web. Això no activa el tema, però permet mostrar-lo al menú Aparença del lloc web. Per a activar un tema a la xarxa sencera, mireu la pantalla <a href=\"%s\">temes de la xarxa</a>."
 
-#: wp-admin/includes/ms.php:1197
+#: wp-admin/includes/ms.php:1198
 msgid "<strong>Users</strong> &mdash; This displays the users associated with this site. You can also change their role, reset their password, or remove them from the site. Removing the user from the site does not remove the user from the network."
 msgstr "<strong>Usuaris</strong> &mdash; Aquests mostra els usuaris associats a aquest lloc web. Podeu canviar el seu rol, reiniciar la seva contrasenya, o suprimir-los del lloc web. En suprimir un usuari d'un lloc web no se suprimeix l'usuari de la xarxa."
 
-#: wp-admin/includes/ms.php:1196
+#: wp-admin/includes/ms.php:1197
 msgid "<strong>Info</strong> &mdash; The site URL is rarely edited as this can cause the site to not work properly. The Registered date and Last Updated date are displayed. Network admins can mark a site as archived, spam, deleted and mature, to remove from public listings or disable."
 msgstr "<strong>Informació</strong> &mdash; L'URL del lloc web rarament s'edita, ja que pot provocar que no funcioni correctament. La data de registre i la data del darrer canvi es mostren. Els administradors de la xarxa poden marcar el lloc web com a arxivat, brossa, suprimit o madur, per a suprimir del llistat públic o desactivar."
 
-#: wp-admin/includes/ms.php:1195
+#: wp-admin/includes/ms.php:1196
 msgid "The menu is for editing information specific to individual sites, particularly if the admin area of a site is unavailable."
 msgstr "El menú és per a editar informació específica de llocs individuals, especialment si l'àrea d'administració d'un lloc no està disponible."
 
@@ -7857,25 +7857,13 @@ msgstr "Això reemplaçarà el contingut actual de l'editor amb la darrera versi
 msgid "Close media attachment panel"
 msgstr "Tanca el tauler dels adjunts"
 
-#: wp-admin/includes/ms.php:1112
+#: wp-admin/includes/ms.php:1113
 msgid "Info"
 msgstr "Informació"
 
 #: wp-admin/includes/meta-boxes.php:1083
 msgid "Need help? Use the Help tab above the screen title."
 msgstr "Necessiteu ajuda? Useu la pestanya ajuda a la part superior del títol de la pantalla."
-
-#: wp-admin/includes/menu.php:384 wp-admin/my-sites.php:17
-#: wp-admin/network/index.php:17 wp-admin/network/settings.php:17
-#: wp-admin/network/site-info.php:32 wp-admin/network/site-settings.php:32
-#: wp-admin/network/site-themes.php:57 wp-admin/network/site-users.php:50
-#: wp-admin/network/sites.php:14 wp-admin/network/sites.php:162
-#: wp-admin/network/upgrade.php:44 wp-admin/network/user-new.php:37
-#: wp-admin/network/users.php:14 wp-admin/network/users.php:24
-#: wp-admin/network/users.php:51 wp-admin/network/users.php:66
-#: wp-admin/network/users.php:189
-msgid "Sorry, you are not allowed to access this page."
-msgstr "No teniu permisos per a accedir a aquesta pàgina."
 
 #: wp-admin/includes/file.php:52
 msgid "Embed Footer Template"
@@ -8690,15 +8678,15 @@ msgstr "Avís"
 msgid "Warning:"
 msgstr "Avís:"
 
-#: wp-admin/includes/ms.php:1037
+#: wp-admin/includes/ms.php:1038
 msgid "Once you hit &#8220;Confirm Deletion&#8221;, these users will be permanently removed."
 msgstr "Quan feu clic sobre «Confirmeu la supressió», aquests usuaris se suprimiran permanentment."
 
-#: wp-admin/includes/ms.php:1035
+#: wp-admin/includes/ms.php:1036
 msgid "Once you hit &#8220;Confirm Deletion&#8221;, the user will be permanently removed."
 msgstr "Quan feu clic sobre «Confirmeu la supressió», l'usuari se suprimirà permanentment."
 
-#: wp-admin/includes/ms.php:1020
+#: wp-admin/includes/ms.php:1021
 msgid "User has no sites or content and will be deleted."
 msgstr "L'usuari no té llocs web o contingut i serà suprimit."
 
@@ -9782,7 +9770,7 @@ msgstr "Edita la visibilitat"
 msgid "Edit status"
 msgstr "Edita l'estat"
 
-#: wp-admin/includes/ms.php:1217 wp-admin/network/index.php:57
+#: wp-admin/includes/ms.php:1218 wp-admin/network/index.php:57
 #: wp-admin/network/site-new.php:33 wp-admin/network/sites.php:45
 #: wp-admin/network/user-new.php:30 wp-admin/network/users.php:298
 msgid "<a href=\"https://wordpress.org/support/forum/multisite/\">Support forums</a>"
@@ -9874,7 +9862,7 @@ msgstr "El tema actiu es mostra destacat com a primer tema."
 
 #: wp-admin/themes.php:135
 msgid "Click Customize for the active theme or Live Preview for any other theme to see a live preview."
-msgstr "Feu clic a Personalitza per al tema actiu o Previsualització per veure com quedaria qualsevol altre tema."
+msgstr "Feu clic a Personalitza per al tema actiu o Previsualització per a veure com quedaria qualsevol altre tema."
 
 #: wp-admin/themes.php:134
 msgid "Hover or tap to see Activate and Live Preview buttons."
@@ -10754,7 +10742,7 @@ msgstr "Seleccioneu un menú que voleu editar:"
 #. translators: %s: URL to Upgrade Network screen.
 #: wp-admin/includes/ms.php:695
 msgid "Thank you for updating! Please visit the <a href=\"%s\">Upgrade Network</a> page to update all your sites."
-msgstr "Gràcies per actualitzar! Visiteu la pàgina <a href=\"%s\">Actualitza la xarxa</a> per actualitzar tots els llocs web."
+msgstr "Gràcies per a actualitzar! Visiteu la pàgina <a href=\"%s\">Actualitza la xarxa</a> per a actualitzar tots els llocs web."
 
 #: wp-admin/setup-config.php:509
 msgid "All right, sparky! You&#8217;ve made it through this part of the installation. WordPress can now communicate with your database. If you are ready, time now to&hellip;"
@@ -11417,7 +11405,7 @@ msgstr "Heu intentat accedir al tauler de \"%1$s\", però actualment no teniu pr
 
 #: wp-admin/includes/ms.php:316
 msgid "MB (Leave blank for network default)"
-msgstr "MB (deixeu en blanc per aplicar el valor per defecte de la xarxa)"
+msgstr "MB (deixeu en blanc per a aplicar el valor per defecte de la xarxa)"
 
 #. translators: New admin email address notification email subject. %s: Site
 #. title.
@@ -12101,7 +12089,7 @@ msgstr "<strong>Arrossega i deixa anar</strong> - Per a reordenar les caixes, ar
 
 #: wp-admin/index.php:62
 msgid "You can use the following controls to arrange your Dashboard screen to suit your workflow. This is true on most other administration screens as well."
-msgstr "Podeu fer servir els següents controls per organitzar la pantalla del tauler i ajustar-la al vostre flux de treball. Això també és cert per a la majoria de pantalles d'administració."
+msgstr "Podeu fer servir els següents controls per a organitzar la pantalla del tauler i ajustar-la al vostre flux de treball. Això també és cert per a la majoria de pantalles d'administració."
 
 #: wp-admin/index.php:51
 msgid "The left-hand navigation menu provides links to all of the WordPress administration screens, with submenu items displayed on hover. You can minimize this menu to a narrow icon strip by clicking on the Collapse Menu arrow at the bottom."
@@ -12126,7 +12114,7 @@ msgstr "Extensions %s"
 msgid "All Users"
 msgstr "Tots els usuaris"
 
-#: wp-admin/includes/ms.php:1041 wp-admin/users.php:476
+#: wp-admin/includes/ms.php:1042 wp-admin/users.php:476
 msgid "Confirm Deletion"
 msgstr "Confirmeu la supressió"
 
@@ -12217,7 +12205,7 @@ msgstr "S'han desat les opcions."
 #: wp-admin/export.php:58 wp-admin/import.php:31
 #: wp-admin/includes/class-custom-background.php:109
 #: wp-admin/includes/class-custom-image-header.php:144
-#: wp-admin/includes/ms.php:1215 wp-admin/index.php:131
+#: wp-admin/includes/ms.php:1216 wp-admin/index.php:131
 #: wp-admin/link-manager.php:78 wp-admin/media-new.php:60
 #: wp-admin/my-sites.php:51 wp-admin/nav-menus.php:774
 #: wp-admin/options-discussion.php:31 wp-admin/options-general.php:59
@@ -13059,7 +13047,7 @@ msgstr "Les categories es poden convertir de manera selectiva a etiquetes fent s
 
 #: wp-admin/import.php:25
 msgid "This screen lists links to plugins to import data from blogging/content management platforms. Choose the platform you want to import from, and click Install Now when you are prompted in the popup window. If your platform is not listed, click the link to search the plugin directory for other importer plugins to see if there is one for your platform."
-msgstr "Aquesta pantalla llista enllaços a extensions per importar dades des d'altres sistemes de gestió de contingut. Trieu la plataforma des de la qual voleu importar i feu clic a Instal·la ara quan se us demani a la finestra emergent. Si la vostra plataforma no està llistada, feu clic a l'enllaç per a cercar al directori d'extensions d'altres i veure si hi ha per a la vostra plataforma."
+msgstr "Aquesta pantalla llista enllaços a extensions per a importar dades des d'altres sistemes de gestió de contingut. Trieu la plataforma des de la qual voleu importar i feu clic a Instal·la ara quan se us demani a la finestra emergent. Si la vostra plataforma no està llistada, feu clic a l'enllaç per a cercar al directori d'extensions d'altres i veure si hi ha per a la vostra plataforma."
 
 #: wp-admin/export.php:53
 msgid "Once generated, your WXR file can be imported by another WordPress site or by another blogging platform able to access this format."
@@ -13445,7 +13433,7 @@ msgstr "No teniu permisos per a restaurar aquest element des de la paperera."
 
 #: wp-admin/edit.php:123 wp-admin/post.php:262 wp-admin/upload.php:297
 msgid "Sorry, you are not allowed to move this item to the Trash."
-msgstr "No teniu permisos per moure aquest element a la paperera."
+msgstr "No teniu permisos per a moure aquest element a la paperera."
 
 #. translators: %s: Number of comments.
 #: wp-admin/edit-comments.php:378
