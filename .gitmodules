@@ -22,3 +22,7 @@
 	path = html/wp-content/plugins/tinymce-advanced
 	url = https://github.com/projectestac/wordpress-tinymce-advanced.git
 	branch = master
+[submodule "html/wp-content/plugins/polylang"]
+	path = html/wp-content/plugins/polylang
+	url = https://github.com/projectestac/wordpress-polylang.git
+	branch = xtecblocs
