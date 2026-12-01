@@ -1,0 +1,382 @@
+# Translation of Themes - Twenty Twelve in Basque
+# This file is distributed under the same license as the Themes - Twenty Twelve package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-06-16 10:00:21+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: eu_ES\n"
+"Project-Id-Version: Themes - Twenty Twelve\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "The 2012 theme for WordPress is a fully responsive theme that looks great on any device. Features include a front page template with its own widgets, an optional display font, styling for post formats on both index and single views, and an optional no-sidebar page template. Make it yours with a custom menu, header image, and background."
+msgstr "WordPressentzako 2012 itxurak diseinu arduratsuaren irizpideak jarraitzen ditu eta ia edozein gailutan ondo ikusten da. Widget berezituak dituen azaleko orrialdea, hautazko letra-mota hautatzailea, bidalketa-moten araberako diseinua eta alboko-barra gabeko hautazko diseinua. Gainera pertsonalizatutako menuak, goiburuko irudia eta atzealdeko kolorea ere aldatu ditzakezu."
+
+#. Theme Name of the theme
+#: style.css inc/block-patterns.php:20
+#, gp-priority: high
+msgid "Twenty Twelve"
+msgstr "Twenty Twelve"
+
+#: inc/block-patterns.php:33
+msgid "Floating Images Gallery"
+msgstr "Irudi flotagarrien galeria"
+
+#: functions.php:513
+msgid "Your comment is awaiting moderation. This is a preview; your comment will be visible after it has been approved."
+msgstr "Zure iruzkina moderazioaren zain dago. Hau aurreikuspena da soilik; zure iruzkina onartzerakoan egingo da ikusgai."
+
+#. translators: %s: The post title.
+#: comments.php:35
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr "Iruzkin bat &ldquo;%s&rdquo; bidalketan"
+
+#: functions.php:83
+msgid "Blue"
+msgstr "Urdina"
+
+#: functions.php:88
+msgid "Dark Gray"
+msgstr "Gris Iluna"
+
+#: functions.php:93
+msgid "Medium Gray"
+msgstr "Gris Ertaina"
+
+#: functions.php:98
+msgid "Light Gray"
+msgstr "Gris Argia"
+
+#: functions.php:103
+msgid "White"
+msgstr "Zuria"
+
+#. Template Name of the theme
+msgid "Full-width Page Template, No Sidebar"
+msgstr "Zabalera osoko orriaren txantiloia, alboko-barrarik gabe"
+
+#. Template Name of the theme
+msgid "Front Page Template"
+msgstr "Azaleko orrialdearen txantiloia"
+
+#. translators: %s: Tag title.
+#: tag.php:24
+msgid "Tag Archives: %s"
+msgstr "Etiketaren artxiboa: %s"
+
+#: single.php:25
+msgctxt "Next post link"
+msgid "&rarr;"
+msgstr "&rarr;"
+
+#: single.php:24
+msgctxt "Previous post link"
+msgid "&larr;"
+msgstr "&larr;"
+
+#: search.php:46
+msgid "Sorry, but nothing matched your search criteria. Please try again with some different keywords."
+msgstr "Barkatu, zure bilaketa irizpidearekin bat datorren emaitzarik ez dago. Mesedez, beste gako-hitzekin saia zaitez berriro."
+
+#. translators: %s: Search query.
+#: search.php:21
+msgid "Search Results for: %s"
+msgstr "Bilaketaren emaitzak: %s"
+
+#. translators: %s: Post editor URL.
+#: index.php:49
+msgid "Ready to publish your first post? <a href=\"%s\">Get started here</a>."
+msgstr "Lehenengo bidalketa argitaratzeko prest? <a href=\"%s\">Hemen hasi</a>."
+
+#: index.php:42
+msgid "No posts to display"
+msgstr "Erakusteko bidalketarik ez"
+
+#: image.php:47
+msgid "Next &rarr;"
+msgstr "Hurrengoa &rarr;"
+
+#: image.php:46
+msgid "&larr; Previous"
+msgstr "&larr; Aurrekoa"
+
+#. translators: 1: Date, 2: Date, 3: Attachment URL, 4: Image width in pixels,
+#. 5: Image height in pixels, 6: Post parent permalink, 7: Post parent title,
+#. 8: Post parent title.
+#: image.php:31
+msgid "<span class=\"meta-prep meta-prep-entry-date\">Published </span> <span class=\"entry-date\"><time class=\"entry-date\" datetime=\"%1$s\">%2$s</time></span> at <a href=\"%3$s\" title=\"Link to full-size image\">%4$s &times; %5$s</a> in <a href=\"%6$s\" title=\"Go to %7$s\" rel=\"gallery\">%8$s</a>."
+msgstr "<span class=\"meta-prep meta-prep-entry-date\">Argitaratuta </span> <span class=\"entry-date\"><time class=\"entry-date\" datetime=\"%1$s\">%2$s</time></span>: <a href=\"%3$s\" title=\"Tamaina osoko irudira esteka\">%4$s &times; %5$s</a> in <a href=\"%6$s\" title=\"Joan hona: %7$s\" rel=\"gallery\">%8$s</a>."
+
+#: header.php:25
+msgid "Skip to content"
+msgstr "Edukira salto egin"
+
+#: header.php:46
+msgid "Menu"
+msgstr "Menua"
+
+#. translators: 3: Date, 4: Author display name.
+#: functions.php:587
+msgid "This entry was posted on %3$s<span class=\"by-author\"> by %4$s</span>."
+msgstr "%3$s<span class=\"by-author\"> egilea %4$s</span>."
+
+#. translators: 1: Category name, 3: Date, 4: Author display name.
+#: functions.php:584
+msgid "This entry was posted in %1$s on %3$s<span class=\"by-author\"> by %4$s</span>."
+msgstr "Kategoria %1$s %3$s<span class=\"by-author\"> egilea %4$s</span>."
+
+#. translators: 1: Category name, 2: Tag name, 3: Date, 4: Author display name.
+#: functions.php:581
+msgid "This entry was posted in %1$s and tagged %2$s on %3$s<span class=\"by-author\"> by %4$s</span>."
+msgstr "Kategoria %1$s, etiketak %2$s, %3$s<span class=\"by-author\"> egilea %4$s</span>."
+
+#. translators: %s: Author display name.
+#: functions.php:575
+msgid "View all posts by %s"
+msgstr "%s(r)en bidalketa guztiak ikusi"
+
+#. translators: Used between list items, there is a space after the comma.
+#: functions.php:414
+msgid ", "
+msgstr ", "
+
+#: functions.php:532
+msgid "Reply"
+msgstr "Erantzun"
+
+#: functions.php:511
+msgid "Your comment is awaiting moderation."
+msgstr "Zure iruzkina baimenduta izateko zain dago."
+
+#. translators: 1: Date, 2: Time.
+#: functions.php:503
+msgid "%1$s at %2$s"
+msgstr "%2$s %1$s"
+
+#: functions.php:496
+msgid "Post author"
+msgstr "Bidalketaren egilea"
+
+#: functions.php:480
+msgid "(Edit)"
+msgstr "(Editatu)"
+
+#: functions.php:480
+msgid "Pingback:"
+msgstr "Pingback:"
+
+#: functions.php:433
+msgid "Newer posts <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Bidalketa berriagoak <span class=\"meta-nav\">&rarr;</span>"
+
+#: functions.php:434
+msgid "<span class=\"meta-nav\">&larr;</span> Older posts"
+msgstr "<span class=\"meta-nav\">&larr;</span> Bidalketa zaharragoak"
+
+#: functions.php:440 single.php:23
+msgid "Post navigation"
+msgstr "Bidalketen zehar nabigatu"
+
+#: functions.php:390
+msgid "Second Front Page Widget Area"
+msgstr "Bigarren azaleko orrialdearen Widget Area"
+
+#: functions.php:380 functions.php:392
+msgid "Appears when using the optional Front Page template with a page set as Static Front Page"
+msgstr "Azaleko orrialdearen txantiloia azaleko orrialde estatikoarekin erabiltzen ari zarenean agertzen da."
+
+#: functions.php:378
+msgid "First Front Page Widget Area"
+msgstr "Lehen azaleko orrialdearen Widget Area"
+
+#: functions.php:368
+msgid "Appears on posts and pages except the optional Front Page template, which has its own widgets"
+msgstr "Bidalketetan eta orrialdeetan agertzen da, azaleko orriadearen txantiloian ezik, honek bere widgetak baititu"
+
+#: functions.php:366
+msgid "Main Sidebar"
+msgstr "Alboko-barra nagusia"
+
+#. translators: %s: Page number.
+#: functions.php:334
+msgid "Page %s"
+msgstr "%s orrialdea"
+
+#. translators: If there are characters in your language that are not supported
+#. by Open Sans, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:174
+msgctxt "Open Sans font: on or off"
+msgid "on"
+msgstr "on"
+
+#: functions.php:117
+msgid "Primary Menu"
+msgstr "Menu nagusia"
+
+#. translators: %s: WordPress
+#: footer.php:31
+msgid "Proudly powered by %s"
+msgstr "%s(e)kin eginda"
+
+#: footer.php:28
+msgid "Semantic Personal Publishing Platform"
+msgstr "Argitalpen Plataforma Pertsonal Semantikoa"
+
+#. translators: %s: Author display name.
+#: content.php:85
+msgid "View all posts by %s <span class=\"meta-nav\">&rarr;</span>"
+msgstr "%sren sarrera guztiak ikusi <span class=\"meta-nav\">&rarr;</span>"
+
+#: content.php:16
+msgid "Featured post"
+msgstr "Nabarmendutako bidalketa"
+
+#: content-page.php:24 content.php:50 image.php:124
+msgid "Pages:"
+msgstr "Orrialdeak:"
+
+#: content-none.php:17 index.php:63
+msgid "Apologies, but no results were found. Perhaps searching will help find a related post."
+msgstr "Barkatu baina ez dugu ezer aurkitu. Agian bilaketa erabiliz aurkituko duzu bila zenbiltzana."
+
+#: content-none.php:13 index.php:59 search.php:42
+msgid "Nothing Found"
+msgstr "Ez da ezer aurkitu"
+
+#: content-link.php:15
+msgid "Link"
+msgstr "Esteka"
+
+#: content-aside.php:29 content-image.php:26 content-link.php:27
+#: content-page.php:31 content-quote.php:26 content-status.php:43
+#: content.php:60 functions.php:523 image.php:42
+msgid "Edit"
+msgstr "Editatu"
+
+#: content-aside.php:26 content-image.php:23 content-link.php:24
+#: content-quote.php:23 content-status.php:40 content.php:35
+msgid "% Replies"
+msgstr "% erantzun"
+
+#: content-aside.php:26 content-image.php:23 content-link.php:24
+#: content-quote.php:23 content-status.php:40 content.php:35
+msgid "1 Reply"
+msgstr "Erantzun 1"
+
+#: content-aside.php:26 content-image.php:23 content-link.php:24
+#: content-quote.php:23 content-status.php:40 content.php:35
+msgid "Leave a reply"
+msgstr "Utzi erantzuna"
+
+#. translators: %s: Post title.
+#: content-aside.php:11 content-link.php:11 content-quote.php:11
+#: content-status.php:11
+msgid "Permalink to %s"
+msgstr "Esteka iraunkorra: %s"
+
+#: content-aside.php:18 content-image.php:13 content-link.php:17
+#: content-quote.php:16 content-status.php:34 content.php:46
+msgid "Continue reading <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Jarraitu irakurtzen <span class=\"meta-nav\">&rarr;</span>"
+
+#: comments.php:75
+msgid "Comments are closed."
+msgstr "Iruzkinak itxiak daude."
+
+#: comments.php:64
+msgid "Newer Comments &rarr;"
+msgstr "Iruzkin berriagoak &rarr;"
+
+#: comments.php:63
+msgid "&larr; Older Comments"
+msgstr "&larr; iruzkin zaharragoak"
+
+#: comments.php:62
+msgid "Comment navigation"
+msgstr "Iruzkinen zehar nabigatu"
+
+#. translators: 1: The number of comments, 2: The post title.
+#: comments.php:41
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "Iruzkin %1$s &ldquo;%2$s&rdquo; bidalketan"
+msgstr[1] "%1$s iruzkin &ldquo;%2$s&rdquo; bidalketan"
+
+#. translators: %s: Category title.
+#: category.php:24
+msgid "Category Archives: %s"
+msgstr "Kategoriaren artxiboa: %s"
+
+#. translators: Author display name.
+#. translators: %s: Author display name.
+#: author.php:74 content.php:77
+msgid "About %s"
+msgstr "Honi buruz: %s"
+
+#. translators: Author display name.
+#: author.php:36
+msgid "Author Archives: %s"
+msgstr "Egilearen artxiboa: %s"
+
+#: archive.php:39
+msgid "Archives"
+msgstr "Artxiboak"
+
+#. translators: %s: Date.
+#: archive.php:37
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr "Y"
+
+#. translators: %s: Date.
+#: archive.php:37
+msgid "Yearly Archives: %s"
+msgstr "Urteko artxiboak: %s"
+
+#. translators: %s: Date.
+#: archive.php:34
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr "F Y"
+
+#. translators: %s: Date.
+#: archive.php:34
+msgid "Monthly Archives: %s"
+msgstr "Hileko artxiboak: %s"
+
+#. translators: %s: Date.
+#: archive.php:31
+msgid "Daily Archives: %s"
+msgstr "Eguneko artxiboak: %s"
+
+#: 404.php:21
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Ezin izan dugu bila ari zinena aurkitu. Erabili bilaketa mesedez."
+
+#: 404.php:17
+msgid "This is somewhat embarrassing, isn&rsquo;t it?"
+msgstr "Arazoren bat gertatu da ezta?"
+
+#. Author URI of the theme
+#: style.css footer.php:28
+#, gp-priority: low
+msgid "https://wordpress.org/"
+msgstr "https://wordpress.org/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "WordPress taldea"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/twentytwelve/"
+msgstr "https://wordpress.org/themes/twentytwelve/"
