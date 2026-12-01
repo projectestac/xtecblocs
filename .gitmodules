@@ -26,3 +26,7 @@
 	path = html/wp-content/plugins/polylang
 	url = https://github.com/projectestac/wordpress-polylang.git
 	branch = xtecblocs
+[submodule "html/wp-content/plugins/google-calendar-events"]
+	path = html/wp-content/plugins/google-calendar-events
+	url = https://github.com/projectestac/wordpress-gce.git
+	branch = xtecblocs
