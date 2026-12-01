@@ -1,0 +1,392 @@
+# Translation of Themes - Twenty Thirteen in Basque
+# This file is distributed under the same license as the Themes - Twenty Thirteen package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2020-08-11 07:13:25+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: eu_ES\n"
+"Project-Id-Version: Themes - Twenty Thirteen\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "The 2013 theme for WordPress takes us back to the blog, featuring a full range of post formats, each displayed beautifully in their own unique way. Design details abound, starting with a vibrant color scheme and matching header images, beautiful typography and icons, and a flexible layout that looks great on any device, big or small."
+msgstr "The 2013 theme for WordPress takes us back to the blog, featuring a full range of post formats, each displayed beautifully in their own unique way. Design details abound, starting with a vibrant color scheme and matching header images, beautiful typography and icons, and a flexible layout that looks great on any device, big or small."
+
+#. Theme Name of the theme
+#: style.css inc/block-patterns.php:20
+#, gp-priority: high
+msgid "Twenty Thirteen"
+msgstr "Twenty Thirteen"
+
+#. translators: %s: The post title.
+#: comments.php:29
+msgctxt "comments title"
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr "Erantzun bat &ldquo;%s&rdquo; bidalketan"
+
+#: functions.php:125
+msgid "Dark Gray"
+msgstr "Gris Iluna"
+
+#: functions.php:130
+msgid "Red"
+msgstr "Gorria"
+
+#: functions.php:135
+msgid "Medium Orange"
+msgstr "Laranja Ertaina"
+
+#: functions.php:140
+msgid "Light Orange"
+msgstr "Laranja Argia"
+
+#: functions.php:145
+msgid "Yellow"
+msgstr "Horia"
+
+#: functions.php:150
+msgid "White"
+msgstr "Zuria"
+
+#: functions.php:155
+msgid "Dark Brown"
+msgstr "Marroi Iluna"
+
+#: functions.php:160
+msgid "Medium Brown"
+msgstr "Marroi Ertaina"
+
+#: functions.php:165
+msgid "Light Brown"
+msgstr "Marroi Argia"
+
+#: functions.php:170
+msgid "Beige"
+msgstr "Beixa"
+
+#: functions.php:175
+msgid "Off-white"
+msgstr "Zuri-hautsia"
+
+#. translators: %s: Post format name.
+#: taxonomy-post_format.php:26
+msgid "%s Archives"
+msgstr "%s artxiboak"
+
+#. translators: Tag title.
+#: tag.php:24
+msgid "Tag Archives: %s"
+msgstr "Etiketaren artxiboa: %s"
+
+#. translators: %s: Search query.
+#: search.php:21
+msgid "Search Results for: %s"
+msgstr "Bilaketaren emaitzak: %s"
+
+#: inc/custom-header.php:60
+msgctxt "header image description"
+msgid "Star"
+msgstr "Izarra"
+
+#: inc/custom-header.php:55
+msgctxt "header image description"
+msgid "Diamond"
+msgstr "Diamantea"
+
+#: inc/custom-header.php:50
+msgctxt "header image description"
+msgid "Circle"
+msgstr "Zirkulua"
+
+#. translators: %s: WordPress version.
+#: inc/back-compat.php:43 inc/back-compat.php:60 inc/back-compat.php:83
+msgid "Twenty Thirteen requires at least WordPress version 3.6. You are running version %s. Please upgrade and try again."
+msgstr "Twenty Thirteen-ek gutxienez WordPress 3.6 bertsioa behar du. %s bertsioa darabilkizu. Eguneratu eta saiatu berriz."
+
+#: image.php:64
+msgid "Next <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Hurrengoa <span class=\"meta-nav\">&rarr;</span>"
+
+#: image.php:63
+msgid "<span class=\"meta-nav\">&larr;</span> Previous"
+msgstr "<span class=\"meta-nav\">&larr;</span> Aurrekoa"
+
+#: image.php:51
+msgid "Full resolution"
+msgstr "Bereizmen osoa"
+
+#: image.php:50
+msgid "Link to full-size image"
+msgstr "Jatorrizko tamainako irudirako lotura"
+
+#. translators: Hidden accessibility text.
+#: header.php:28
+msgid "Skip to content"
+msgstr "Edukira salto egin"
+
+#: header.php:49
+msgid "Menu"
+msgstr "Menua"
+
+#. translators: %s: Post title.
+#: functions.php:646
+msgid "Permalink to %s"
+msgstr "Esteka iraunkorra: %s"
+
+#. translators: 1: Post format name, 2: Date.
+#: functions.php:637
+msgctxt "1: post format name. 2: date"
+msgid "%1$s on %2$s"
+msgstr "%1$s - %2$s"
+
+#. translators: %s: Author display name.
+#: functions.php:616
+msgid "View all posts by %s"
+msgstr "%s(r)en bidalketa guztiak ikusi"
+
+#. translators: Used between list items, there is a space after the comma.
+#: functions.php:488
+msgid ", "
+msgstr ", "
+
+#: functions.php:593
+msgid "Sticky"
+msgstr "Itsaskorra"
+
+#: functions.php:575
+msgctxt "Next post link"
+msgid "%title <span class=\"meta-nav\">&rarr;</span>"
+msgstr "%title <span class=\"meta-nav\">&rarr;</span>"
+
+#: functions.php:574
+msgctxt "Previous post link"
+msgid "<span class=\"meta-nav\">&larr;</span> %title"
+msgstr "<span class=\"meta-nav\">&larr;</span> %title"
+
+#. translators: Hidden accessibility text.
+#: functions.php:569
+msgid "Post navigation"
+msgstr "Bidalketen zehar nabigatu"
+
+#: functions.php:511
+msgid "Newer posts <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Bidalketa berriagoak <span class=\"meta-nav\">&rarr;</span>"
+
+#: functions.php:512
+msgid "<span class=\"meta-nav\">&larr;</span> Older posts"
+msgstr "<span class=\"meta-nav\">&larr;</span> Bidalketa zaharragoak"
+
+#. translators: Hidden accessibility text.
+#: functions.php:522
+msgid "Posts navigation"
+msgstr "Bidalketetan zehar nabigatu"
+
+#: functions.php:466
+msgid "Appears on posts and pages in the sidebar."
+msgstr "Bidalketa eta orrialdeetan albo-barran agertzen da."
+
+#: functions.php:464
+msgid "Secondary Widget Area"
+msgstr "Bigarren widget gunea"
+
+#: functions.php:454
+msgid "Appears in the footer section of the site."
+msgstr "Guneko oinean agertzen da."
+
+#: functions.php:452
+msgid "Main Widget Area"
+msgstr "Widget gune nagusia"
+
+#. translators: %s: Page number.
+#: functions.php:437
+msgid "Page %s"
+msgstr "%s orrialdea"
+
+#. translators: If there are characters in your language that are not supported
+#. by Bitter, translate this to 'off'. Do not translate into your own language.
+#: functions.php:292
+msgctxt "Bitter font: on or off"
+msgid "on"
+msgstr "on"
+
+#. translators: If there are characters in your language that are not supported
+#. by Source Sans Pro, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:286
+msgctxt "Source Sans Pro font: on or off"
+msgid "on"
+msgstr "on"
+
+#: functions.php:250
+msgid "Navigation Menu"
+msgstr "Nabigazio menua"
+
+#. translators: %s: WordPress
+#: footer.php:34
+msgid "Proudly powered by %s"
+msgstr "%s(e)kin eginda"
+
+#: content-none.php:32
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Ezin izan dugu bila ari zinena aurkitu. Erabili bilaketa mesedez."
+
+#: content-none.php:27
+msgid "Sorry, but nothing matched your search terms. Please try again with different keywords."
+msgstr "Barkatu, zure bilaketa irizpidearekin bat datorren emaitzarik ez dago. Mesedez, beste gako-hitzekin saia zaitez berriro."
+
+#. translators: %s: Post editor URL.
+#: content-none.php:21
+msgid "Ready to publish your first post? <a href=\"%s\">Get started here</a>."
+msgstr "Lehenengo bidalketa argitaratzeko prest? <a href=\"%1$s\">Hemen hasi</a>."
+
+#: content-none.php:12
+msgid "Nothing Found"
+msgstr "Ez da ezer aurkitu"
+
+#: content-gallery.php:52 content-image.php:48 content-quote.php:38
+#: content-video.php:48 content.php:65
+msgid "View all % comments"
+msgstr "Ikusi erantzun guztiak %"
+
+#: content-gallery.php:52 content-image.php:48 content-quote.php:38
+#: content-video.php:48 content.php:65
+msgid "One comment so far"
+msgstr "Erantzun bat"
+
+#: content-gallery.php:52 content-image.php:48 content-quote.php:38
+#: content-video.php:48 content.php:65
+msgid "Leave a comment"
+msgstr "Utzi iruzkina"
+
+#: content-aside.php:36 content-aside.php:44 content-audio.php:47
+#: content-chat.php:45 content-gallery.php:55 content-image.php:51
+#: content-link.php:19 content-quote.php:41 content-status.php:35
+#: content-video.php:51 content.php:31 image.php:56 page.php:51
+msgid "Edit"
+msgstr "Editatu"
+
+#: content-aside.php:24 content-audio.php:35 content-chat.php:34
+#: content-gallery.php:35 content-image.php:34 content-link.php:35
+#: content-quote.php:24 content-status.php:24 content-video.php:34
+#: content.php:52 image.php:85 page.php:41
+msgid "Pages:"
+msgstr "Orrialdeak:"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: content-aside.php:17 content-audio.php:28 content-chat.php:27
+#: content-gallery.php:28 content-image.php:27 content-link.php:28
+#: content-quote.php:17 content-status.php:17 content-video.php:27
+#: content.php:45 functions.php:761
+msgid "Continue reading %s <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Jarraitu %s irakurtzen <span class=\"meta-nav\">&rarr;</span> "
+
+#: comments.php:72
+msgid "Comments are closed."
+msgstr "Iruzkinak itxiak daude."
+
+#: comments.php:67
+msgid "Newer Comments &rarr;"
+msgstr "Iruzkin berriagoak &rarr;"
+
+#: comments.php:66
+msgid "&larr; Older Comments"
+msgstr "&larr; iruzkin zaharragoak"
+
+#. translators: Hidden accessibility text.
+#: comments.php:63
+msgid "Comment navigation"
+msgstr "Iruzkinen zehar nabigatu"
+
+#. translators: 1: The number of comments, 2: The post title.
+#: comments.php:35
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "Erantzun bat &ldquo;%2$s&rdquo; bidalketan"
+msgstr[1] "%1$s erantzun &ldquo;%2$s&rdquo; bidalketan"
+
+#. translators: %s: Category title.
+#: category.php:22
+msgid "Category Archives: %s"
+msgstr "Kategoriaren artxiboa: %s"
+
+#. translators: %s: Author display name.
+#: author.php:34
+msgid "All posts by %s"
+msgstr "%s-(r)en bidalketa guztiak"
+
+#. translators: %s: Author display name.
+#: author-bio.php:37
+msgid "View all posts by %s <span class=\"meta-nav\">&rarr;</span>"
+msgstr "%sren sarrera guztiak ikusi <span class=\"meta-nav\">&rarr;</span>"
+
+#. translators: %s: Author display name.
+#: author-bio.php:29
+msgid "About %s"
+msgstr "Honi buruz: %s"
+
+#: archive.php:39
+msgid "Archives"
+msgstr "Artxiboak"
+
+#. translators: %s: Date.
+#: archive.php:37
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr "Y"
+
+#. translators: %s: Date.
+#: archive.php:37
+msgid "Yearly Archives: %s"
+msgstr "Urteko artxiboak: %s"
+
+#. translators: %s: Date.
+#: archive.php:34
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr "F Y"
+
+#. translators: %s: Date.
+#: archive.php:34
+msgid "Monthly Archives: %s"
+msgstr "Hileko artxiboak: %s"
+
+#. translators: %s: Date.
+#: archive.php:31
+msgid "Daily Archives: %s"
+msgstr "Eguneko artxiboak: %s"
+
+#: 404.php:22
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr "Ezin izan da hemen ezer aurkitu. Agian bilaketa batekin?"
+
+#: 404.php:21
+msgid "This is somewhat embarrassing, isn&rsquo;t it?"
+msgstr "Arazoren bat gertatu da ezta?"
+
+#: 404.php:16
+msgid "Not Found"
+msgstr "Ez da ezer aurkitu"
+
+#. Author URI of the theme
+#: style.css footer.php:31
+#, gp-priority: low
+msgid "https://wordpress.org/"
+msgstr "https://wordpress.org/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "WordPress taldea"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/twentythirteen/"
+msgstr "https://wordpress.org/themes/twentythirteen/"

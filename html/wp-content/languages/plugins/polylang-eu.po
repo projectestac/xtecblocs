@@ -1,0 +1,2273 @@
+# Translation of Plugins - Polylang - Stable (latest release) in Basque
+# This file is distributed under the same license as the Plugins - Polylang - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-02-19 14:23:29+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: eu_ES\n"
+"Project-Id-Version: Plugins - Polylang - Stable (latest release)\n"
+
+#: src/modules/wizard/view-wizard-step-licenses.php:21
+msgid "Please enter your license keys:"
+msgstr "Mesedez, sartu zure lizentzia gakoak:"
+
+#: src/modules/REST/V1/Languages.php:567
+msgid "Page on front ID in this language."
+msgstr "Orrialdearen ID-a, hizkuntza honetan."
+
+#. translators: %s is a URL slug: `/language/`.
+#: src/Options/Business/Rewrite.php:52 src/settings/settings-url.php:175
+msgid "Keep %s in pretty permalinks"
+msgstr "Mantendu %s esteka iraunkor politetan"
+
+#. translators: %s is the name of the term property (`term_id` or
+#. `term_taxonomy_id`).
+#: src/modules/REST/V1/Languages.php:614 src/modules/REST/V1/Languages.php:620
+msgid "The %s of the language term for this translatable entity."
+msgstr "Entitate itzulgarri honen hizkuntza-terminoaren %s."
+
+#. translators: %s is a list of option names.
+#: src/Options/Options.php:312
+msgid "Unknown option keys %s."
+msgstr "Aukera ezezaguneko teklak, %s."
+
+#. translators: %s is a list of language slugs.
+#: src/Options/Abstract_Option.php:265
+msgid "The languages %s are unknown and have been discarded."
+msgstr "%s hizkuntzak ezezagunak dira eta baztertu dira."
+
+#: src/modules/REST/V1/Settings.php:174
+msgid "Sorry, you are not allowed to edit options."
+msgstr "Barkatu, ezin dituzu aukerak editatu."
+
+#: src/modules/REST/V1/Languages.php:705
+msgid "Invalid language slug"
+msgstr "Hizkuntza slug baliogabea"
+
+#: src/modules/REST/V1/Languages.php:682
+msgid "Invalid language ID"
+msgstr "Hizkuntza ID baliogabea"
+
+#: src/modules/REST/V1/Languages.php:592
+msgid "Language properties."
+msgstr "Hizkuntzaren propietateak."
+
+#: src/modules/REST/V1/Languages.php:625
+msgid "Number of items of this type of content in this language."
+msgstr "Eduki mota honetako elementu kopurua hizkuntza honetan."
+
+#: src/modules/REST/V1/Languages.php:599
+msgid "Tells whether the default category must be created when creating a new language."
+msgstr "Ea hizkuntza berri bat sortzean, kategoria lehenetsia sortu behar den."
+
+#: src/modules/REST/V1/Languages.php:183
+msgid "Cannot create existing language."
+msgstr "Ezin da existitzen den hizkuntza sortu."
+
+#: src/modules/REST/V1/Languages.php:316
+msgid "Sorry, you are not allowed to edit languages."
+msgstr "Barkatu, ezin dituzu hizkuntzak editatu."
+
+#: src/modules/REST/V1/Languages.php:338
+msgid "Sorry, you are not allowed to create a language."
+msgstr "Barkatu, ezin duzu hizkuntza bat sortu."
+
+#: src/modules/REST/V1/Languages.php:375
+msgid "Sorry, you are not allowed to edit this language."
+msgstr "Barkatu, ezin duzu hizkuntza hau editatu."
+
+#: src/modules/REST/V1/Languages.php:397
+msgid "Sorry, you are not allowed to delete this language."
+msgstr "Barkatu, ezin duzu hizkuntza hau ezabatu."
+
+#: src/modules/REST/V1/Languages.php:498
+msgid "Position of the language in the language switcher."
+msgstr "Hizkuntzaren kokapena hizkuntza-hautagailuan."
+
+#. translators: %s is a value.
+#: src/modules/REST/V1/Languages.php:491
+msgid "Text direction. %s for right-to-left."
+msgstr "Testuaren norabidea. %s ezker-eskuin."
+
+#: src/modules/REST/V1/Languages.php:508
+msgid "Flag URL."
+msgstr "Banderaren URLa"
+
+#: src/modules/REST/V1/Languages.php:521
+msgid "Custom flag URL."
+msgstr "Bandera pertsonalizatuaren URLa."
+
+#: src/modules/REST/V1/Languages.php:528
+msgid "HTML tag for the custom flag."
+msgstr "HTML etiketa, bandera pertsonalizatuarentzat."
+
+#: src/modules/REST/V1/Languages.php:534
+msgid "Tells whether the language is the default one."
+msgstr "Ea hizkuntza lehenetsia den."
+
+#: src/modules/REST/V1/Languages.php:540
+msgid "Tells whether the language is active."
+msgstr "Ea hizkuntza aktiboa den."
+
+#: src/Options/Business/Version.php:39
+msgid "Polylang's version."
+msgstr "Polylangen bertsioa."
+
+#: src/Options/Business/Previous_Version.php:39
+msgid "Polylang's previous version."
+msgstr "Polylang-en aurreko bertsioa."
+
+#: src/translated-post.php:550
+msgid "Invalid post ID."
+msgstr "Bidalketa ID baliogabea."
+
+#: src/translated-term.php:421
+msgid "Empty Term."
+msgstr "Termino hutsa."
+
+#: src/modules/REST/V1/Languages.php:109 src/modules/REST/V1/Languages.php:452
+msgid "Unique identifier for the language."
+msgstr "Hizkuntzarentzat identifikatzaile bakarra."
+
+#: src/Options/Business/Sync.php:87
+msgid "List of data to synchronize."
+msgstr "Sinkronizatu beharreko datuen zerrenda."
+
+#: src/Options/Business/Taxonomies.php:52
+msgid "List of taxonomies to translate."
+msgstr "Itzuli beharreko taxonomien zerrenda."
+
+#: src/modules/REST/V1/Languages.php:515
+msgid "HTML tag for the flag."
+msgstr "HTML etiketa banderarentzat."
+
+#: src/modules/REST/V1/Languages.php:503
+msgid "Flag code corresponding to ISO 3166-1 (for example: us for the United States flag)."
+msgstr "ISO 3166-1 arauaren araberako bandera-kodea (adibidez: 'us' Estatu Batuetako banderarentzat)."
+
+#: src/modules/REST/V1/Languages.php:477
+msgid "W3C Locale for the language (for example: en-US)."
+msgstr "Hizkuntzarako W3C eskualde-ezarpena (adibidez: en-US)."
+
+#: src/modules/REST/V1/Languages.php:483
+msgid "Facebook Locale for the language (for example: en_US)."
+msgstr "Hizkuntzarako Facebook eskualde-ezarpena (adibidez: en_US)."
+
+#: src/Options/Options.php:363
+msgid "Polylang options"
+msgstr "Polylangen aukerak"
+
+#: src/Options/Business/Default_Lang.php:58
+msgid "Slug of the default language."
+msgstr "Hizkuntzaren 'Slug' lehenetsia."
+
+#: src/Options/Business/Force_Lang.php:97
+msgid "Determine how the current language is defined."
+msgstr "Zehaztu nola definitzen den egungo hizkuntza."
+
+#: src/Options/Business/First_Activation.php:71
+msgid "Time of first activation of Polylang."
+msgstr "Polylang-en lehen aktibazioaren ordua."
+
+#: src/modules/REST/V1/Languages.php:135 src/modules/REST/V1/Languages.php:465
+msgid "Language code - preferably 2-letters ISO 639-1 (for example: en)."
+msgstr "Hizkuntza-kodea: ahal dela, ISO 639-1 2 letrak (adibidez: en)."
+
+#: src/api.php:657 src/api.php:692 src/translated-post.php:555
+#: src/translated-term.php:429
+msgid "Please provide a valid language."
+msgstr "Mesedez, eman baliozko hizkuntza bat."
+
+#. translators: %1$s and %2$s are "true/false" values.
+#: src/Options/Business/Media_Support.php:62
+msgid "Translate media: %1$s to translate, %2$s otherwise."
+msgstr "Itzuli mediak: %1$s itzultzeko, %2$s bestela."
+
+#. translators: %s is a language slug.
+#: src/Options/Abstract_Option.php:262
+msgid "The language %s is unknown and has been discarded."
+msgstr "%s hizkuntza ezezaguna da, eta baztertu egin da."
+
+#. translators: %s is the name of an option.
+#: src/Options/Options.php:309 src/Options/Options.php:418
+#: src/Options/Options.php:471 src/Options/Options.php:512
+msgid "Unknown option key %s."
+msgstr "Aukera ezezaguneko tekla %s."
+
+#: src/modules/REST/V1/Languages.php:471
+msgid "WordPress Locale for the language (for example: en_US)."
+msgstr "Hizkuntzarako WordPressen eskualde-ezarpena (adibidez: en_US)."
+
+#. translators: %1$s and %2$s are "true/false" values.
+#: src/Options/Business/Redirect_Lang.php:62
+msgid "Remove the page name or page ID from the URL of the front page: %1$s to remove, %2$s to keep."
+msgstr "Kendu orriaren izena edo orrialdearen IDa azaleko orrialdearen URLtik: %1$s kentzeko, %2$s mantentzeko."
+
+#: src/translated-term.php:324
+msgid "Language taxonomy properties for terms."
+msgstr "Terminoen hizkuntza taxonomia propietateak."
+
+#. translators: %1$s placeholder is the language name, %2$s is the language
+#. code
+#: src/modules/site-health/admin-site-health.php:152
+msgid "Language: %1$s - %2$s"
+msgstr "Hizkuntza: %1$s - %2$s"
+
+#: src/modules/machine-translation/settings-preview-machine-translation.php:39
+msgid "Machine Translation"
+msgstr "Itzulpen automatikoa"
+
+#: src/modules/machine-translation/settings-preview-machine-translation.php:40
+msgid "Allows linkage to DeepL Translate."
+msgstr "DeepL Translate-rekin lotura ahalbidetzen du."
+
+#: src/Model/Languages.php:321
+msgid "The language does not seem to exist."
+msgstr "Ez dirudi hizkuntza existitzen denik."
+
+#. translators: 1 is a post type or taxonomy label, 2 is a post type or
+#. taxonomy key.
+#: src/settings/settings-cpt.php:115 src/settings/settings-cpt.php:146
+msgctxt "content type setting choice"
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: src/Options/Business/Sync.php:48
+msgid "Synchronization disabled"
+msgstr "Sinkronizazioa desgaituta"
+
+#: src/Options/Business/Media_Support.php:46
+msgid "The media are not translated"
+msgstr "Medioak ez daude itzulita."
+
+#: src/Options/Business/Media_Support.php:44
+msgid "The media are translated"
+msgstr "Medioak itzulita daude"
+
+#: src/Options/Business/Browser.php:47
+msgid "Detect browser language activated"
+msgstr "Nabigatzailearen hizkuntza detektatzeko aukera aktibatuta"
+
+#: src/Options/Business/Browser.php:45
+msgid "Detect browser language deactivated"
+msgstr "Nabigatzailearen hizkuntza detektatzeko aukera desaktibatuta"
+
+#: src/Options/Business/Redirect_Lang.php:46
+msgid "The front page URL contains the page name or page id instead of the language code"
+msgstr "Azaleko orrialdearen URLak orrialdearen izena edo orrialdearen IDa dauka hizkuntza-kodearen ordez"
+
+#: src/install/plugin-updater.php:338
+msgid "Update now."
+msgstr "Eguneratu orain."
+
+#: src/modules/site-health/admin-site-health.php:300
+msgid "Not loaded. Contact your host provider."
+msgstr "Ez da kargatu. Jarri harremanetan zure ostatatzaile hornitzailearekin."
+
+#: src/modules/site-health/admin-site-health.php:299
+msgid "PHP SimpleXML extension"
+msgstr "PHP SimpleXML luzapena"
+
+#: src/install/plugin-updater.php:313
+msgid "Contact your network administrator to install the update."
+msgstr "Jarri harremanetan zure sareko administratzailearekin eguneraketa instalatzeko."
+
+#. translators: placeholder is the plugin name
+#: src/modules/site-health/admin-site-health.php:321
+msgid "%s information"
+msgstr "%s informazioa"
+
+#. translators: the plugin name.
+#: src/install/plugin-updater.php:307
+msgid "There is a new version of %1$s available."
+msgstr "%1$sen bertsio berri bat eskuragarri dago."
+
+#. translators: 1. opening anchor tag, do not translate 2. the new plugin
+#. version 3. closing anchor tag, do not translate.
+#: src/install/plugin-updater.php:318
+msgid "%1$sView version %2$s details%3$s."
+msgstr "%1$s Ikusi %2$s bertsioaren xehetasunak %3$s."
+
+#. translators: 1. and 4. are opening anchor tags 2. the new plugin version 3.
+#. and 5. are closing anchor tags.
+#: src/install/plugin-updater.php:327
+msgid "%1$sView version %2$s details%3$s or %4$supdate now%5$s."
+msgstr "%1$s Ikusi %2$s bertsioaren xehetasunak %3$s edo %4$s eguneratu orain %5$s."
+
+#: src/modules/site-health/admin-site-health.php:281
+msgid "Posts without language"
+msgstr "Hizkuntzarik gabeko bidalketak"
+
+#: src/modules/site-health/admin-site-health.php:288
+msgid "Terms without language"
+msgstr "Hizkuntzarik gabeko terminoak"
+
+#: src/modules/site-health/admin-site-health.php:260
+msgid "The homepage is not translated in all languages"
+msgstr "Hasierako orrialdea ez dago hizkuntza guztietan itzulita"
+
+#. translators: placeholder is the plugin name
+#: src/modules/site-health/admin-site-health.php:109
+msgid "%s options"
+msgstr "%s aukerak"
+
+#: src/Widgets/Calendar.php:357
+msgid "Previous and next months"
+msgstr "Aurreko eta ondorengo hilabeteak"
+
+#: src/modules/site-health/admin-site-health.php:226
+msgid "Homepage translated"
+msgstr "Hasiera orria itzulita"
+
+#: src/modules/site-health/admin-site-health.php:202
+msgid "Undefined"
+msgstr "Ezezaguna"
+
+#: src/modules/site-health/admin-site-health.php:242
+msgid "All languages have a translated homepage"
+msgstr "Hizkuntza guztiek dute itzulitako hasierako orria"
+
+#: src/modules/site-health/admin-site-health.php:250
+msgid "It is mandatory to translate the static front page in all languages."
+msgstr "Nahitaezkoa da orrialde nagusi estatikoa hizkuntza guztietara itzultzea."
+
+#. translators: placeholder is the flag image
+#: src/modules/site-health/admin-site-health.php:154
+msgid "Flag used in the language switcher: %s"
+msgstr "Hizkuntza-hautazailean erabilitako bandera: %s"
+
+#: src/modules/wizard/view-wizard-step-media.php:50
+msgid "Help"
+msgstr "Laguntza"
+
+#: src/modules/wizard/view-wizard-page.php:105
+msgid "Continue"
+msgstr "Jarraitu"
+
+#: src/modules/wizard/view-wizard-step-languages.php:75
+msgid "Languages already defined"
+msgstr "Hizkuntzak dagoeneko definituta"
+
+#: src/modules/wizard/view-wizard-step-languages.php:63
+msgid "Remove"
+msgstr "Kendu"
+
+#: src/modules/wizard/html-wizard-notice.php:47
+msgid "Skip setup"
+msgstr "Ezarpenak saltatu"
+
+#: src/modules/wizard/html-wizard-notice.php:41
+msgid "Run the Setup Wizard"
+msgstr "Instalatze morroia abiarazi"
+
+#. translators: %s is the plugin name
+#: src/modules/wizard/html-wizard-notice.php:26
+msgid "Welcome to %s"
+msgstr "Ongi etorri %s(e)ra"
+
+#: src/modules/wizard/view-wizard-step-licenses.php:28
+msgid "There is an error with a license key."
+msgstr "Licentzia gakoarekin errore bat dago."
+
+#: src/modules/wizard/view-wizard-step-licenses.php:19
+msgid "Please enter your license key:"
+msgstr "Mesedez sartu zure lizentzia gakoa:"
+
+#: src/modules/wizard/view-wizard-step-last.php:64
+msgid "Polylang Pro"
+msgstr "Polylang Pro"
+
+#: src/modules/wizard/view-wizard-step-last.php:65
+msgid "Upgrade to Polylang Pro"
+msgstr "Eguneratu Polylang Pro-ra"
+
+#: src/modules/wizard/view-wizard-step-last.php:73
+#: src/modules/wizard/view-wizard-step-last.php:97
+msgid "Buy now"
+msgstr "Erosi orain"
+
+#: src/modules/wizard/view-wizard-step-last.php:83
+msgid "Purchase Polylang Business Pack"
+msgstr "Erosi Polylang Business Pack"
+
+#: src/modules/wizard/view-wizard-step-last.php:82
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: src/modules/wizard/view-wizard-step-last.php:51
+msgid "You're ready to translate the posts on your website."
+msgstr "Prest zaude zure webguneko bidalketak itzultzeko."
+
+#: src/modules/wizard/view-wizard-step-last.php:56
+msgid "View pages"
+msgstr "Ikusi orrialdeak"
+
+#: src/modules/wizard/view-wizard-step-last.php:33
+#: src/modules/wizard/view-wizard-step-last.php:49
+msgid "Next step"
+msgstr "Hurrengo urratsa"
+
+#: src/modules/wizard/view-wizard-step-last.php:24
+#: src/modules/wizard/view-wizard-step-last.php:42
+msgid "Read documentation"
+msgstr "Dokumentazioa irakurri"
+
+#: src/modules/wizard/view-wizard-step-last.php:34
+msgid "Create menus"
+msgstr "Menuak sortu"
+
+#: src/modules/wizard/view-wizard-step-last.php:50
+msgid "Translate some pages"
+msgstr "Itzuli orrialde batzuk"
+
+#. translators: %s: is the translated label of the 'Ignore' button
+#: src/modules/wizard/view-wizard-step-languages.php:130
+msgid "%s: stay at this step"
+msgstr "%s: urrats honetan geratu"
+
+#. translators: %s: is the translated label of the 'No' button
+#: src/modules/wizard/view-wizard-step-languages.php:121
+msgid "%s: don't add this language and continue to the next step"
+msgstr "%s: ez gehitu hizkuntza hau, eta jarraitu hurrengo urratsera"
+
+#. translators: %s: is the translated label of the 'Yes' button
+#: src/modules/wizard/view-wizard-step-languages.php:112
+msgid "%s: add this language and continue to the next step"
+msgstr "%s: gehitu hizkuntza hau eta jarraitu hurrengo urratsera"
+
+#: src/modules/wizard/view-wizard-step-languages.php:105
+msgid "Do you want to add this language before continuing to the next step?"
+msgstr "Hurrengo urratsera jarraitu aurretik hizkuntza hau gehitu nahi duzu?"
+
+#: src/modules/wizard/view-wizard-step-languages.php:32
+msgid "Select a language to be added"
+msgstr "Hautatu gehituko den hizkuntza bat"
+
+#: src/modules/wizard/view-wizard-page.php:117
+msgid "Not right now"
+msgstr "Ez oraintxe bertan"
+
+#. translators: %s is the plugin name
+#: src/modules/wizard/view-wizard-page.php:42
+msgid "%s &rsaquo; Setup"
+msgstr "%s &rsaquo; Ezarpenak"
+
+#: src/modules/wizard/view-wizard-step-last.php:107
+msgid "Return to the Dashboard"
+msgstr "Arbelera itzuli"
+
+#: src/modules/wizard/wizard.php:859
+msgid "Ready!"
+msgstr "Prest!"
+
+#: src/modules/wizard/view-wizard-step-home-page.php:22
+#: src/modules/wizard/wizard.php:743 src/modules/wizard/wizard.php:799
+msgid "Homepage"
+msgstr "Hasiera orria"
+
+#: src/modules/wizard/wizard.php:679
+msgid "Content"
+msgstr "Edukia"
+
+#: src/modules/wizard/wizard.php:505
+msgid "Remove this language"
+msgstr "Kendu hizkuntza hau"
+
+#: src/modules/wizard/view-wizard-step-languages.php:131
+#: src/modules/wizard/wizard.php:504
+msgid "Ignore"
+msgstr "Ez egin kasurik"
+
+#: src/modules/site-health/admin-site-health.php:309
+#: src/modules/wizard/view-wizard-step-languages.php:122
+#: src/modules/wizard/wizard.php:503
+msgid "No"
+msgstr "Ez"
+
+#: src/modules/site-health/admin-site-health.php:307
+#: src/modules/wizard/view-wizard-step-languages.php:113
+#: src/modules/wizard/wizard.php:502
+msgid "Yes"
+msgstr "Bai"
+
+#: src/modules/wizard/wizard.php:501
+msgid "A language wasn't added."
+msgstr "Ez da hizkuntzarik gehitu."
+
+#: src/modules/wizard/view-wizard-step-licenses.php:25
+#: src/modules/wizard/wizard.php:387
+msgid "Licenses"
+msgstr "Lizentziak"
+
+#: src/modules/wizard/wizard.php:145
+msgid "Setup"
+msgstr "Ezarpenak"
+
+#: src/modules/wizard/view-wizard-step-untranslated-contents.php:23
+msgid "Choose the language to be assigned"
+msgstr "Aukeratu esleituko den hizkuntza"
+
+#: src/modules/wizard/wizard.php:203
+msgid "Sorry, you are not allowed to manage options for this site."
+msgstr "Barkatu, ez duzu gune honetako aukerak kudeatzeko baimenik."
+
+#: src/modules/wizard/view-wizard-step-untranslated-contents.php:16
+msgid "Content without language"
+msgstr "Hizkuntzarik gabeko edukia"
+
+#: src/modules/wizard/view-wizard-step-media.php:41
+msgid "Allow Polylang to translate media"
+msgstr "Polylang-ek media itzultzea baimendu"
+
+#: src/modules/wizard/view-wizard-step-languages.php:23
+msgid "This wizard will help you configure your Polylang settings, and get you started quickly with your multilingual website."
+msgstr "Morroi honek Polylang ezarpenak konfiguratzen lagunduko dizu, eta zure webgune eleaniztunarekin azkar hasteko aukera emango dizu."
+
+#: src/modules/wizard/html-wizard-notice.php:33
+msgid "You&lsquo;re almost ready to translate your contents!"
+msgstr "Ia prest zaude zure edukiak itzultzeko!"
+
+#: src/modules/wizard/view-wizard-step-licenses.php:16
+msgid "You are using plugins which require a license key."
+msgstr "Lizentzia-gakoa behar duten pluginak erabiltzen ari zara."
+
+#: src/modules/wizard/wizard.php:492
+msgid "You already added this language."
+msgstr "Hizkuntza hau dagoeneko gehitu duzu."
+
+#: src/modules/wizard/wizard.php:493
+msgid "You need to add at least one language."
+msgstr "Gutxienez hizkuntza bat gehitu behar duzu."
+
+#: src/modules/wizard/wizard.php:494
+msgid "You selected a language, however, to be able to continue, you need to add it."
+msgstr "Hizkuntza bat hautatu duzu, baina jarraitu ahal izateko, gehitu egin behar duzu."
+
+#. translators: %s is the language of the front page ( flag, native name and
+#. locale )
+#: src/modules/wizard/view-wizard-step-home-page.php:35
+msgid "Its language is : %s."
+msgstr "Haren hizkuntza hau da: %s."
+
+#: src/modules/wizard/view-wizard-step-home-page.php:49
+msgid "Your static homepage is already translated in"
+msgstr "Zure hasierako orri estatikoa dagoeneko itzulita dago"
+
+#: src/modules/wizard/view-wizard-step-last.php:13
+msgid "You're ready to translate your contents!"
+msgstr "Prest zaude zure edukiak itzultzeko!"
+
+#: src/modules/wizard/view-wizard-step-home-page.php:87
+msgid "We are going to prepare this page in"
+msgstr "Orrialde hau prestatuko dugu"
+
+#: src/modules/wizard/view-wizard-step-last.php:89
+msgid "Polylang Business Pack"
+msgstr "Polylang Business Pack"
+
+#: src/modules/wizard/wizard.php:491
+msgid "You need to select a language to be added."
+msgstr "Gehitu nahi duzun hizkuntza bat hautatu behar duzu."
+
+#: src/modules/wizard/view-wizard-step-home-page.php:40
+msgid "For your site to work correctly, this page must be translated in all available languages."
+msgstr "Zure guneak behar bezala funtziona dezan, orrialde hau eskuragarri dauden hizkuntza guztietara itzuli behar da."
+
+#. translators: %s is the post title of the front page
+#: src/modules/wizard/view-wizard-step-home-page.php:27
+msgid "You defined this page as your static homepage: %s."
+msgstr "Orrialde hau zure hasierako orri estatiko gisa definitu duzu: %s."
+
+#: src/modules/wizard/view-wizard-step-untranslated-contents.php:19
+msgid "For your site to work correctly, you need to assign a language to all your contents."
+msgstr "Zure webguneak behar bezala funtziona dezan, hizkuntza bat esleitu behar diezu zure eduki guztiei."
+
+#: src/modules/wizard/view-wizard-step-home-page.php:97
+msgid "If you add a new language, don't forget to translate your homepage."
+msgstr "Hizkuntza berri bat gehitzen baduzu, ez ahaztu hasierako orria itzultzeaz."
+
+#: src/modules/wizard/view-wizard-step-home-page.php:93
+msgid "One language is well defined and assigned to your home page."
+msgstr "Hizkuntza bat ondo definituta dago eta zure hasierako orrialdeari esleituta dago."
+
+#: src/modules/wizard/view-wizard-step-home-page.php:43
+msgid "After the pages is created, it is up to you to put the translated content in each page linked to each language."
+msgstr "Orrialdeak sortu ondoren, zure esku dago itzulitako edukia hizkuntza bakoitzari lotutako orrialde bakoitzean jartzea."
+
+#: src/modules/wizard/view-wizard-step-languages.php:26
+msgid "First we are going to define the languages that you will use on your website."
+msgstr "Lehenik eta behin, zure webgunean erabiliko dituzun hizkuntzak definituko ditugu."
+
+#. translators: %1$s: is a language flag image, %2$s: is a language native name
+#: src/modules/wizard/view-wizard-step-languages.php:98
+msgid "You selected %1$s %2$s but you didn't add it to the list before continuing to the next step."
+msgstr "%1$s %2$s hautatu duzu, baina ez duzu zerrendara gehitu hurrengo urratsera jarraitu aurretik."
+
+#: src/license.php:297
+msgid "Your license key has been disabled."
+msgstr "Zure lizentzia-gakoa desgaitu da."
+
+#: src/admin/admin-filters.php:143
+msgid "Privacy Policy Page"
+msgstr "Pribatutasun Politika Orria"
+
+#: src/settings/flags.php:179
+msgid "North Macedonia"
+msgstr "Ipar Mazedonia"
+
+#. translators: %1$s and %2$s are Polylang version numbers
+#: src/install/upgrade.php:77
+msgid "Before upgrading to %2$s, please upgrade to %1$s."
+msgstr "%2$s-ra eguneratu aurretik, mesedez, eguneratu %1$s-ra."
+
+#. translators: %s is a comma separated list of native language names
+#: src/admin/admin-static-pages.php:154
+msgid "You must translate your static front page in %s."
+msgstr "Zure orri nagusi estatikoa %s-n itzuli behar duzu."
+
+#: src/settings/settings-module.php:348
+msgid "To enable this feature, you need Polylang Pro."
+msgstr "Ezaugarri hau gaitzeko, Polylang Pro behar duzu."
+
+#. translators: %1$s is a date, %2$s is link start tag, %3$s is link end tag.
+#: src/license.php:345
+msgid "Your license key will expire soon! Precisely, it will expire on %1$s. %2$sRenew your license key today!%3$s"
+msgstr "Zure lizentzia gakoa laster iraungiko da! Zehazki, %1$s-an iraungiko da. %2$sBerritu zure lizentzia-giltza gaur!%3$s"
+
+#: src/admin/admin-classic-editor.php:372
+msgid "If you attempt to modify them anyway, your changes will not be saved."
+msgstr "Hala ere aldatzen saiatzen bazara, aldaketak ez dira gordeko."
+
+#. Author of the plugin
+#: polylang.php
+msgid "WP SYNTEX"
+msgstr "WP SYNTEX"
+
+#. translators: accessibility text
+#: src/admin/admin-notices.php:224 src/modules/wizard/wizard.php:383
+#: src/modules/wizard/wizard.php:484 src/modules/wizard/wizard.php:676
+#: src/settings/settings.php:312
+msgid "Dismiss this notice."
+msgstr "Baztertu ohar hau."
+
+#: src/filters.php:360
+msgid "User"
+msgstr "Erabiltzailea"
+
+#. translators: %s is a language native name
+#: src/filters.php:351
+msgid "User description - %s"
+msgstr "Erabiltzailearen deskribapena - %s"
+
+#: src/filters.php:327
+msgid "Translated user descriptions"
+msgstr "Erabiltzaileen deskribapen itzuliak"
+
+#: src/settings/flags.php:47
+msgid "Tibet"
+msgstr "Tibet"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: polylang.php
+msgid "https://polylang.pro"
+msgstr "https://polylang.pro"
+
+#: src/settings/settings-module.php:350
+msgid "Upgrade now."
+msgstr "Bertsio-berritu orain."
+
+#: src/install/plugin-updater.php:574
+msgid "Error"
+msgstr "Errorea"
+
+#. translators: %1$s is link start tag, %2$s is link end tag.
+#: src/settings/view-about.php:23
+msgid "Support and extra features are available to %1$sPolylang Pro%2$s users."
+msgstr "Laguntza eta funtzio gehigarriak eskuragarri daude %1$sPolylang Pro%2$s erabiltzaileentzat."
+
+#. translators: %s is a date
+#: src/license.php:353
+msgid "Your license key expires on %s."
+msgstr "Zure lizentzia gakoa %s-an iraungitzen da."
+
+#: src/license.php:340
+msgid "The license key never expires."
+msgstr "Lizentzia gakoa ez da inoiz iraungitzen."
+
+#. translators: %s is a product name
+#: src/license.php:322
+msgid "This is not a %s license key."
+msgstr "Hau ez da %s lizentzia gakoa."
+
+#: src/settings/settings-licenses.php:38
+msgid "License keys"
+msgstr "Lizentzia gakoak"
+
+#: src/modules/share-slug/settings-preview-share-slug.php:38
+msgid "Share slugs"
+msgstr "Partekatu slugak"
+
+#: src/modules/translate-slugs/settings-preview-translate-slugs.php:38
+msgid "Translate slugs"
+msgstr "Itzuli slug-ak"
+
+#: src/install/plugin-updater.php:574
+msgid "You do not have permission to install plugin updates"
+msgstr "Ez duzu plugin eguneraketak instalatzeko baimenik."
+
+#: src/settings/settings-licenses.php:39
+msgid "Manage licenses for Polylang Pro and add-ons."
+msgstr "Kudeatu Polylang Pro eta gehigarrien lizentziak."
+
+#. translators: Post calendar label. %s: Date.
+#: src/Widgets/Calendar.php:330
+msgid "Posts published on %s"
+msgstr "%s-n argitaratutako argitalpenak"
+
+#: src/Widgets/Calendar.php:328
+msgctxt "daily archives date format"
+msgid "F j, Y"
+msgstr "Y-m-d"
+
+#. translators: accessibility text
+#: src/settings/table-string.php:386
+msgid "Filter by group"
+msgstr "Iragazi taldearen arabera"
+
+#: src/settings/view-tab-lang.php:146
+msgid "Choose a flag for the language."
+msgstr "Aukeratu hizkuntzarentzako bandera bat."
+
+#. translators:  accessibility text, %s is a string potentially in any language
+#: src/settings/table-string.php:129
+msgid "Select %s"
+msgstr "%s aukeratu"
+
+#: src/settings/table-settings.php:149
+msgid "Description"
+msgstr "Deskribapena"
+
+#: src/settings/table-settings.php:148
+msgid "Module"
+msgstr "Modulua"
+
+#: src/settings/settings-module.php:170
+msgid "Save Changes"
+msgstr "Gorde aldaketak"
+
+#: src/settings/settings-module.php:169 js/build/block-editor.js:134
+#: js/build/classic-editor.js:77
+msgid "Cancel"
+msgstr "Ezeztatu"
+
+#: src/settings/table-languages.php:214
+msgid "Delete this language and all its associated data"
+msgstr "Ezabatu hizkuntza hau eta hari lotutako datu guztiak"
+
+#. translators: accessibility text, %s is a native language name
+#: src/settings/table-languages.php:120
+msgid "Choose %s as default language"
+msgstr "Aukeratu %s hizkuntza lehenetsi gisa"
+
+#: src/settings/table-languages.php:117
+msgid "Select as default language"
+msgstr "Hautatu hizkuntza lehenetsi gisa"
+
+#: src/settings/table-languages.php:96 src/settings/table-languages.php:208
+msgid "Edit this language"
+msgstr "Editatu hizkuntza hau"
+
+#: src/settings/settings-url.php:39
+msgid "Decide how your URLs will look like."
+msgstr "Erabaki nolako itxura izango duten zure URLak."
+
+#. translators: %s is a native language name.
+#: src/Options/Business/Domains.php:123
+msgid "Please enter a valid URL for %s."
+msgstr "Mesedez, sartu %s-rako URL baliodun bat."
+
+#. translators: %s is a URL.
+#: src/Options/Business/Domains.php:154
+msgid "Polylang was unable to access the %s URL. Please check that the URL is valid."
+msgstr "Polylang-ek ezin izan du %s URLa atzitu. Mesedez, egiaztatu URLa baliozkoa dela."
+
+#: src/modules/wizard/view-wizard-step-untranslated-contents.php:18
+#: src/settings/settings.php:328
+msgid "There are posts, pages, categories or tags without language."
+msgstr "Hizkuntzarik gabeko argitalpenak, orrialdeak, kategoriak edo etiketak daude."
+
+#: src/settings/settings.php:330
+msgid "You can set them all to the default language."
+msgstr "Guztiak lehenetsitako hizkuntzara ezar ditzakezu."
+
+#: src/settings/settings-module.php:165
+msgid "Deactivated"
+msgstr "Ezgaitua"
+
+#: src/settings/settings-module.php:160
+msgid "Activate this module"
+msgstr "Aktibatu modulu hau"
+
+#: src/settings/flags.php:285
+msgid "Zambia"
+msgstr "Zambia"
+
+#: src/settings/flags.php:286
+msgid "Zimbabwe"
+msgstr "Zimbabwe"
+
+#: src/license.php:337 src/settings/settings-module.php:156
+msgid "Deactivate"
+msgstr "Ezgaitu"
+
+#: src/settings/settings-module.php:154
+msgid "Deactivate this module"
+msgstr "Desaktibatu modulu hau"
+
+#: src/settings/settings-module.php:148
+msgid "Configure this module"
+msgstr "Konfiguratu modulu hau"
+
+#: src/settings/settings-cpt.php:59
+msgid "Custom post types and Taxonomies"
+msgstr "Bidalketa pertsonalizatu motak eta taxonomiak"
+
+#: src/settings/settings-cpt.php:60
+msgid "Activate languages and translations management for the custom post types and the taxonomies."
+msgstr "Aktibatu hizkuntzak eta itzulpenen kudeaketa bidalketa mota pertsonalizatu eta taxonomietarako."
+
+#: src/settings/flags.php:282
+msgid "Yemen"
+msgstr "Yemen"
+
+#: src/settings/flags.php:283
+msgid "Mayotte"
+msgstr "Mayotte"
+
+#: src/settings/flags.php:284
+msgid "South Africa"
+msgstr "Hegoafrika"
+
+#: src/settings/flags.php:279
+msgid "Vanuatu"
+msgstr "Vanuatu"
+
+#: src/settings/flags.php:280
+msgid "Wallis and Futuna"
+msgstr "Wallis eta Futuna"
+
+#: src/settings/flags.php:281
+msgid "Western Samoa"
+msgstr "Samoa Mendebaldea"
+
+#: src/settings/flags.php:108
+msgid "Wales"
+msgstr "Gales"
+
+#: src/settings/flags.php:274
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent eta Grenadinak"
+
+#: src/settings/flags.php:275
+msgid "Venezuela"
+msgstr "Venezuela"
+
+#: src/settings/flags.php:276
+msgid "British Virgin Islands"
+msgstr "Birjina britainiar uharteak"
+
+#: src/settings/flags.php:278
+msgid "Vietnam"
+msgstr "Vietnam"
+
+#: src/settings/flags.php:145
+msgid "Veneto"
+msgstr "Veneto"
+
+#: src/settings/flags.php:277
+msgid "United States Virgin Islands"
+msgstr "Ameriketako Estatu Batuetako Birjina Uharteak"
+
+#: src/settings/flags.php:270
+msgid "Uruguay"
+msgstr "Uruguai"
+
+#: src/settings/flags.php:271
+msgid "Uzbekistan"
+msgstr "Uzbekistan"
+
+#: src/settings/flags.php:273
+msgid "Vatican"
+msgstr "Vatikanoa"
+
+#: src/settings/flags.php:267
+msgid "Ukraine"
+msgstr "Ukraina"
+
+#: src/settings/flags.php:268
+msgid "Uganda"
+msgstr "Uganda"
+
+#: src/settings/flags.php:269
+msgid "United States"
+msgstr "Ameriketako Estatu Batuak"
+
+#: src/settings/flags.php:263
+msgid "Trinidad and Tobago"
+msgstr "Trinidad eta Tobago"
+
+#: src/settings/flags.php:264
+msgid "Tuvalu"
+msgstr "Tuvalu"
+
+#: src/settings/flags.php:265
+msgid "Taiwan"
+msgstr "Taiwan"
+
+#: src/settings/flags.php:266
+msgid "Tanzania"
+msgstr "Tanzania"
+
+#: src/settings/flags.php:260
+msgid "Tunisia"
+msgstr "Tunisia"
+
+#: src/settings/flags.php:261
+msgid "Tonga"
+msgstr "Tonga"
+
+#: src/settings/flags.php:262
+msgid "Turkey"
+msgstr "Turkia"
+
+#: src/settings/flags.php:256
+msgid "Tajikistan"
+msgstr "Tadjikistan"
+
+#: src/settings/flags.php:257
+msgid "Tokelau"
+msgstr "Tokelau"
+
+#: src/settings/flags.php:258
+msgid "Timor-Leste"
+msgstr "Timor-Leste"
+
+#: src/settings/flags.php:259
+msgid "Turkmenistan"
+msgstr "Turkmenistan"
+
+#: src/settings/flags.php:252
+msgid "Chad"
+msgstr "Txad"
+
+#: src/settings/flags.php:253
+msgid "French Southern Territories"
+msgstr "Frantziaren lurralde austral eta antartikoak"
+
+#: src/settings/flags.php:254
+msgid "Togo"
+msgstr "Togo"
+
+#: src/settings/flags.php:255
+msgid "Thailand"
+msgstr "Tailandia"
+
+#: src/settings/flags.php:249
+msgid "Syria"
+msgstr "Siria"
+
+#: src/settings/flags.php:250
+msgid "Swaziland"
+msgstr "Swazilandia"
+
+#: src/settings/flags.php:251
+msgid "Turks and Caicos Islands"
+msgstr "Turks eta Caicos Irlak"
+
+#: src/settings/flags.php:245
+msgid "Suriname"
+msgstr "Surinam"
+
+#: src/settings/flags.php:246
+msgid "South Sudan"
+msgstr "Sudan Hegoaldea"
+
+#: src/settings/flags.php:248
+msgid "El Salvador"
+msgstr "El Salvador"
+
+#: src/settings/flags.php:247
+msgid "São Tomé and Príncipe"
+msgstr "São Tomé eta Príncipe"
+
+#: src/settings/flags.php:243
+msgid "Senegal"
+msgstr "Senegal"
+
+#: src/settings/flags.php:244
+msgid "Somalia"
+msgstr "Somalia"
+
+#: src/settings/flags.php:238
+msgid "Saint Helena"
+msgstr "Santa Helena"
+
+#: src/settings/flags.php:239
+msgid "Slovenia"
+msgstr "Eslovenia"
+
+#: src/settings/flags.php:240
+msgid "Slovakia"
+msgstr "Eslovakia"
+
+#: src/settings/flags.php:241
+msgid "Sierra Leone"
+msgstr "Sierra Leona"
+
+#: src/settings/flags.php:242
+msgid "San Marino"
+msgstr "San Marino"
+
+#: src/settings/flags.php:236
+msgid "Sweden"
+msgstr "Suedia"
+
+#: src/settings/flags.php:237
+msgid "Singapore"
+msgstr "Singapur"
+
+#: src/settings/flags.php:233
+msgid "Solomon Islands"
+msgstr "Salomon uharteak"
+
+#: src/settings/flags.php:234
+msgid "Seychelles"
+msgstr "Seychelleak"
+
+#: src/settings/flags.php:235
+msgid "Sudan"
+msgstr "Sudan"
+
+#: src/settings/flags.php:107
+msgid "Scotland"
+msgstr "Eskozia"
+
+#: src/settings/flags.php:226
+msgid "Russia"
+msgstr "Errusia"
+
+#: src/settings/flags.php:231
+msgid "Rwanda"
+msgstr "Ruanda"
+
+#: src/settings/flags.php:232
+msgid "Saudi Arabia"
+msgstr "Saudi Arabia"
+
+#: src/settings/flags.php:55
+msgid "Quebec"
+msgstr "Quebec"
+
+#: src/settings/flags.php:224
+msgid "Romania"
+msgstr "Errumania"
+
+#: src/settings/flags.php:225
+msgid "Serbia"
+msgstr "Serbia"
+
+#: src/settings/flags.php:221
+msgid "Belau"
+msgstr "Palau"
+
+#: src/settings/flags.php:222
+msgid "Paraguay"
+msgstr "Paraguai"
+
+#: src/settings/flags.php:223
+msgid "Qatar"
+msgstr "Katar"
+
+#: src/settings/flags.php:219
+msgid "Palestinian Territory"
+msgstr "Pakistaneko lurraldea"
+
+#: src/settings/flags.php:220
+msgid "Portugal"
+msgstr "Portugal"
+
+#: src/settings/flags.php:216
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint-Pierre eta Mikelune"
+
+#: src/settings/flags.php:217
+msgid "Pitcairn"
+msgstr "Pitcairn"
+
+#: src/settings/flags.php:218
+msgid "Puerto Rico"
+msgstr "Puerto Rico"
+
+#: src/settings/flags.php:213
+msgid "Philippines"
+msgstr "Filipinak"
+
+#: src/settings/flags.php:214
+msgid "Pakistan"
+msgstr "Pakistan"
+
+#: src/settings/flags.php:215
+msgid "Poland"
+msgstr "Polonia"
+
+#: src/settings/flags.php:210
+msgid "Peru"
+msgstr "Peru"
+
+#: src/settings/flags.php:211
+msgid "French Polynesia"
+msgstr "Polinesia Frantsesa"
+
+#: src/settings/flags.php:212
+msgid "Papua New Guinea"
+msgstr "Papua Ginea Berria"
+
+#: src/settings/flags.php:206
+msgid "New Zealand"
+msgstr "Zeelanda Berria"
+
+#: src/settings/flags.php:208
+msgid "Oman"
+msgstr "Oman"
+
+#: src/settings/flags.php:209
+msgid "Panama"
+msgstr "Panama"
+
+#: src/settings/flags.php:207
+msgid "Occitania"
+msgstr "Okzitania"
+
+#: src/settings/flags.php:204
+msgid "Nauru"
+msgstr "Nauru"
+
+#: src/settings/flags.php:205
+msgid "Niue"
+msgstr "Niue"
+
+#: src/settings/flags.php:201
+msgid "Netherlands"
+msgstr "Herbehereak"
+
+#: src/settings/flags.php:202
+msgid "Norway"
+msgstr "Norvegia"
+
+#: src/settings/flags.php:203
+msgid "Nepal"
+msgstr "Nepal"
+
+#: src/settings/flags.php:197
+msgid "Niger"
+msgstr "Niger"
+
+#: src/settings/flags.php:198
+msgid "Norfolk Island"
+msgstr "Norfolk irla"
+
+#: src/settings/flags.php:199
+msgid "Nigeria"
+msgstr "Nigeria"
+
+#: src/settings/flags.php:200
+msgid "Nicaragua"
+msgstr "Nikaragua"
+
+#: src/settings/flags.php:193
+msgid "Malaysia"
+msgstr "Malasia"
+
+#: src/settings/flags.php:194
+msgid "Mozambique"
+msgstr "Mozambike"
+
+#: src/settings/flags.php:195
+msgid "Namibia"
+msgstr "Namibia"
+
+#: src/settings/flags.php:196
+msgid "New Caledonia"
+msgstr "Kaledonia berria"
+
+#: src/settings/flags.php:190
+msgid "Maldives"
+msgstr "Maldivak"
+
+#: src/settings/flags.php:191
+msgid "Malawi"
+msgstr "Malawi"
+
+#: src/settings/flags.php:192
+msgid "Mexico"
+msgstr "Mexiko"
+
+#: src/settings/flags.php:189
+msgid "Mauritius"
+msgstr "Maurizio"
+
+#: src/settings/flags.php:186
+msgid "Mauritania"
+msgstr "Mauritania"
+
+#: src/settings/flags.php:187
+msgid "Montserrat"
+msgstr "Montserrat"
+
+#: src/settings/flags.php:188
+msgid "Malta"
+msgstr "Malta"
+
+#: src/settings/flags.php:184
+msgid "Northern Mariana Islands"
+msgstr "Ipar Mariana uharteak"
+
+#: src/settings/flags.php:185
+msgid "Martinique"
+msgstr "Martinika"
+
+#: src/settings/flags.php:181
+msgid "Myanmar"
+msgstr "Myanmar"
+
+#: src/settings/flags.php:182
+msgid "Mongolia"
+msgstr "Mongolia"
+
+#: src/settings/flags.php:183
+msgid "Macao"
+msgstr "Makao"
+
+#: src/settings/flags.php:178
+msgid "Marshall Islands"
+msgstr "Marshall uharteak"
+
+#: src/settings/flags.php:180
+msgid "Mali"
+msgstr "Mali"
+
+#: src/settings/flags.php:175
+msgid "Moldova"
+msgstr "Moldavia"
+
+#: src/settings/flags.php:176
+msgid "Montenegro"
+msgstr "Montenegro"
+
+#: src/settings/flags.php:177
+msgid "Madagascar"
+msgstr "Madagaskar"
+
+#: src/settings/flags.php:172
+msgid "Libya"
+msgstr "Libia"
+
+#: src/settings/flags.php:173
+msgid "Morocco"
+msgstr "Maroko"
+
+#: src/settings/flags.php:174
+msgid "Monaco"
+msgstr "Monako"
+
+#: src/settings/flags.php:170
+msgid "Luxembourg"
+msgstr "Luxenburgo"
+
+#: src/settings/flags.php:171
+msgid "Latvia"
+msgstr "Letonia"
+
+#: src/settings/flags.php:167
+msgid "Liberia"
+msgstr "Liberia"
+
+#: src/settings/flags.php:168
+msgid "Lesotho"
+msgstr "Lesotho"
+
+#: src/settings/flags.php:169
+msgid "Lithuania"
+msgstr "Lituania"
+
+#: src/settings/flags.php:164
+msgid "Saint Lucia"
+msgstr "Santa Luzia"
+
+#: src/settings/flags.php:165
+msgid "Liechtenstein"
+msgstr "Liechtenstein"
+
+#: src/settings/flags.php:166
+msgid "Sri Lanka"
+msgstr "Sri Lanka"
+
+#: src/settings/flags.php:161
+msgid "Kazakhstan"
+msgstr "Kazakhstan"
+
+#: src/settings/flags.php:162
+msgid "Laos"
+msgstr "Laos"
+
+#: src/settings/flags.php:163
+msgid "Lebanon"
+msgstr "Libano"
+
+#: src/settings/flags.php:159
+msgid "Kuwait"
+msgstr "Kuwait"
+
+#: src/settings/flags.php:160
+msgid "Cayman Islands"
+msgstr "Kaiman uharteak"
+
+#: src/settings/flags.php:139
+msgid "Kurdistan"
+msgstr "Kurdistan"
+
+#: src/settings/flags.php:156
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts eta Nevis"
+
+#: src/settings/flags.php:157
+msgid "North Korea"
+msgstr "Ipar Korea"
+
+#: src/settings/flags.php:158
+msgid "South Korea"
+msgstr "Hego Korea"
+
+#: src/settings/flags.php:153
+msgid "Cambodia"
+msgstr "Kanbodia"
+
+#: src/settings/flags.php:154
+msgid "Kiribati"
+msgstr "Kiribati"
+
+#: src/settings/flags.php:155
+msgid "Comoros"
+msgstr "Komoreak"
+
+#: src/settings/flags.php:149
+msgid "Jordan"
+msgstr "Jordania"
+
+#: src/settings/flags.php:150
+msgid "Japan"
+msgstr "Japonia"
+
+#: src/settings/flags.php:151
+msgid "Kenya"
+msgstr "Kenia"
+
+#: src/settings/flags.php:152
+msgid "Kyrgyzstan"
+msgstr "Kirgizistan"
+
+#: src/settings/flags.php:148
+msgid "Jamaica"
+msgstr "Jamaika"
+
+#: src/settings/flags.php:138
+msgid "Iraq"
+msgstr "Irak"
+
+#: src/settings/flags.php:140
+msgid "Iran"
+msgstr "Iran"
+
+#: src/settings/flags.php:141
+msgid "Iceland"
+msgstr "Islandia"
+
+#: src/settings/flags.php:142
+msgid "Italy"
+msgstr "Italia"
+
+#: src/settings/flags.php:134
+msgid "Israel"
+msgstr "Israel"
+
+#: src/settings/flags.php:135
+msgid "India"
+msgstr "India"
+
+#: src/settings/flags.php:136
+msgid "British Indian Ocean Territory"
+msgstr "Indiako Ozeanoko Britainiar Lurraldea"
+
+#: src/settings/flags.php:130
+msgid "Haiti"
+msgstr "Haiti"
+
+#: src/settings/flags.php:131
+msgid "Hungary"
+msgstr "Hungaria"
+
+#: src/settings/flags.php:132
+msgid "Indonesia"
+msgstr "Indonesia"
+
+#: src/settings/flags.php:133
+msgid "Republic of Ireland"
+msgstr "Irlandako Errepublika"
+
+#: src/settings/flags.php:127
+msgid "Heard Island and McDonald Islands"
+msgstr "Heard eta McDonald uharteak"
+
+#: src/settings/flags.php:128
+msgid "Honduras"
+msgstr "Honduras"
+
+#: src/settings/flags.php:129
+msgid "Croatia"
+msgstr "Kroazia"
+
+#: src/settings/flags.php:126
+msgid "Hong Kong"
+msgstr "Hong Kong"
+
+#: src/settings/flags.php:123
+msgid "Guinea-Bissau"
+msgstr "Ginea-Bissau"
+
+#: src/settings/flags.php:124
+msgid "Guyana"
+msgstr "Guyana"
+
+#: src/settings/flags.php:122
+msgid "Guam"
+msgstr "Guam"
+
+#: src/settings/flags.php:121
+msgid "Guatemala"
+msgstr "Guatemala"
+
+#: src/settings/flags.php:120
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Hego Georgia eta Hego Sandwich uharteak"
+
+#: src/settings/flags.php:118
+msgid "Equatorial Guinea"
+msgstr "Ekuatore Ginea"
+
+#: src/settings/flags.php:119
+msgid "Greece"
+msgstr "Grezia"
+
+#: src/settings/flags.php:115
+msgid "Gambia"
+msgstr "Gambia"
+
+#: src/settings/flags.php:116
+msgid "Guinea"
+msgstr "Ginea"
+
+#: src/settings/flags.php:117
+msgid "Guadeloupe"
+msgstr "Guadalupe"
+
+#: src/settings/flags.php:113
+msgid "Gibraltar"
+msgstr "Gibraltar"
+
+#: src/settings/flags.php:114
+msgid "Greenland"
+msgstr "Groenlandia"
+
+#: src/settings/flags.php:110
+msgid "Georgia"
+msgstr "Georgia"
+
+#: src/settings/flags.php:112
+msgid "Ghana"
+msgstr "Ghana"
+
+#: src/settings/flags.php:104
+msgid "United Kingdom"
+msgstr "Erresuma Batua"
+
+#: src/settings/flags.php:109
+msgid "Grenada"
+msgstr "Grenada"
+
+#: src/settings/flags.php:90
+msgid "Galicia"
+msgstr "Galizia"
+
+#: src/settings/flags.php:99
+msgid "Faroe Islands"
+msgstr "Faroeak"
+
+#: src/settings/flags.php:100
+msgid "France"
+msgstr "Frantzia"
+
+#: src/settings/flags.php:103
+msgid "Gabon"
+msgstr "Gabon"
+
+#: src/settings/flags.php:97
+msgid "Falkland Islands"
+msgstr "Falklandak"
+
+#: src/settings/flags.php:98
+msgid "Micronesia"
+msgstr "Mikronesia"
+
+#: src/settings/flags.php:94
+msgid "Ethiopia"
+msgstr "Etiopia"
+
+#: src/settings/flags.php:95
+msgid "Finland"
+msgstr "Finlandia"
+
+#: src/settings/flags.php:96
+msgid "Fiji"
+msgstr "Fiji Uharteak"
+
+#: src/settings/flags.php:84
+msgid "Esperanto"
+msgstr "Esperanto"
+
+#: src/settings/flags.php:85
+msgid "Eritrea"
+msgstr "Eritrea"
+
+#: src/settings/flags.php:86
+msgid "Spain"
+msgstr "Espainia"
+
+#: src/settings/flags.php:106
+msgid "England"
+msgstr "Ingalaterra"
+
+#: src/settings/flags.php:81
+msgid "Estonia"
+msgstr "Estonia"
+
+#: src/settings/flags.php:82
+msgid "Egypt"
+msgstr "Egipto"
+
+#: src/settings/flags.php:83
+msgid "Western Sahara"
+msgstr "Mendebaldeko Sahara"
+
+#: src/settings/flags.php:78
+msgid "Dominican Republic"
+msgstr "Dominikar Errepublika"
+
+#: src/settings/flags.php:79
+msgid "Algeria"
+msgstr "Aljeria"
+
+#: src/settings/flags.php:80
+msgid "Ecuador"
+msgstr "Ekuador"
+
+#: src/settings/flags.php:77
+msgid "Dominica"
+msgstr "Dominika"
+
+#: src/settings/flags.php:76
+msgid "Denmark"
+msgstr "Danimarka"
+
+#: src/settings/flags.php:74
+msgid "Germany"
+msgstr "Alemania"
+
+#: src/settings/flags.php:75
+msgid "Djibouti"
+msgstr "Djibuti"
+
+#: src/settings/flags.php:70
+msgid "Christmas Island"
+msgstr "Christmas uhartea"
+
+#: src/settings/flags.php:71
+msgid "Cyprus"
+msgstr "Zipre"
+
+#: src/settings/flags.php:73
+msgid "Czech Republic"
+msgstr "Txekiar errepublika"
+
+#: src/settings/flags.php:68
+msgid "Cuba"
+msgstr "Kuba"
+
+#: src/settings/flags.php:69
+msgid "Cape Verde"
+msgstr "Cabo Verde"
+
+#: src/settings/flags.php:65
+msgid "China"
+msgstr "Txina"
+
+#: src/settings/flags.php:66
+msgid "Colombia"
+msgstr "Kolonbia"
+
+#: src/settings/flags.php:67
+msgid "Costa Rica"
+msgstr "Costa Rica"
+
+#: src/settings/flags.php:63
+msgid "Chile"
+msgstr "Txile"
+
+#: src/settings/flags.php:64
+msgid "Cameroon"
+msgstr "Kamerun"
+
+#: src/settings/flags.php:61
+msgid "Ivory Coast"
+msgstr "Boli Kosta"
+
+#: src/settings/flags.php:62
+msgid "Cook Islands"
+msgstr "Cook uharteak"
+
+#: src/settings/flags.php:58
+msgid "Central African Republic"
+msgstr "Afrika Erdiko Errepublika"
+
+#: src/settings/flags.php:60
+msgid "Switzerland"
+msgstr "Suitza"
+
+#: src/settings/flags.php:59
+msgid "Congo"
+msgstr "Kongo"
+
+#: src/settings/flags.php:57
+msgid "Democratic Republic of the Congo"
+msgstr "Kongoko Errepublika Demokratikoa"
+
+#: src/settings/flags.php:54
+msgid "Canada"
+msgstr "Kanada"
+
+#: src/settings/flags.php:56
+msgid "Cocos"
+msgstr "Cocos"
+
+#: src/settings/flags.php:89
+msgid "Catalonia"
+msgstr "Katalunia"
+
+#: src/settings/flags.php:52
+msgid "Belarus"
+msgstr "Bielorrusia"
+
+#: src/settings/flags.php:53
+msgid "Belize"
+msgstr "Belize"
+
+#: src/settings/flags.php:49
+msgid "Bahamas"
+msgstr "Bahamak"
+
+#: src/settings/flags.php:50
+msgid "Bhutan"
+msgstr "Bhutan"
+
+#: src/settings/flags.php:51
+msgid "Botswana"
+msgstr "Botswana"
+
+#: src/settings/flags.php:46
+msgid "Bolivia"
+msgstr "Bolibia"
+
+#: src/settings/flags.php:48
+msgid "Brazil"
+msgstr "Brasil"
+
+#: src/settings/flags.php:45
+msgid "Brunei"
+msgstr "Brunei"
+
+#: src/settings/flags.php:44
+msgid "Bermuda"
+msgstr "Bermuda"
+
+#: src/settings/flags.php:42
+msgid "Burundi"
+msgstr "Burundi"
+
+#: src/settings/flags.php:43
+msgid "Benin"
+msgstr "Benin"
+
+#: src/settings/flags.php:39
+msgid "Burkina Faso"
+msgstr "Burkina Faso"
+
+#: src/settings/flags.php:40
+msgid "Bulgaria"
+msgstr "Bulgaria"
+
+#: src/settings/flags.php:41
+msgid "Bahrain"
+msgstr "Bahrain"
+
+#: src/settings/flags.php:37
+msgid "Bangladesh"
+msgstr "Bangladesh"
+
+#: src/settings/flags.php:38
+msgid "Belgium"
+msgstr "Belgika"
+
+#: src/settings/flags.php:36
+msgid "Barbados"
+msgstr "Barbados"
+
+#: src/settings/flags.php:34
+msgid "Azerbaijan"
+msgstr "Azerbaijan"
+
+#: src/settings/flags.php:35
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia-Herzegovina"
+
+#: src/settings/flags.php:33
+msgid "Åland Islands"
+msgstr "Åland uharteak"
+
+#: src/settings/flags.php:92
+msgid "Basque Country"
+msgstr "Euskal Herria"
+
+#: src/settings/flags.php:32
+msgid "Aruba"
+msgstr "Aruba"
+
+#: src/settings/flags.php:31
+msgid "Australia"
+msgstr "Australia"
+
+#: src/settings/flags.php:29
+msgid "American Samoa"
+msgstr "Ameriketako Samoa"
+
+#: src/settings/flags.php:30
+msgid "Austria"
+msgstr "Austria"
+
+#: src/settings/flags.php:25
+msgid "Netherlands Antilles"
+msgstr "Holandarren Antillak"
+
+#: src/settings/flags.php:26
+msgid "Angola"
+msgstr "Angola"
+
+#: src/settings/flags.php:27
+msgid "Argentina"
+msgstr "Argentina"
+
+#: src/settings/flags.php:23
+msgid "Albania"
+msgstr "Albania"
+
+#: src/settings/flags.php:24
+msgid "Armenia"
+msgstr "Armenia"
+
+#: src/settings/flags.php:20
+msgid "Afghanistan"
+msgstr "Afganistan"
+
+#: src/settings/flags.php:21
+msgid "Antigua and Barbuda"
+msgstr "Antigua eta Barbuda"
+
+#: src/settings/flags.php:22
+msgid "Anguilla"
+msgstr "Angila"
+
+#: src/settings/flags.php:19
+msgid "United Arab Emirates"
+msgstr "Arabiar Emirrerri Batuak"
+
+#: src/settings/flags.php:18
+msgid "Andorra"
+msgstr "Andorra"
+
+#: src/admin/admin-static-pages.php:56
+msgid "Posts Page"
+msgstr "Sarreren orrialdea"
+
+#. translators: accessibility text
+#: src/admin/view-translations-post.php:67
+#: src/admin/view-translations-term.php:81
+msgid "Translation"
+msgstr "Itzulpena"
+
+#: src/admin/admin-static-pages.php:52
+msgid "Front Page"
+msgstr "Azala"
+
+#: src/admin/admin-nav-menu.php:93
+msgid "Add to Menu"
+msgstr "Menura gehitu"
+
+#: src/Model/Languages.php:1085 src/modules/wizard/wizard.php:500
+msgid "The flag does not exist"
+msgstr "Bandera ez da existitzen"
+
+#. translators: accessibility text, %s is a native language name
+#: src/admin/admin-links.php:143
+msgid "Add a translation in %s"
+msgstr "Gehitu itzulpen bat %s-n"
+
+#. translators: accessibility text, %s is a native language name
+#: src/admin/admin-links.php:232 src/admin/admin-links.php:236
+msgid "Edit the translation in %s"
+msgstr "Editatu itzulpena %s-n"
+
+#. translators: accessibility text, %s is a native language name
+#: src/admin/admin-links.php:229
+msgid "Edit this item in %s"
+msgstr "Editatu elementu hau %s-n"
+
+#: src/settings/settings-module.php:162
+msgid "Activate"
+msgstr "Gaitu"
+
+#: src/settings/settings-module.php:164
+msgid "Activated"
+msgstr "Aktibatuta"
+
+#. Plugin Name of the plugin
+#: polylang.php
+msgid "Polylang"
+msgstr "Polylang"
+
+#. Description of the plugin
+#: polylang.php
+msgid "Adds multilingual capability to WordPress"
+msgstr "WordPress-i hizkuntza anitzeko gaitasuna gehitzen dio"
+
+#: src/admin/admin-base.php:713 src/admin/view-translations-media.php:14
+#: src/admin/view-translations-post.php:14
+#: src/admin/view-translations-term.php:18
+#: src/admin/view-translations-term.php:25 src/settings/table-string.php:193
+msgid "Translations"
+msgstr "Itzulpenak"
+
+#: src/settings/settings-licenses.php:43
+msgid "Close"
+msgstr "Itxi"
+
+#: src/admin/admin-base.php:147 src/admin/admin-base.php:708
+#: src/admin/admin-classic-editor.php:79 src/admin/admin-nav-menu.php:83
+#: src/admin/admin-nav-menu.php:86 src/admin/admin-nav-menu.php:126
+#: src/modules/Blocks/Language_Switcher/Navigation/Block.php:215
+#: src/modules/wizard/view-wizard-step-languages.php:28
+#: src/modules/wizard/wizard.php:511 src/nav-menu.php:72
+#: src/settings/settings.php:112
+msgid "Languages"
+msgstr "Hizkuntzak"
+
+#: src/modules/sync/settings-sync.php:103
+msgid "Taxonomies"
+msgstr "Taxonomiak"
+
+#: src/settings/table-languages.php:158
+msgid "Posts"
+msgstr "Bidalketak"
+
+#: src/settings/settings-url.php:83 src/settings/settings-url.php:94
+#: src/settings/settings-url.php:166 src/settings/settings-url.php:181
+msgid "Example:"
+msgstr "Adibidea:"
+
+#: src/modules/sync/settings-sync.php:105
+msgid "Comment status"
+msgstr "Iruzkinaren egoera"
+
+#: src/settings/table-languages.php:154
+msgid "Code"
+msgstr "Txartel Kodea"
+
+#: src/settings/table-languages.php:156 src/settings/view-tab-lang.php:150
+msgid "Order"
+msgstr "Eskaria"
+
+#: src/admin/admin-filters-term.php:485
+msgid "None"
+msgstr "Bat ere ez"
+
+#: src/settings/table-languages.php:210
+msgid "Edit"
+msgstr "Editatu"
+
+#: src/settings/table-languages.php:217 src/settings/table-string.php:352
+msgid "Delete"
+msgstr "Ezabatu"
+
+#: src/settings/table-string.php:191
+msgid "Name"
+msgstr "Izena"
+
+#: src/admin/admin-base.php:716 src/admin/admin.php:104
+#: src/settings/settings-module.php:150
+msgid "Settings"
+msgstr "Ezarpenak"
+
+#: src/settings/table-languages.php:157 src/settings/view-tab-lang.php:124
+msgid "Flag"
+msgstr "Bandera"
+
+#: src/settings/view-tab-lang.php:178
+msgid "Update"
+msgstr "Eguneratu"
+
+#: src/Widgets/Languages.php:185
+msgid "Title:"
+msgstr "Izenburua:"
+
+#: src/Widgets/Languages.php:66
+msgid "Displays a language switcher"
+msgstr "Hizkuntza-hautatzaile bat erakusten du"
+
+#. translators: Calendar caption: 1: Month name, 2: 4-digit year.
+#: src/Widgets/Calendar.php:248
+msgctxt "calendar caption"
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#: src/default-term.php:137
+msgid "Uncategorized"
+msgstr "Sailkatu gabea"
+
+#. translators: Hidden accessibility text.
+#: src/frontend/frontend-filters-search.php:116
+#: src/frontend/frontend-filters-search.php:118
+msgid "Search"
+msgstr "Bilatu"
+
+#: src/settings/view-tab-strings.php:16
+msgid "Search translations"
+msgstr "Bilatu itzulpenak"
+
+#: src/modules/sync/settings-sync.php:31
+msgid "Synchronization"
+msgstr "Sinkronizazioa"
+
+#: src/settings/settings-browser.php:34
+msgid "Detect browser language"
+msgstr "Nabigatzailearen hizkuntza detektatu"
+
+#: src/modules/wizard/view-wizard-step-media.php:17
+#: src/modules/wizard/wizard.php:621 src/settings/settings-media.php:31
+msgid "Media"
+msgstr "Media"
+
+#. translators: %1$s example url when the option is active. %2$s example url
+#. when the option is not active
+#: src/settings/settings-url.php:211
+msgid "Example: %1$s instead of %2$s"
+msgstr "Adibidea: %1$s %2$s-ren ordez"
+
+#: src/settings/settings-cpt.php:131
+msgid "Custom taxonomies"
+msgstr "Taxonomia pertsonalizatuak"
+
+#: src/settings/settings-cpt.php:100
+msgid "Custom post types"
+msgstr "Bidalketa mota pertsonalizatuak"
+
+#: src/settings/view-tab-strings.php:21
+msgid "Clean strings translation database"
+msgstr "Garbitu kateen itzulpen datu-basea"
+
+#: src/settings/view-tab-strings.php:23
+msgid "Use this to remove unused strings from database, for example after a plugin has been uninstalled."
+msgstr "Erabili hau datu-basetik erabili gabeko kateak kentzeko, adibidez plugin bat desinstalatu ondoren."
+
+#: src/install/upgrade.php:74
+msgid "Polylang has been deactivated because you upgraded from a too old version."
+msgstr "Polylang desaktibatu da bertsio oso zahar batetik bertsio-berritu duzulako."
+
+#: src/Options/Business/Force_Lang.php:44 src/settings/settings-url.php:62
+msgid "The language is set from content"
+msgstr "Hizkuntza edukitik ezartzen da"
+
+#: src/settings/view-tab-lang.php:96
+msgid "Language code"
+msgstr "Hizkuntza kodea"
+
+#: src/settings/view-tab-lang.php:103
+msgid "Language code - preferably 2-letters ISO 639-1  (for example: en)"
+msgstr "Hizkuntza kodea - hobe 2 hizkikoa ISO 639-1 (adibidez: en)"
+
+#: src/settings/view-tab-lang.php:53
+#: src/Switcher/Layout/Abstract_Layout.php:160
+#: src/Switcher/Layout/Select.php:57
+msgid "Choose a language"
+msgstr "Aukeratu hizkuntza bat"
+
+#: src/modules/wizard/view-wizard-step-languages.php:50
+#: src/modules/wizard/view-wizard-step-languages.php:54
+#: src/settings/view-tab-lang.php:32 src/settings/view-tab-lang.php:178
+msgid "Add new language"
+msgstr "Gehitu hizkuntza berria"
+
+#: src/settings/view-tab-lang.php:32
+msgid "Edit language"
+msgstr "Hizkuntza editatu"
+
+#: src/settings/table-string.php:190
+msgid "String"
+msgstr "Katea"
+
+#: src/settings/table-languages.php:153 src/settings/view-tab-lang.php:85
+msgid "Locale"
+msgstr "Eskualde-ezarpena"
+
+#: src/settings/table-languages.php:152 src/settings/view-tab-lang.php:74
+msgid "Full name"
+msgstr "Izen-abizenak"
+
+#: src/settings/table-languages.php:216
+msgid "You are about to permanently delete this language. Are you sure?"
+msgstr "Hizkuntza hau behin betiko ezabatuko duzu. Ziur al zaude?"
+
+#: src/settings/table-string.php:405
+msgid "Filter"
+msgstr "Iragazi"
+
+#: src/settings/table-string.php:192
+msgid "Group"
+msgstr "Taldea"
+
+#: src/modules/sync/settings-sync.php:108
+msgid "Published date"
+msgstr "Argitaratze data"
+
+#: src/settings/table-string.php:392
+msgid "View all groups"
+msgstr "Ikusi talde guztiak"
+
+#: src/modules/sync/settings-sync.php:113
+msgid "Featured image"
+msgstr "Nabarmendutako irudia"
+
+#: src/modules/sync/settings-sync.php:112
+msgid "Page order"
+msgstr "Orrialdeen hurrenkera"
+
+#: src/modules/sync/settings-sync.php:111
+msgid "Page template"
+msgstr "Orrialde txantiloia"
+
+#: src/modules/sync/settings-sync.php:110
+msgid "Page parent"
+msgstr "Orrialde gurasoa"
+
+#: src/modules/sync/settings-sync.php:109
+msgid "Post format"
+msgstr "Bidalketa formatua"
+
+#: src/modules/sync/settings-sync.php:107
+msgid "Sticky posts"
+msgstr "Bidalketa itsaskorra"
+
+#: src/modules/sync/settings-sync.php:106
+msgid "Ping status"
+msgstr "Ping egoera"
+
+#: src/modules/sync/settings-sync.php:104
+msgid "Custom fields"
+msgstr "Eremu pertsonalizatuak"
+
+#: src/settings/settings-licenses.php:113 src/settings/settings-module.php:288
+msgid "Settings saved."
+msgstr "Ezarpenak gorde dira."
+
+#: src/settings/table-string.php:470
+msgid "Translations updated."
+msgstr "Itzulpenak eguneratu dira."
+
+#: src/settings/settings.php:102
+msgid "About Polylang"
+msgstr "Polylang-i buruz"
+
+#: src/settings/settings.php:132
+msgid "Strings translations"
+msgstr "Kateen itzulpenak"
+
+#: src/admin/admin-base.php:514
+msgid "Show all languages"
+msgstr "Erakutsi hizkuntza guztiak"
+
+#: src/admin/admin-strings.php:70
+msgid "Widget text"
+msgstr "Widgetaren testua"
+
+#: src/admin/admin-strings.php:69
+msgid "Widget title"
+msgstr "Widgetaren izenburua"
+
+#: src/admin/admin-nav-menu.php:62 src/nav-menu.php:73
+#: src/Widgets/Languages.php:64
+msgid "Language switcher"
+msgstr "Hizkuntza-hautatzailea"
+
+#: src/Model/Languages.php:1073 src/modules/wizard/wizard.php:499
+msgid "The language must have a name"
+msgstr "Hizkuntzak izen bat izan behar du"
+
+#: src/Model/Languages.php:1066 src/modules/wizard/wizard.php:498
+msgid "The language code must be unique"
+msgstr "Hizkuntza-kodea bakarra izan behar da"
+
+#: src/Model/Languages.php:1060 src/modules/wizard/wizard.php:497
+msgid "The language code contains invalid characters"
+msgstr "Hizkuntza-kodeak karaktere baliogabeak ditu"
+
+#: src/Model/Languages.php:1055 src/modules/wizard/wizard.php:496
+msgid "Enter a valid WordPress locale"
+msgstr "Sartu WordPressen eskualde-ezarpen baliodun bat"
+
+#: src/admin/admin-classic-editor.php:136
+#: src/admin/admin-filters-columns.php:226 src/admin/admin-filters-media.php:83
+#: src/admin/admin-filters-term.php:142 src/admin/admin-filters-term.php:214
+#: src/modules/wizard/view-wizard-step-languages.php:62
+msgid "Language"
+msgstr "Hizkuntza"
+
+#: src/filters-widgets-options.php:53
+msgid "All languages"
+msgstr "Hizkuntza guztiak"
+
+#: src/settings/settings.php:173
+msgid "Language added."
+msgstr "Hizkuntza gehitu da."
+
+#: src/settings/settings.php:193
+msgid "Language deleted."
+msgstr "Hizkuntza ezabatu da."
+
+#: src/settings/settings.php:205
+msgid "Language updated."
+msgstr "Hizkuntza eguneratu da."
+
+#: src/modules/wizard/wizard.php:495
+msgid "Impossible to add the language."
+msgstr "Ezin izan da hizkuntza gehitu."
+
+#: src/admin/admin-filters-term.php:144 src/admin/admin-filters-term.php:216
+msgid "Sets the language"
+msgstr "Ezarri hizkuntza"
+
+#: src/admin/admin-classic-editor.php:252
+msgid "(no parent)"
+msgstr "(gurasorik ez)"
+
+#: src/admin/admin-filters-columns.php:213
+msgid "&mdash; No Change &mdash;"
+msgstr "&mdash; Aldaketarik ez &mdash;"
+
+#. translators: accessibility text
+#: src/modules/wizard/view-wizard-step-home-page.php:69
+#: src/modules/wizard/view-wizard-step-home-page.php:83
+#: src/modules/wizard/view-wizard-step-home-page.php:114
+#: src/modules/wizard/view-wizard-step-languages.php:71
+#: src/modules/wizard/view-wizard-step-languages.php:86
+#: src/settings/table-languages.php:136 src/settings/table-languages.php:155
+msgid "Default language"
+msgstr "Hizkuntza lehenetsia"
+
+#: src/settings/view-tab-lang.php:107
+msgid "Text direction"
+msgstr "Testuaren norabidea"
+
+#: src/settings/view-tab-lang.php:112
+msgid "left to right"
+msgstr "ezkerretik eskuinera"
+
+#: src/settings/view-tab-lang.php:117
+msgid "right to left"
+msgstr "eskuinetik ezkerrera"
+
+#: src/admin/admin-base.php:523 src/admin/admin-base.php:555
+msgid "Filters content by language"
+msgstr "Edukia hizkuntzaren arabera iragazten du"
+
+#: src/settings/settings.php:179
+msgid "The language was created, but the WordPress language file was not downloaded. Please install it manually."
+msgstr "Hizkuntza sortu da, baina WordPress hizkuntza fitxategia ez da deskargatu. Mesedez, instalatu eskuz."
+
+#: src/settings/settings-url.php:38
+msgid "URL modifications"
+msgstr "URL aldaketak"
+
+#: src/settings/settings-url.php:66
+msgid "Posts, pages, categories and tags URLs will not be modified."
+msgstr "Post-en, orrialdeen, kategorien eta etiketen URLak ez dira aldatuko."
+
+#: src/Options/Business/Force_Lang.php:53 src/settings/settings-url.php:101
+msgid "The language is set from different domains"
+msgstr "Hizkuntza domeinu ezberdinetatik ezartzen da"
+
+#: src/settings/settings-url.php:79
+msgid "The language is set from the code in the URL"
+msgstr "Hizkuntza URLan dagoen kodearen bidez ezartzen da"
+
+#: src/Options/Business/Force_Lang.php:47 src/settings/settings-url.php:79
+msgid "The language is set from the directory name in pretty permalinks"
+msgstr "Hizkuntza karpeta izenetatik ezartzen da, esteka iraunkor politak erabiliz"
+
+#: src/Options/Business/Force_Lang.php:50 src/settings/settings-url.php:90
+msgid "The language is set from the subdomain name in pretty permalinks"
+msgstr "Hizkuntza azpidomeinu izenetik ezartzen da, esteka iraunkor politak erabiliz"
+
+#: src/settings/view-tab-lang.php:157
+msgid "Position of the language in the language switcher"
+msgstr "Hizkuntzaren posizioa hizkuntza-aldatzailean"
+
+#: src/settings/view-tab-lang.php:120
+msgid "Choose the text direction for the language"
+msgstr "Aukeratu hizkuntzaren testuaren norabidea"
+
+#: src/modules/REST/V1/Languages.php:459 src/settings/view-tab-lang.php:81
+msgid "The name is how it is displayed on your site (for example: English)."
+msgstr "Izena zure webgunean nola agertzen den da (adibidez: English)."
+
+#: src/settings/view-tab-lang.php:70
+msgid "You can choose a language in the list or directly edit it below."
+msgstr "Hizkuntza bat aukeratu dezakezu zerrendatik edo zuzenean behean editatu."
+
+#: src/filters-widgets-options.php:68
+msgid "The widget is displayed for:"
+msgstr "Widget-a honetarako bistaratzen da:"
+
+#: src/Options/Business/Hide_Default.php:45 src/settings/settings-url.php:136
+msgid "Hide URL language information for default language"
+msgstr "Ezkutatu URL hizkuntzaren informazioa lehenetsitako hizkuntzarako"

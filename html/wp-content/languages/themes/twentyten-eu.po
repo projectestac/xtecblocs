@@ -1,0 +1,444 @@
+# Translation of Themes - Twenty Ten in Basque
+# This file is distributed under the same license as the Themes - Twenty Ten package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-05-02 12:00:43+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: eu_ES\n"
+"Project-Id-Version: Themes - Twenty Ten\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "The 2010 theme for WordPress is stylish, customizable, simple, and readable -- make it yours with a custom menu, header image, and background. Twenty Ten supports six widgetized areas (two in the sidebar, four in the footer) and featured images (thumbnails for gallery posts and custom header images for posts and pages). It includes stylesheets for print and the admin Visual Editor, special styles for posts in the \"Asides\" and \"Gallery\" categories, and has an optional one-column page template that removes the sidebar."
+msgstr "The 2010 theme for WordPress is stylish, customizable, simple, and readable -- make it yours with a custom menu, header image, and background. Twenty Ten supports six widgetized areas (two in the sidebar, four in the footer) and featured images (thumbnails for gallery posts and custom header images for posts and pages). It includes stylesheets for print and the admin Visual Editor, special styles for posts in the \"Asides\" and \"Gallery\" categories, and has an optional one-column page template that removes the sidebar."
+
+#. Theme Name of the theme
+#: style.css block-patterns.php:20
+#, gp-priority: high
+msgid "Twenty Ten"
+msgstr "Twenty Ten"
+
+#: functions.php:489
+msgid "Your comment is awaiting moderation. This is a preview; your comment will be visible after it has been approved."
+msgstr "Zure iruzkina moderazioaren zain dago. Hau aurreikuspena da soilik, zure iruzkina onartzerakoan egingo da ikusgai."
+
+#. translators: %s: The post title.
+#: comments.php:40
+msgid "One Response to %s"
+msgstr "Erantzun bat %s bidalketan"
+
+#: functions.php:94
+msgid "Blue"
+msgstr "Urdina"
+
+#: functions.php:99
+msgid "Black"
+msgstr "Beltza"
+
+#: functions.php:104
+msgid "Medium Gray"
+msgstr "Gris Ertaina"
+
+#: functions.php:109
+msgid "Light Gray"
+msgstr "Gris Argia"
+
+#: functions.php:114
+msgid "White"
+msgstr "Zuria"
+
+#. Template Name of the theme
+msgid "One column, no sidebar"
+msgstr "Zutabe bakarra, albo-barra gabe"
+
+#. translators: %s: Tag title.
+#: tag.php:18
+msgid "Tag Archives: %s"
+msgstr "Etiketaren artxiboa: %s"
+
+#: sidebar.php:36
+msgid "Meta"
+msgstr "Meta"
+
+#: sidebar.php:29
+msgid "Archives"
+msgstr "Artxiboak"
+
+#: search.php:34
+msgid "Sorry, but nothing matched your search criteria. Please try again with some different keywords."
+msgstr "Barkatu, zure bilaketa irizpidearekin bat datorren emaitzarik ez dago. Mesedez, beste gako-hitzekin saia zaitez berriro."
+
+#: search.php:32
+msgid "Nothing Found"
+msgstr "Ez da ezer aurkitu"
+
+#. translators: %s: Search query.
+#: search.php:19
+msgid "Search Results for: %s"
+msgstr "Bilaketaren emaitzak: %s"
+
+#. translators: 1: CSS classes, 2: Category list.
+#: loop.php:201
+msgid "<span class=\"%1$s\">Tagged</span> %2$s"
+msgstr "<span class=\"%1$s\">Etiketak</span> %2$s"
+
+#. translators: 1: CSS classes, 2: Category list.
+#: loop.php:188
+msgid "<span class=\"%1$s\">Posted in</span> %2$s"
+msgstr "<span class=\"%1$s\">Kategoriak</span> %2$s"
+
+#: loop.php:134
+msgctxt "asides category slug"
+msgid "asides"
+msgstr "alde-baten"
+
+#: loop.php:127 loop.php:150 loop.php:207
+msgid "% Comments"
+msgstr "% iruzkin"
+
+#: loop.php:127 loop.php:150 loop.php:207
+msgid "1 Comment"
+msgstr "Iruzkin 1"
+
+#: loop.php:127 loop.php:150 loop.php:207
+msgid "Leave a comment"
+msgstr "Utzi iruzkina"
+
+#: loop.php:124
+msgid "View posts in the Gallery category"
+msgstr "Galeria kategoriako sarrerak ikusi"
+
+#: loop.php:121 loop.php:124
+msgid "More Galleries"
+msgstr "Galeria gehiago"
+
+#: loop.php:121
+msgid "View Galleries"
+msgstr "Galeriak ikusi"
+
+#. translators: %s: Post title.
+#: loop.php:106
+msgid "Permalink to %s"
+msgstr "Esteka iraunkorra: %s"
+
+#. translators: 1: HTML tag attributes, 2: Image count.
+#: loop.php:104
+msgid "This gallery contains <a %1$s>%2$s photo</a>."
+msgid_plural "This gallery contains <a %1$s>%2$s photos</a>."
+msgstr[0] "Galeria honek <a %1$s>argazki %2$s</a> du."
+msgstr[1] "Galeria honek <a %1$s>%2$s argazki ditu</a> du."
+
+#: loop.php:79 loop.php:118
+msgctxt "gallery category slug"
+msgid "gallery"
+msgstr "galeria"
+
+#: loop.php:49
+msgid "Apologies, but no results were found for the requested archive. Perhaps searching will help find a related post."
+msgstr "Barkatu, baina eskatutako artxiboa ez dugu aurkitu. Agian bilaketa erabiliz aurkituko duzu nahi duzun sarrera."
+
+#: loop.php:27
+msgid "Newer posts <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Bidalketa berriagoak <span class=\"meta-nav\">&rarr;</span>"
+
+#: loop.php:28
+msgid "<span class=\"meta-nav\">&larr;</span> Older posts"
+msgstr "<span class=\"meta-nav\">&larr;</span> Bidalketa zaharragoak"
+
+#. translators: %s: Author display name.
+#: loop-single.php:69
+msgid "View all posts by %s <span class=\"meta-nav\">&rarr;</span>"
+msgstr "%sren sarrera guztiak ikusi <span class=\"meta-nav\">&rarr;</span>"
+
+#: loop-single.php:26 loop-single.php:85
+msgctxt "Next post link"
+msgid "&rarr;"
+msgstr "&rarr;"
+
+#: loop-single.php:25 loop-single.php:84
+msgctxt "Previous post link"
+msgid "&larr;"
+msgstr "&larr;"
+
+#: loop-attachment.php:166 loop-page.php:36 loop-single.php:41 loop.php:175
+msgid "Pages:"
+msgstr "Orrialdeak:"
+
+#: loop-attachment.php:83 loop-attachment.php:176 loop-page.php:41
+#: loop-single.php:79 loop.php:128 loop.php:151 loop.php:209
+msgid "Edit"
+msgstr "Editatu"
+
+#: loop-attachment.php:76
+msgid "Link to full-size image"
+msgstr "Jatorrizko tamainako irudirako lotura"
+
+#. translators: %s: Image dimensions.
+#: loop-attachment.php:72
+msgid "Full size is %s pixels"
+msgstr "Tamaina osoa %s pixelekoa da"
+
+#. translators: 1: CSS classes, 2: Date.
+#: loop-attachment.php:59
+msgid "<span class=\"%1$s\">Published</span> %2$s"
+msgstr "<span class=\"%1$s\">Argitaratuta</span> %2$s"
+
+#. translators: %s: Author display name.
+#: loop-attachment.php:44
+msgid "<span class=\"%1$s\">By</span> %2$s"
+msgstr "<span class=\"%1$s\">Egilea</span> %2$s"
+
+#. translators: %s: Title of parent post.
+#: loop-attachment.php:32
+msgid "<span class=\"meta-nav\">&larr;</span> %s"
+msgstr "<span class=\"meta-nav\">&larr;</span> %s"
+
+#: header.php:70
+msgid "Skip to content"
+msgstr "Edukira salto egin"
+
+#. translators: %s: Page number.
+#: header.php:39
+msgid "Page %s"
+msgstr "%s orrialdea"
+
+#. translators: 3: Post permalink, 4: Post title.
+#: functions.php:694
+msgid "Bookmark the <a href=\"%3$s\" title=\"Permalink to %4$s\" rel=\"bookmark\">permalink</a>."
+msgstr "Gorde <a href=\"%3$s\" title=\"Lotura %4$s\" rel=\"bookmark\">lotura</a>."
+
+#. translators: 1: Category name, 3: Post permalink, 4: Post title.
+#: functions.php:691
+msgid "This entry was posted in %1$s. Bookmark the <a href=\"%3$s\" title=\"Permalink to %4$s\" rel=\"bookmark\">permalink</a>."
+msgstr "Kategoria: %1$s. Gorde <a href=\"%3$s\" title=\"Lotura %4$s\" rel=\"bookmark\">lotura</a>."
+
+#. translators: 1: Category name, 2: Tag name, 3: Post permalink, 4: Post
+#. title.
+#: functions.php:688
+msgid "This entry was posted in %1$s and tagged %2$s. Bookmark the <a href=\"%3$s\" title=\"Permalink to %4$s\" rel=\"bookmark\">permalink</a>."
+msgstr "Kategoria:  %1$s Etiketak %2$s. Gorde <a href=\"%3$s\" title=\"Lotura %4$s\" rel=\"bookmark\">lotura</a>."
+
+#. translators: %s: Author display name.
+#: functions.php:669 loop-attachment.php:50
+msgid "View all posts by %s"
+msgstr "%s(r)en bidalketa guztiak ikusi"
+
+#. translators: 1: CSS classes, 2: Date, 3: Author display name.
+#: functions.php:657
+msgid "<span class=\"%1$s\">Posted on</span> %2$s <span class=\"meta-sep\">by</span> %3$s"
+msgstr "<span class=\"%1$s\">Data: </span> %2$s <span class=\"meta-sep\">Egilea:</span> %3$s"
+
+#: functions.php:618
+msgid "Fourth Footer Widget Area"
+msgstr "Orri-oineko laugarren widget area"
+
+#: functions.php:605
+msgid "Third Footer Widget Area"
+msgstr "Orri-oineko hirugarren widget area"
+
+#: functions.php:592
+msgid "Second Footer Widget Area"
+msgstr "Orri-oineko bigarren widget area"
+
+#: functions.php:581 functions.php:594 functions.php:607 functions.php:620
+msgid "An optional widget area for your site footer."
+msgstr "Hautazko widget gune bat zure guneko oinerako."
+
+#: functions.php:568
+msgid "An optional secondary widget area, displays below the primary widget area in your sidebar."
+msgstr "Hautazko bigarren widget gune bat, widget gune nagusiaren azpian erakusten da albo-barran."
+
+#: functions.php:579
+msgid "First Footer Widget Area"
+msgstr "Orri-oineko lehenengo widget area"
+
+#: functions.php:566
+msgid "Secondary Widget Area"
+msgstr "Bigarren widget gunea"
+
+#: functions.php:555
+msgid "Add widgets here to appear in your sidebar."
+msgstr "Gehitu widget-ak hona albo-barran agertu daitezen."
+
+#: functions.php:553
+msgid "Primary Widget Area"
+msgstr "Lehenengo widget area"
+
+#: functions.php:532
+msgid "Pingback:"
+msgstr "Pingback:"
+
+#: functions.php:505 functions.php:532
+msgid "(Edit)"
+msgstr "(Editatu)"
+
+#. translators: 1: Date, 2: Time.
+#: functions.php:501
+msgid "%1$s at %2$s"
+msgstr "%2$s %1$s"
+
+#: functions.php:487
+msgid "Your comment is awaiting moderation."
+msgstr "Zure iruzkina baimenduta izateko zain dago."
+
+#. translators: %s: Author display name.
+#: functions.php:480
+msgid "%s <span class=\"says\">says:</span>"
+msgstr "<span class=\"says\">egilea:</span> %s"
+
+#: functions.php:371 loop-attachment.php:162 loop.php:143 loop.php:171
+msgid "Continue reading <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Jarraitu irakurtzen <span class=\"meta-nav\">&rarr;</span>"
+
+#. translators: Header image description.
+#: functions.php:263
+msgid "Sunset"
+msgstr "Sunset"
+
+#. translators: Header image description.
+#: functions.php:257
+msgid "Path"
+msgstr "Bidea"
+
+#. translators: Header image description.
+#: functions.php:251
+msgid "Inkwell"
+msgstr "Inkwell"
+
+#. translators: Header image description.
+#: functions.php:245
+msgid "Forest Floor"
+msgstr "Forest Floor"
+
+#. translators: Header image description.
+#: functions.php:239
+msgid "Fern"
+msgstr "Fern"
+
+#. translators: Header image description.
+#: functions.php:233
+msgid "Concave"
+msgstr "Ahurra"
+
+#. translators: Header image description.
+#: functions.php:227
+msgid "Cherry Blossoms"
+msgstr "Gereziondo loreak"
+
+#. translators: Header image description.
+#: functions.php:221
+msgid "Berries"
+msgstr "Baiak"
+
+#: functions.php:146
+msgid "Primary Navigation"
+msgstr "Lehen mailako nabigazioa"
+
+#. translators: %s: WordPress
+#: footer.php:49
+msgid "Proudly powered by %s."
+msgstr "%s erabiliz eginda."
+
+#: footer.php:46
+msgid "Semantic Personal Publishing Platform"
+msgstr "Argitalpen Plataforma Pertsonal Semantikoa"
+
+#: comments.php:88
+msgid "Comments are closed."
+msgstr "Iruzkinak itxiak daude."
+
+#: comments.php:57 comments.php:77
+msgid "Newer Comments <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Erantzun berriagoak <span class=\"meta-nav\">&rarr;</span>"
+
+#: comments.php:56 comments.php:76
+msgid "<span class=\"meta-nav\">&larr;</span> Older Comments"
+msgstr "<span class=\"meta-nav\">&larr;</span> Erantzun zaharragoak"
+
+#. translators: 1: The number of comments, 2: The post title.
+#: comments.php:46
+msgid "%1$s Response to %2$s"
+msgid_plural "%1$s Responses to %2$s"
+msgstr[0] "Erantzun bat %2$s-ri"
+msgstr[1] "%1$s erantzun %2$s-ri"
+
+#: comments.php:18
+msgid "This post is password protected. Enter the password to view any comments."
+msgstr "Bidalketa hau pasahitzarekin babestuta dago. Idatzi pasahitza erantzunak ikusteko."
+
+#. translators: %s: Category title.
+#: category.php:18
+msgid "Category Archives: %s"
+msgstr "Kategoriaren artxiboa: %s"
+
+#. translators: %s: Author display name.
+#: author.php:58 loop-single.php:61
+msgid "About %s"
+msgstr "Honi buruz: %s"
+
+#. translators: %s: Author display name.
+#: author.php:32
+msgid "Author Archives: %s"
+msgstr "Egilearen artxiboa: %s"
+
+#: archive.php:45
+msgid "Blog Archives"
+msgstr "Blogaren artxiboa"
+
+#. translators: %s: Date.
+#: archive.php:43
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr "Y"
+
+#. translators: %s: Date.
+#: archive.php:43
+msgid "Yearly Archives: <span>%s</span>"
+msgstr "Urtekako artxiboa: <span>%s</span>"
+
+#. translators: %s: Date.
+#: archive.php:40
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr "F Y"
+
+#. translators: %s: Date.
+#: archive.php:40
+msgid "Monthly Archives: <span>%s</span>"
+msgstr "Hilabetekako artxiboa: <span>%s</span>"
+
+#. translators: %s: Date.
+#: archive.php:37
+msgid "Daily Archives: <span>%s</span>"
+msgstr "Egunkako artxiboa: <span>%s</span>"
+
+#: 404.php:18
+msgid "Apologies, but the page you requested could not be found. Perhaps searching will help."
+msgstr "Barkatu, baina eskatu duzun orrialdea ez dugu aurkitu. Agian bilaketa bat eginez aurkitu dezakezu."
+
+#: 404.php:16 loop.php:47
+msgid "Not Found"
+msgstr "Ez da ezer aurkitu"
+
+#. Author URI of the theme
+#: style.css footer.php:46
+#, gp-priority: low
+msgid "https://wordpress.org/"
+msgstr "https://wordpress.org/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "WordPress taldea"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/twentyten/"
+msgstr "https://wordpress.org/themes/twentyten/"

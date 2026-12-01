@@ -1,0 +1,448 @@
+# Translation of Themes - Twenty Sixteen in Basque
+# This file is distributed under the same license as the Themes - Twenty Sixteen package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-05-23 19:25:42+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: eu_ES\n"
+"Project-Id-Version: Themes - Twenty Sixteen\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Twenty Sixteen is a modernized take on an ever-popular WordPress layout — the horizontal masthead with an optional right sidebar that works perfectly for blogs and websites. It has custom color options with beautiful default color schemes, a harmonious fluid grid using a mobile-first approach, and impeccable polish in every detail. Twenty Sixteen will make your WordPress look beautiful everywhere."
+msgstr "Twenty Sixteen WordPress hain arrakastatsu egin duen itxuraren bertsio modernoa da - goiburuko horizontala, hautazko eskuineko zutabea, blog eta webguneetan hain ondo datorrena. Koloreak hautatu ditzakezu, edo datozen multzoen artean aukeratu. Eskuko gailuetarako pentsatutako grid likidoa eta xehetasun guztiak pentstatuta dator. Twenty Sixteenekin zure WordPressa ederto ikusiko da edonon."
+
+#. Theme Name of the theme
+#: style.css inc/block-patterns.php:17 inc/block-patterns.php:57
+#, gp-priority: high
+msgid "Twenty Sixteen"
+msgstr "Twenty Sixteen"
+
+#: inc/block-patterns.php:140
+msgid "Pre-Order Now"
+msgstr "Aldez aurretik eska ezazu"
+
+#: inc/block-patterns.php:133
+msgid "My new book “Twenty Sixteen” is available for pre-order."
+msgstr "Nire \"Twenty Sixteen\" liburu berria aurrez eskatzeko erabilgarri dago."
+
+#: inc/block-patterns.php:122
+msgid "Call to Action"
+msgstr "Ekintzarako deia"
+
+#: inc/block-patterns.php:102
+msgid "— Takashi Irie"
+msgstr "— Takashi Irie"
+
+#: inc/block-patterns.php:87
+msgid "Large Blockquote"
+msgstr "Aipamen handia"
+
+#: inc/block-patterns.php:73
+msgid "The theme features a harmonious fluid grid using a mobile-first approach. The layout is a modern take on the horizontal masthead with an optional right sidebar."
+msgstr "Mugikorreko lehen ikuspegia erabiliz gero, itxuraren ezaugarriak saretxo arin-harmoniatsua du. Antolaketa, aukerako eskuineko albo-barrarekin, goiburu horizontalaren ikuspegi modernoa da."
+
+#: inc/block-patterns.php:67
+msgid "Twenty Sixteen will make your WordPress website look beautiful everywhere. Take advantage of its custom color options and beautiful default color schemes."
+msgstr "Twenty Sixteenek zure WordPress webguneari eite ederra emango dio, edonon. Aprobetxa itzazu kolore pertsonalizatuen aukerak eta kolore lehenetsitako eskema ederrak."
+
+#: inc/block-patterns.php:98
+msgid "Twenty Sixteen will make your WordPress look beautiful everywhere."
+msgstr "Twenty Sixteen-ek zure WordPressi eite ederra emango dio, edonon."
+
+#: inc/block-patterns.php:50
+msgid "Big Title with Two Columns Text"
+msgstr "Izenburu handia bi zutabetako testuarekin"
+
+#: inc/block-patterns.php:38
+msgid "Twenty Sixteen will make your WordPress website look beautiful everywhere. Take advantage of custom color options, beautiful default color schemes, a harmonious fluid grid using a mobile-first approach, and impeccable polish in every detail."
+msgstr "Twenty Sixteenek zure WordPress webguneari eite ederra emango dio, edonon. Aprobetxa itzazu kolore aukera pertsonalizatuak, kolore eskema-lehenetsi ederrak, mugikorretarako lehen ikuspegia erabiliz gero saretxo arin-harmoniatsua eta xehetasun guztietan leunketa ezin hobea."
+
+#: inc/block-patterns.php:35
+msgid "Twenty Sixteen is a modern take on the horizontal masthead with an optional right sidebar. It works perfectly for WordPress websites and blogs."
+msgstr "Twenty Sixteenek ikuspegi modernoa du, aukerako eskuineko albo-barra duen goiburu horizontalarekin. WordPress webgune eta blogetarako, bikain funtzionatzen du."
+
+#: inc/block-patterns.php:28
+msgid "Large heading with short description"
+msgstr "Izenburu handia deskripzio laburrarekin"
+
+#: functions.php:222
+msgid "Bright Red"
+msgstr "Gorri distiratsua"
+
+#: functions.php:217
+msgid "Dark Red"
+msgstr "Gorri iluna"
+
+#: functions.php:212
+msgid "Medium Brown"
+msgstr "Marroi ertaina"
+
+#: functions.php:207
+msgid "Dark Brown"
+msgstr "Marroi iluna"
+
+#: functions.php:202
+msgid "Light Blue"
+msgstr "Urdin argia"
+
+#: functions.php:197
+msgid "Bright Blue"
+msgstr "Urdin distiratsua"
+
+#: functions.php:192
+msgid "Blue Gray"
+msgstr "Gris urdina"
+
+#: functions.php:187
+msgid "White"
+msgstr "Zuria"
+
+#: functions.php:182
+msgid "Light Gray"
+msgstr "Gris argia"
+
+#: functions.php:177
+msgid "Medium Gray"
+msgstr "Gris ertaina"
+
+#: functions.php:172
+msgid "Dark Gray"
+msgstr "Gris iluna"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: image.php:90 template-parts/content-page.php:41
+#: template-parts/content-search.php:29 template-parts/content-search.php:44
+#: template-parts/content-single.php:49 template-parts/content.php:55
+msgid "Edit<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr "<span class=\"screen-reader-text\"> \"%s\"</span> editatu"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: inc/template-tags.php:210 template-parts/content.php:30
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr "<span class=\"screen-reader-text\">\"%s\"</span> irakurtzen jarraitu"
+
+#: inc/customizer.php:347
+msgid "Red"
+msgstr "Gorria"
+
+#. translators: %s: Post title.
+#: comments.php:31
+msgctxt "comments title"
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr "Erantzun bat &ldquo;%s&rdquo; sarreran"
+
+#. translators: Hidden accessibility text.
+#: searchform.php:25
+msgctxt "submit button"
+msgid "Search"
+msgstr "Bilatu"
+
+#: searchform.php:20
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr "Bilatu &hellip;"
+
+#. translators: Hidden accessibility text.
+#: searchform.php:17
+msgctxt "label"
+msgid "Search for:"
+msgstr "Bilatu beharrekoa:"
+
+#: footer.php:18
+msgid "Footer Primary Menu"
+msgstr "Oineko menu nagusia"
+
+#: footer.php:31
+msgid "Footer Social Links Menu"
+msgstr "Oineko esteka sozialak"
+
+#: functions.php:298
+msgid "Add widgets here to appear in your sidebar."
+msgstr "Gehitu hemen aldameneko barran agertuko diren widgetak"
+
+#: template-parts/content.php:15
+msgid "Featured"
+msgstr "Destakatuta"
+
+#: template-parts/content-none.php:34
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Badirudi ezin izan dugula bila zabiltzana aurkitu. Erabil ezazu bilaketa mesedez."
+
+#: template-parts/content-none.php:29
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Barkatu, ez dago emaitzik. Saiatu beste gauza bat bilatzen."
+
+#. translators: %s: Post editor URL.
+#: template-parts/content-none.php:23
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "Lehenengo bidalketa argitaratzeko prest? <a href=\"%1$s\">Hemen hasi</a>."
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr "Emaitzarik ez"
+
+#. translators: %s: The post author display name.
+#: template-parts/biography.php:36
+msgid "View all posts by %s"
+msgstr " %s(r)en bidalketa guztiak ikusi"
+
+#: template-parts/biography.php:29
+msgid "Author:"
+msgstr "Egilea:"
+
+#. translators: Hidden accessibility text.
+#: single.php:44
+msgid "Previous post:"
+msgstr "Aurreko sarrera:"
+
+#. translators: Hidden accessibility text.
+#: single.php:40
+msgid "Next post:"
+msgstr "Hurrengo sarrera:"
+
+#: single.php:42
+msgid "Previous"
+msgstr "Aurrekoa"
+
+#: single.php:38
+msgid "Next"
+msgstr "Hurrengoa"
+
+#. translators: %s: The search query.
+#: search.php:21
+msgid "Search Results for: %s"
+msgstr "Bilaketaren emaitzak: %s"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:128
+msgctxt "Used before tag names."
+msgid "Tags"
+msgstr "Etiketak"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:118
+msgctxt "Used before category names."
+msgid "Categories"
+msgstr "Kategoriak"
+
+#: inc/template-tags.php:113 inc/template-tags.php:123
+msgctxt "Used between list items, there is a space after the comma."
+msgid ", "
+msgstr ", "
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:97
+msgctxt "Used before publish date."
+msgid "Posted on"
+msgstr "Argitaratze-data"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:51
+msgctxt "Used before post format."
+msgid "Format"
+msgstr "Formatua"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: inc/template-tags.php:65
+msgid "Leave a comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "Utzi iruzkina <span class=\"screen-reader-text\">%s</span> bidalketan"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:34
+msgctxt "Used before post author name."
+msgid "Author"
+msgstr "Egilea"
+
+#: functions.php:227 inc/customizer.php:357
+msgid "Yellow"
+msgstr "Horia"
+
+#: inc/customizer.php:337
+msgid "Gray"
+msgstr "Grisa"
+
+#: inc/customizer.php:327
+msgid "Dark"
+msgstr "Iluna"
+
+#: inc/customizer.php:317
+msgid "Default"
+msgstr "Defektuzkoa"
+
+#: inc/customizer.php:242
+msgid "Secondary Text Color"
+msgstr "Bigarren mailako testuaren kolorea"
+
+#: inc/customizer.php:221
+msgid "Main Text Color"
+msgstr "Testu nagusiaren kolorea"
+
+#: inc/customizer.php:200
+msgid "Link Color"
+msgstr "Loturen kolorea"
+
+#: inc/customizer.php:176
+msgid "Page Background Color"
+msgstr "Atzeko planoko kolorea"
+
+#: image.php:109 single.php:31
+msgctxt "Parent post link"
+msgid "<span class=\"meta-nav\">Published in</span><span class=\"post-title\">%title</span>"
+msgstr "<span class=\"meta-nav\">Argitaratze-lekua</span><span class=\"post-title\">%title</span>"
+
+#: inc/customizer.php:153
+msgid "Base Color Scheme"
+msgstr "Oinarrizko kolore-eskema"
+
+#. translators: %s: The current WordPress version.
+#: inc/back-compat.php:45 inc/back-compat.php:62 inc/back-compat.php:85
+msgid "Twenty Sixteen requires at least WordPress version 4.4. You are running version %s. Please upgrade and try again."
+msgstr "Twenty Sixteenek WordPressen 4.4 bertsioa behar du gutxienez eta zuk %s darabilzu. Eguneratu eta saiatu berriz."
+
+#. translators: Hidden accessibility text.
+#: image.php:79
+msgctxt "Used before full size attachment link."
+msgid "Full size"
+msgstr "Tamaina osoa"
+
+#: image.php:58 template-parts/content-page.php:25
+#: template-parts/content-single.php:27 template-parts/content.php:37
+msgid "Pages:"
+msgstr "Orrialdeak:"
+
+#: image.php:26
+msgid "Next Image"
+msgstr "Hurrengo irudia"
+
+#: image.php:25
+msgid "Previous Image"
+msgstr "Aurreko irudia"
+
+#: header.php:59
+msgid "Menu"
+msgstr "Menua"
+
+#. translators: Hidden accessibility text.
+#: header.php:31
+msgid "Skip to content"
+msgstr "Edukira joan"
+
+#: functions.php:447
+msgid "expand child menu"
+msgstr "Haurren menua zabaldu"
+
+#: functions.php:448
+msgid "collapse child menu"
+msgstr "Haurren menua itxi"
+
+#. translators: If there are characters in your language that are not supported
+#. by Inconsolata, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:367
+msgctxt "Inconsolata font: on or off"
+msgid "on"
+msgstr "on"
+
+#. translators: If there are characters in your language that are not supported
+#. by Montserrat, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:359
+msgctxt "Montserrat font: on or off"
+msgid "on"
+msgstr "on"
+
+#. translators: If there are characters in your language that are not supported
+#. by Merriweather, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:351
+msgctxt "Merriweather font: on or off"
+msgid "on"
+msgstr "on"
+
+#: functions.php:320
+msgid "Content Bottom 2"
+msgstr "Edukiaren azpian 2"
+
+#: functions.php:310 functions.php:322
+msgid "Appears at the bottom of the content on posts and pages."
+msgstr "Bidalketa eta orrialdeetan, edukiaren azpian agertzen da"
+
+#: functions.php:308
+msgid "Content Bottom 1"
+msgstr "Edukiaren azpian 1"
+
+#: functions.php:296
+msgid "Sidebar"
+msgstr "Albo-barra"
+
+#: functions.php:104 header.php:76
+msgid "Social Links Menu"
+msgstr "Lotura sozialen menua"
+
+#: functions.php:103 header.php:63
+msgid "Primary Menu"
+msgstr "Lehen mailako menua"
+
+#. translators: %s: WordPress
+#: footer.php:64
+msgid "Proudly powered by %s"
+msgstr "%srekin eginda"
+
+#: comments.php:71
+msgid "Comments are closed."
+msgstr "Iruzkinak itxiak daude."
+
+#. translators: 1: Number of comments, 2: Post title.
+#: comments.php:35
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "Erantzun bat &ldquo;%2$s&rdquo; sarreran"
+msgstr[1] "%1$s erantzun &ldquo;%2$s&rdquo; sarreran"
+
+#. translators: Hidden accessibility text.
+#: archive.php:55 image.php:63 index.php:52 search.php:47
+#: template-parts/content-page.php:30 template-parts/content-single.php:32
+#: template-parts/content.php:42
+msgid "Page"
+msgstr "Orrialdea"
+
+#: archive.php:53 index.php:50 search.php:45
+msgid "Next page"
+msgstr "Hurrengo orrialdea"
+
+#: archive.php:52 index.php:49 search.php:44
+msgid "Previous page"
+msgstr "Aurreko orrialdea"
+
+#: 404.php:21
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr "Ez dago ezer helbide honetan. Saiatu bilaketa bat egiten."
+
+#: 404.php:17
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "Oops! Orri hori ezin dugu aurkitu"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "WordPress taldea"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/twentysixteen/"
+msgstr "https://wordpress.org/themes/twentysixteen/"
+
+#. Author URI of the theme
+#: style.css footer.php:61
+#, gp-priority: low
+msgid "https://wordpress.org/"
+msgstr "https://wordpress.org/"
