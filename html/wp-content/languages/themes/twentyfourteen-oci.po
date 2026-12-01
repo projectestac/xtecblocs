@@ -1,0 +1,469 @@
+# Translation of Themes - Twenty Fourteen in Occitan
+# This file is distributed under the same license as the Themes - Twenty Fourteen package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2016-07-16 09:47:39+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: oc_FR\n"
+"Project-Id-Version: Themes - Twenty Fourteen\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "In 2014, our default theme lets you create a responsive magazine website with a sleek, modern design. Feature your favorite homepage content in either a grid or a slider. Use the three widget areas to customize your website, and change your content's layout with a full-width page template and a contributor page to show off your authors. Creating a magazine website with WordPress has never been easier."
+msgstr "En 2014, nòstre tèma per defaut vos permet de crear un site magazin que s'adapta a totes los ecrans amb supèrbe design modèrne. Metètz en avant vòstre contengut preferit sus la pagina d'acuèlh gràcias a una grasilha o un diaporama. Utilizatz las tres zònas de widget per personalizar vòstre site web, e modificatz la mesa en pagina de vòstre contengut gràcias a de modèls en plena pagina e una pagina de contributors per metre vòstres autors en avant. Crear un site magazin amb WordPress es pas jamai estat tant aisit."
+
+#. Theme Name of the theme
+#: style.css inc/block-patterns.php:20 inc/customizer.php:164
+#, gp-priority: high
+msgid "Twenty Fourteen"
+msgstr "Twenty Fourteen"
+
+#. Template Name of the theme
+msgid "Full Width Page"
+msgstr "Pagina ecran complet"
+
+#. Template Name of the theme
+msgid "Contributor Page"
+msgstr "Pagina dels contributors "
+
+#. translators: %s: Tag title.
+#: tag.php:25
+msgid "Tag Archives: %s"
+msgstr "Archius del mot clau %s"
+
+#. translators: %s: Search query.
+#: search.php:21
+msgid "Search Results for: %s"
+msgstr "Resultats de recèrca per %s"
+
+#: inc/widgets.php:308
+msgid "Post format to show:"
+msgstr "Format d&rsquo;article d'afichar&nbsp;:"
+
+#: inc/widgets.php:305
+msgid "Number of posts to show:"
+msgstr "Nombre d&rsquo;articles d&rsquo;afichar&nbsp;:"
+
+#: inc/widgets.php:302
+msgid "Title:"
+msgstr "Títol&nbsp;:"
+
+#. translators: Used with More archives link.
+#: inc/widgets.php:246
+msgid "%s <span class=\"meta-nav\">&rarr;</span>"
+msgstr "%s <span class=\"meta-nav\">&rarr;</span>"
+
+#. translators: 1: Post permalink, 2: Number of images in the gallery.
+#: inc/widgets.php:201
+msgid "This gallery contains <a href=\"%1$s\" rel=\"bookmark\">%2$s photo</a>."
+msgid_plural "This gallery contains <a href=\"%1$s\" rel=\"bookmark\">%2$s photos</a>."
+msgstr[0] "Aquesta galariá conten <a href=\"%1$s\" rel=\"bookmark\">%2$s fòto</a>."
+msgstr[1] "Aquesta galariá conten <a href=\"%1$s\" rel=\"bookmark\">%2$s fòtos</a>."
+
+#: inc/widgets.php:161 inc/widgets.php:211
+msgid "Continue reading <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Contunhar la lectura <span class=\"meta-nav\">&rarr;</span>"
+
+#: inc/widgets.php:110
+msgid "More asides"
+msgstr "Mai d&rsquo;apartats"
+
+#: inc/widgets.php:109 taxonomy-post_format.php:30
+msgid "Asides"
+msgstr "En passant"
+
+#: inc/widgets.php:105
+msgid "More galleries"
+msgstr "Mai de galariás"
+
+#: inc/widgets.php:104 taxonomy-post_format.php:48
+msgid "Galleries"
+msgstr "Galariás"
+
+#: inc/widgets.php:101
+msgid "More links"
+msgstr "Mai de ligams"
+
+#: inc/widgets.php:97
+msgid "More quotes"
+msgstr "Mai de citacions"
+
+#: inc/widgets.php:100 taxonomy-post_format.php:45
+msgid "Links"
+msgstr "Ligams"
+
+#: inc/widgets.php:96 taxonomy-post_format.php:42
+msgid "Quotes"
+msgstr "Citacions"
+
+#: inc/widgets.php:93
+msgid "More audio"
+msgstr "Mai de fichièrs àudio"
+
+#: inc/widgets.php:92 taxonomy-post_format.php:39
+msgid "Audio"
+msgstr "Son"
+
+#: inc/widgets.php:89
+msgid "More videos"
+msgstr "Mai de vidèos"
+
+#: inc/widgets.php:88 taxonomy-post_format.php:36
+msgid "Videos"
+msgstr "Vidèos"
+
+#: inc/widgets.php:85
+msgid "More images"
+msgstr "Mai d'imatges"
+
+#: inc/widgets.php:84 taxonomy-post_format.php:33
+msgid "Images"
+msgstr "Imatges"
+
+#: inc/widgets.php:37
+msgid "Use this widget to list your recent Aside, Quote, Video, Audio, Image, Gallery, and Link posts."
+msgstr "Utilizatz aqueste widget per listar vòstres articles de tipe En passant, Citacion, Vidèo, Àudio, Imatge, Galariá e Ligams los mai recents. "
+
+#: inc/widgets.php:34
+msgid "Twenty Fourteen Ephemera"
+msgstr "Efemèra de Twenty Fourteen "
+
+#: inc/template-tags.php:121
+msgid "Sticky"
+msgstr "Metre en avant"
+
+#: inc/template-tags.php:104
+msgid "<span class=\"meta-nav\">Next Post</span>%title"
+msgstr "<span class=\"meta-nav\">Article seguent</span>%title"
+
+#: inc/template-tags.php:103
+msgid "<span class=\"meta-nav\">Previous Post</span>%title"
+msgstr "<span class=\"meta-nav\">Article precedent</span>%title"
+
+#: inc/template-tags.php:101
+msgid "<span class=\"meta-nav\">Published In</span>%title"
+msgstr "<span class=\"meta-nav\">Publicat dins</span>%title"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:95
+msgid "Post navigation"
+msgstr "Navigacion dels articles"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:63
+msgid "Posts navigation"
+msgstr "Navigacion dels articles "
+
+#: inc/template-tags.php:52
+msgid "Next &rarr;"
+msgstr "&larr; Precedent"
+
+#: inc/template-tags.php:51
+msgid "&larr; Previous"
+msgstr "&larr; Precedent"
+
+#: inc/featured-content.php:424
+msgid "Don&rsquo;t display tag on front end."
+msgstr "Afichar pas lo mot clau sus la pagina d&rsquo;acuèlh."
+
+#: inc/featured-content.php:416
+msgid "Tag Name"
+msgstr "Nom del mot clau"
+
+#. translators: %s: Twenty Fourteen documentation URL.
+#: inc/customizer.php:172
+msgid "For an in-depth tutorial, and more tips and tricks, visit the <a href=\"%s\">Twenty Fourteen documentation</a>."
+msgstr "Per un didacticial complet e de fòrça astúcias (en anglés), rendètz-vos sus la <a href=\"%s\">documentacion de Twenty Fourteen</a>. "
+
+#. translators: %s: Featured images documentation URL.
+#: inc/customizer.php:170
+msgid "Enhance your site design by using <a href=\"%s\">Featured Images</a> for posts you&rsquo;d like to stand out (also known as post thumbnails). This allows you to associate an image with your post without inserting it. Twenty Fourteen uses featured images for posts and pages&mdash;above the title&mdash;and in the Featured Content area on the home page."
+msgstr "Melhoratz lo design de vòstre site en utilizant d'<a href=\"%s\">imatges a la Una</a> pels articles que vos agradariá de veire ressortir (tanben nomenats \"miniaturas d&rsquo;articles\"). Aquò vos permet d&rsquo;associar un imatge amb vòstre article sens l&rsquo;i inserir. Twenty Fourteen plaça los imatges a la Una en dessús del títol pels articles e las paginas, e dins la seccion \"Contengut mes en avant\" per la pagina d&rsquo;acuèlh."
+
+#. translators: 1: Featured tag editor URL, 2: Post editor URL, 3: Customizer
+#. URL, 4: Post editor URL.
+#: inc/customizer.php:168
+msgid "The home page features your choice of up to 6 posts prominently displayed in a grid or slider, controlled by a <a href=\"%1$s\">tag</a>; you can change the tag and layout in <a href=\"%2$s\">Appearance &rarr; Customize</a>. If no posts match the tag, <a href=\"%3$s\">sticky posts</a> will be displayed instead."
+msgstr "La pagina d&rsquo;acuèlh met en avant fins a 6 articles dispausats dins una grasilha o una galariá desfilanta, contrarotlada per un <a href=\"%1$s\">mot clau</a>; podètz modificar lo mot clau e la disposicion dins <a href=\"%2$s\">Aparéncia &rarr; Personalizacion</a>. Se cap d'article correspond pas al mot clau, <a href=\"%3$s\">un article mes en avant</a> serà afichat a la plaça."
+
+#: inc/customizer.php:90
+msgid "Slider"
+msgstr "Diaporama"
+
+#: inc/customizer.php:89
+msgid "Grid"
+msgstr "Grasilha"
+
+#: inc/customizer.php:85
+msgid "Layout"
+msgstr "Arrangement"
+
+#. translators: 1: Featured tag editor URL, 2: Post editor URL, 3: Customizer
+#. URL, 4: Post editor URL.
+#: inc/customizer.php:65 inc/customizer.php:168 inc/featured-content.php:386
+#: inc/featured-content.php:398 inc/featured-content.php:464
+msgctxt "featured content default tag slug"
+msgid "featured"
+msgstr "mes en avant"
+
+#. translators: 1: Featured tag editor URL, 2: Post editor URL.
+#: inc/customizer.php:64 inc/featured-content.php:385
+msgid "Use a <a href=\"%1$s\">tag</a> to feature your posts. If no posts match the tag, <a href=\"%2$s\">sticky posts</a> will be displayed instead."
+msgstr "Utilizatz un <a href=\"%1$s\">mot clau</a> per metre vòstres articles en avant. Se cap d'article correspond pas a vòstre mot clau, los <a href=\"%2$s\">articles meses en avant</a> seràn afichats a la plaça."
+
+#: inc/customizer.php:61 inc/featured-content.php:382
+msgid "Featured Content"
+msgstr "Contengut mes en avant "
+
+#: inc/customizer.php:50 inc/customizer.php:51
+msgid "May only be visible on wide screens."
+msgstr "Possiblament, es pas visible que suls ecrans largs."
+
+#: inc/customizer.php:53 inc/customizer.php:54
+msgid "Background may only be visible on wide screens."
+msgstr "Es possible que lo fons siá pas visible que sus d'ecrans largs. "
+
+#: inc/customizer.php:46
+msgid "Display Site Title &amp; Tagline"
+msgstr "Afichar lo títol del site e son eslogan "
+
+#: inc/customizer.php:43
+msgid "Site Title Color"
+msgstr "Color del títol del site"
+
+#. translators: %s: WordPress version.
+#: inc/back-compat.php:43 inc/back-compat.php:60 inc/back-compat.php:83
+msgid "Twenty Fourteen requires at least WordPress version 3.6. You are running version %s. Please upgrade and try again."
+msgstr "Twenty Fourteen requerís al mens la version 3.6 de WordPress. Utilizatz la version %s. Metètz a jorn e reensajatz."
+
+#: image.php:69
+msgid "Next Image"
+msgstr "Imatge seguent"
+
+#: image.php:68
+msgid "Previous Image"
+msgstr "Imatge precedent"
+
+#. translators: Hidden accessibility text.
+#: header.php:27
+msgid "Skip to content"
+msgstr "Anar al contengut principal"
+
+#: header.php:59
+msgid "Primary Menu"
+msgstr "Menú principal"
+
+#. translators: Hidden accessibility text.
+#: header.php:53
+msgid "Search"
+msgstr "Recèrca"
+
+#. translators: %s: Page number.
+#: functions.php:705
+msgid "Page %s"
+msgstr "Pagina %s"
+
+#. translators: %d: Post count.
+#: functions.php:582
+msgid "%d Article"
+msgid_plural "%d Articles"
+msgstr[0] "%d article"
+msgstr[1] "%d articles"
+
+#: functions.php:390
+msgid "Next"
+msgstr "Seguent"
+
+#: functions.php:389
+msgid "Previous"
+msgstr "Precedent"
+
+#. translators: If there are characters in your language that are not supported
+#. by Lato, translate this to 'off'. Do not translate into your own language.
+#: functions.php:332
+msgctxt "Lato font: on or off"
+msgid "on"
+msgstr "on"
+
+#: functions.php:307
+msgid "Appears in the footer section of the site."
+msgstr "Apareis dins lo pè de pagina del site"
+
+#: functions.php:305
+msgid "Footer Widget Area"
+msgstr "Zòna de widgets en pè de pagina"
+
+#: functions.php:296
+msgid "Additional sidebar that appears on the right."
+msgstr "Barra laterala suplementària qu'apareis a drecha. "
+
+#: functions.php:294
+msgid "Content Sidebar"
+msgstr "Barra laterala de contengut"
+
+#: functions.php:285
+msgid "Main sidebar that appears on the left."
+msgstr "Barra laterala principala qu'apareis a esquèrra."
+
+#: functions.php:283
+msgid "Primary Sidebar"
+msgstr "Barra laterala principala"
+
+#: functions.php:150
+msgid "Secondary menu in left sidebar"
+msgstr "Menú segondari dins la barra laterala d'esquèrra"
+
+#: functions.php:149
+msgid "Top primary menu"
+msgstr "Menú naut principal"
+
+#. translators: %s: WordPress
+#: footer.php:37
+msgid "Proudly powered by %s"
+msgstr "Fièrament propulsat per %s"
+
+#: content-none.php:33
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Sembla que siam pas en mesura de trobar vòstre contengut. Ensajatz en aviant una recèrca."
+
+#: content-none.php:28
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Oplanhèm, mas res correspond a vòstra recèrca. Reensajatz amb de mots diferents."
+
+#: content-none.php:13
+msgid "Nothing Found"
+msgstr "Res es pas estat trobat"
+
+#: content-aside.php:57 content-audio.php:57 content-gallery.php:57
+#: content-image.php:57 content-link.php:57 content-page.php:24
+#: content-quote.php:57 content-video.php:57 content.php:66 image.php:56
+msgid "Pages:"
+msgstr "Paginas&nbsp;:"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: content-aside.php:50 content-audio.php:50 content-gallery.php:50
+#: content-image.php:50 content-link.php:50 content-quote.php:50
+#: content-video.php:50 content.php:59 inc/template-tags.php:240
+msgid "Continue reading %s <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Contunhar la lectura de %s <span class=\"meta-nav\">&rarr;</span>"
+
+#: content-aside.php:41 content-audio.php:41 content-gallery.php:41
+#: content-image.php:41 content-link.php:41 content-page.php:31
+#: content-quote.php:41 content-video.php:41 content.php:44 image.php:35
+#: page-templates/contributors.php:36
+msgid "Edit"
+msgstr "Editar"
+
+#: content-aside.php:38 content-audio.php:38 content-gallery.php:38
+#: content-image.php:38 content-link.php:38 content-quote.php:38
+#: content-video.php:38 content.php:40 inc/widgets.php:234
+msgid "% Comments"
+msgstr "% comentaris"
+
+#: content-aside.php:38 content-audio.php:38 content-gallery.php:38
+#: content-image.php:38 content-link.php:38 content-quote.php:38
+#: content-video.php:38 content.php:40 inc/widgets.php:234
+msgid "1 Comment"
+msgstr "Un comentari"
+
+#: content-aside.php:38 content-audio.php:38 content-gallery.php:38
+#: content-image.php:38 content-link.php:38 content-quote.php:38
+#: content-video.php:38 content.php:40 inc/widgets.php:234
+msgid "Leave a comment"
+msgstr "Daissar un comentari"
+
+#: content-aside.php:18 content-audio.php:18 content-featured-post.php:29
+#: content-gallery.php:18 content-image.php:18 content-link.php:18
+#: content-quote.php:18 content-video.php:18 content.php:20
+msgctxt "Used between list items, there is a space after the comma."
+msgid ", "
+msgstr ", "
+
+#: comments.php:87
+msgid "Comments are closed."
+msgstr "Los comentaris son tampats."
+
+#: comments.php:57 comments.php:82
+msgid "Newer Comments &rarr;"
+msgstr "Comentaris mai recents &rarr;"
+
+#: comments.php:56 comments.php:81
+msgid "&larr; Older Comments"
+msgstr "&larr; Comentari mai ancian"
+
+#. translators: Hidden accessibility text.
+#: comments.php:53 comments.php:78
+msgid "Comment navigation"
+msgstr "Navigacion dels comentaris"
+
+#. translators: %s: Category title.
+#: category.php:23
+msgid "Category Archives: %s"
+msgstr "Archius per la categoria %s"
+
+#. translators: %s: Author display name.
+#: author.php:32
+msgid "All posts by %s"
+msgstr "Totes los articles per %s "
+
+#: archive.php:40 taxonomy-post_format.php:51
+msgid "Archives"
+msgstr "Archius"
+
+#. translators: %s: Date.
+#: archive.php:38
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr "Y"
+
+#. translators: %s: Date.
+#: archive.php:38
+msgid "Yearly Archives: %s"
+msgstr "Archius annadièrs&nbsp;: %s"
+
+#. translators: %s: Date.
+#: archive.php:35
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr "F Y"
+
+#. translators: %s: Date.
+#: archive.php:35
+msgid "Monthly Archives: %s"
+msgstr "Archius mesadièrs&nbsp;: %s"
+
+#. translators: %s: Date.
+#: archive.php:32
+msgid "Daily Archives: %s"
+msgstr "Archius quotidians&nbsp;:"
+
+#: 404.php:21
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr "Aparentament, res es pas estat trobat a aquesta adreça. Ensajatz amb una recèrca&nbsp;? "
+
+#: 404.php:17
+msgid "Not Found"
+msgstr "Introbable"
+
+#. Author URI of the theme
+#: style.css footer.php:34
+#, gp-priority: low
+msgid "https://wordpress.org/"
+msgstr "https://oci.wordpress.org/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "L&rsquo;equipa WordPress"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/twentyfourteen/"
+msgstr "https://wordpress.org/themes/twentyfourteen/ "

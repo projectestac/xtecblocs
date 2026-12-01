@@ -1,0 +1,356 @@
+# Translation of Themes - Twenty Sixteen in Occitan
+# This file is distributed under the same license as the Themes - Twenty Sixteen package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2016-07-16 09:40:45+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: oc_FR\n"
+"Project-Id-Version: Themes - Twenty Sixteen\n"
+
+#. Theme Name of the theme
+#: style.css inc/block-patterns.php:17 inc/block-patterns.php:57
+#, gp-priority: high
+msgid "Twenty Sixteen"
+msgstr "Twenty Sixteen"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Twenty Sixteen is a modernized take on an ever-popular WordPress layout — the horizontal masthead with an optional right sidebar that works perfectly for blogs and websites. It has custom color options with beautiful default color schemes, a harmonious fluid grid using a mobile-first approach, and impeccable polish in every detail. Twenty Sixteen will make your WordPress look beautiful everywhere."
+msgstr "Twenty Sixteen revisita en la modernizant una mesa en pagina WordPress totjorn autant populara&nbsp;: l&rsquo;entèsta orizontal amb una barra laterala facultativa que fonciona tan plan pels blogs coma pels sites. Dispausa d'opcions de colors amb de supèrbes jòcs de colors per defaut, una composicion en grasilha fluida e armoniosa qu'utiliza l'apròche \"mobile-first\", e un suènh aportat fins als mendres detalhs. Twenty Sixteen vos donarà un site WordPress magnific dins totas las situacions."
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: image.php:90 template-parts/content-page.php:41
+#: template-parts/content-search.php:29 template-parts/content-search.php:44
+#: template-parts/content-single.php:49 template-parts/content.php:55
+msgid "Edit<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr "Modificar<span class=\"screen-reader-text\"> \"%s\"</span>"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: inc/template-tags.php:210 template-parts/content.php:30
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr "Contunhar la lectura<span class=\"screen-reader-text\"> de &laquo;&nbsp;%s&nbsp;&raquo;</span>"
+
+#: inc/customizer.php:347
+msgid "Red"
+msgstr "Roge"
+
+#. translators: %s: Post title.
+#: comments.php:31
+msgctxt "comments title"
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr "Una pensada sus &ldquo;%s&rdquo;"
+
+#. translators: Hidden accessibility text.
+#: searchform.php:25
+msgctxt "submit button"
+msgid "Search"
+msgstr "Recercar"
+
+#: searchform.php:20
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr "Recèrca&hellip;"
+
+#. translators: Hidden accessibility text.
+#: searchform.php:17
+msgctxt "label"
+msgid "Search for:"
+msgstr "Recercar&nbsp;:"
+
+#: footer.php:18
+msgid "Footer Primary Menu"
+msgstr "Menú principal de pè de pagina"
+
+#: footer.php:31
+msgid "Footer Social Links Menu"
+msgstr "Menú de ligams socials de pè de pagina"
+
+#: functions.php:298
+msgid "Add widgets here to appear in your sidebar."
+msgstr "Apondètz de widgets aicí per los far aparéisser dins vòstra barra laterala."
+
+#: template-parts/content.php:15
+msgid "Featured"
+msgstr "Mes en avant"
+
+#: template-parts/content-none.php:34
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Sembla que siam pas en mesura de trobar vòstre contengut. Ensajatz en aviant una recèrca."
+
+#: template-parts/content-none.php:29
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Oplanhèm, mas res correspond pas a vòstra recèrca. Reensajatz amb de mots diferents."
+
+#. translators: %s: Post editor URL.
+#: template-parts/content-none.php:23
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "Prèst per publicar vòstre primièr article&nbsp;? <a href=\"%1$s\">Lançatz-vos</a>&nbsp;!"
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr "Res es pas estat trobat"
+
+#. translators: %s: The post author display name.
+#: template-parts/biography.php:36
+msgid "View all posts by %s"
+msgstr "Afichar totes los articles per %s"
+
+#: template-parts/biography.php:29
+msgid "Author:"
+msgstr "Autor&nbsp;:"
+
+#. translators: Hidden accessibility text.
+#: single.php:44
+msgid "Previous post:"
+msgstr "Article precedent&nbsp;: "
+
+#. translators: Hidden accessibility text.
+#: single.php:40
+msgid "Next post:"
+msgstr "Article seguent&nbsp;: "
+
+#: single.php:42
+msgid "Previous"
+msgstr "Precedent"
+
+#: single.php:38
+msgid "Next"
+msgstr "Seguent"
+
+#. translators: %s: The search query.
+#: search.php:21
+msgid "Search Results for: %s"
+msgstr "Resultats de recèrca per %s"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:128
+msgctxt "Used before tag names."
+msgid "Tags"
+msgstr "Mots claus"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:118
+msgctxt "Used before category names."
+msgid "Categories"
+msgstr "Categorias"
+
+#: inc/template-tags.php:113 inc/template-tags.php:123
+msgctxt "Used between list items, there is a space after the comma."
+msgid ", "
+msgstr ", "
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:97
+msgctxt "Used before publish date."
+msgid "Posted on"
+msgstr "Publicat lo"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:51
+msgctxt "Used before post format."
+msgid "Format"
+msgstr "Format"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: inc/template-tags.php:65
+msgid "Leave a comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "Daissatz un comentari<span class=\"screen-reader-text\"> sus %s</span>"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:34
+msgctxt "Used before post author name."
+msgid "Author"
+msgstr "Autor"
+
+#: functions.php:227 inc/customizer.php:357
+msgid "Yellow"
+msgstr "Jaune"
+
+#: inc/customizer.php:337
+msgid "Gray"
+msgstr "Gris"
+
+#: inc/customizer.php:327
+msgid "Dark"
+msgstr "Escur"
+
+#: inc/customizer.php:317
+msgid "Default"
+msgstr "Valor per defaut"
+
+#: inc/customizer.php:242
+msgid "Secondary Text Color"
+msgstr "Segonda color del tèxte"
+
+#: inc/customizer.php:221
+msgid "Main Text Color"
+msgstr "Color del tèxte principal"
+
+#: inc/customizer.php:176
+msgid "Page Background Color"
+msgstr "Color del fons de pagina"
+
+#: inc/customizer.php:200
+msgid "Link Color"
+msgstr "Color dels ligams"
+
+#: image.php:109 single.php:31
+msgctxt "Parent post link"
+msgid "<span class=\"meta-nav\">Published in</span><span class=\"post-title\">%title</span>"
+msgstr "<span class=\"meta-nav\">Publicat dins</span><span class=\"post-title\">%title</span>"
+
+#: inc/customizer.php:153
+msgid "Base Color Scheme"
+msgstr "Jòc de colors de basa"
+
+#. translators: %s: The current WordPress version.
+#: inc/back-compat.php:45 inc/back-compat.php:62 inc/back-compat.php:85
+msgid "Twenty Sixteen requires at least WordPress version 4.4. You are running version %s. Please upgrade and try again."
+msgstr "Twenty Sixteen fonciona pas qu'a partir de WordPress 4.4. Utilizatz la version %s. Metètz a jorn e tornatz ensajar. "
+
+#. translators: Hidden accessibility text.
+#: image.php:79
+msgctxt "Used before full size attachment link."
+msgid "Full size"
+msgstr "Talha completa"
+
+#: image.php:58 template-parts/content-page.php:25
+#: template-parts/content-single.php:27 template-parts/content.php:37
+msgid "Pages:"
+msgstr "Paginas&nbsp;:"
+
+#: image.php:26
+msgid "Next Image"
+msgstr "Imatge seguent"
+
+#: image.php:25
+msgid "Previous Image"
+msgstr "Imatge precedent"
+
+#: header.php:59
+msgid "Menu"
+msgstr "Menú"
+
+#. translators: Hidden accessibility text.
+#: header.php:31
+msgid "Skip to content"
+msgstr "Anar al contengut principal"
+
+#: functions.php:447
+msgid "expand child menu"
+msgstr "dobrir lo sosmenú"
+
+#: functions.php:448
+msgid "collapse child menu"
+msgstr "tampar lo sosmenú "
+
+#. translators: If there are characters in your language that are not supported
+#. by Inconsolata, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:367
+msgctxt "Inconsolata font: on or off"
+msgid "on"
+msgstr "on"
+
+#. translators: If there are characters in your language that are not supported
+#. by Montserrat, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:359
+msgctxt "Montserrat font: on or off"
+msgid "on"
+msgstr "on"
+
+#. translators: If there are characters in your language that are not supported
+#. by Merriweather, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:351
+msgctxt "Merriweather font: on or off"
+msgid "on"
+msgstr "on"
+
+#: functions.php:320
+msgid "Content Bottom 2"
+msgstr "Contengut del bas 2"
+
+#: functions.php:308
+msgid "Content Bottom 1"
+msgstr "Contenu du bas 1"
+
+#: functions.php:310 functions.php:322
+msgid "Appears at the bottom of the content on posts and pages."
+msgstr "S&nbsp;aficha en bas del contengut dels articles e de las paginas."
+
+#: functions.php:296
+msgid "Sidebar"
+msgstr "Colomna laterala"
+
+#: functions.php:104 header.php:76
+msgid "Social Links Menu"
+msgstr "Menú dels ligams de rets socialas "
+
+#: functions.php:103 header.php:63
+msgid "Primary Menu"
+msgstr "Menú principal"
+
+#. translators: %s: WordPress
+#: footer.php:64
+msgid "Proudly powered by %s"
+msgstr "Fièrament propulsat per %s"
+
+#: comments.php:71
+msgid "Comments are closed."
+msgstr "Los comentaris son tampats."
+
+#. translators: 1: Number of comments, 2: Post title.
+#: comments.php:35
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "%1$s reflexion a prepaus de &ldquo;%2$s&rdquo;"
+msgstr[1] "%1$s reflexions a prepaus de &ldquo;%2$s&rdquo;"
+
+#. translators: Hidden accessibility text.
+#: archive.php:55 image.php:63 index.php:52 search.php:47
+#: template-parts/content-page.php:30 template-parts/content-single.php:32
+#: template-parts/content.php:42
+msgid "Page"
+msgstr "Pagina"
+
+#: archive.php:53 index.php:50 search.php:45
+msgid "Next page"
+msgstr "Pagina seguenta"
+
+#: archive.php:52 index.php:49 search.php:44
+msgid "Previous page"
+msgstr "Pagina precedenta"
+
+#: 404.php:21
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr "Aparentament, res es pas estat trobat a aquesta adreça. Ensajatz amb una recèrca&nbsp;? "
+
+#: 404.php:17
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "Ops&nbsp;! Aquesta pagina es introbabla."
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "L&rsquo;equipa WordPress"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/twentysixteen/"
+msgstr "https://wordpress.org/themes/twentysixteen/"
+
+#. Author URI of the theme
+#: style.css footer.php:61
+#, gp-priority: low
+msgid "https://wordpress.org/"
+msgstr "https://oci.wordpress.org/"
