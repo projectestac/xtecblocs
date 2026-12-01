@@ -1,0 +1,448 @@
+# Translation of Themes - Twenty Sixteen in Spanish (Spain)
+# This file is distributed under the same license as the Themes - Twenty Sixteen package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-01-26 05:00:25+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: es\n"
+"Project-Id-Version: Themes - Twenty Sixteen\n"
+
+#. Theme Name of the theme
+#: style.css inc/block-patterns.php:17 inc/block-patterns.php:57
+#, gp-priority: high
+msgid "Twenty Sixteen"
+msgstr "Twenty Sixteen"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Twenty Sixteen is a modernized take on an ever-popular WordPress layout — the horizontal masthead with an optional right sidebar that works perfectly for blogs and websites. It has custom color options with beautiful default color schemes, a harmonious fluid grid using a mobile-first approach, and impeccable polish in every detail. Twenty Sixteen will make your WordPress look beautiful everywhere."
+msgstr "Twenty Sixteen es una versión modernizada de un diseño que siempre ha sido popular en WordPress -- la cabecera horizontal con una barra lateral derecha opcional que funciona perfectamente para blogs y webs. Dispone de ajustes de color personalizables con bonitos esquemas de color por defecto, utiliza un armonioso sistema de rejilla fluido preparado para móviles, y un impecable cuidado en cada detalle. Twenty Sixteen hará que tu WordPress se vea bonito en cualquier situación."
+
+#: inc/block-patterns.php:28
+msgid "Large heading with short description"
+msgstr "Encabezado grande con descripción corta"
+
+#: inc/block-patterns.php:35
+msgid "Twenty Sixteen is a modern take on the horizontal masthead with an optional right sidebar. It works perfectly for WordPress websites and blogs."
+msgstr "Twenty Sixteen es una versión moderna de la cabecera horizontal con una barra lateral opcional a la derecha. Funciona perfectamente para webs y blogs WordPress."
+
+#: inc/block-patterns.php:38
+msgid "Twenty Sixteen will make your WordPress website look beautiful everywhere. Take advantage of custom color options, beautiful default color schemes, a harmonious fluid grid using a mobile-first approach, and impeccable polish in every detail."
+msgstr "Twenty Sixteen hará que tu web WordPress se vea bonita en todas partes. Aprovecha las opciones personalizadas de color, los bonitos esquemas de color por defecto, una armoniosa cuadrícula fluida que usa un enfoque principal para móviles y un pulido impecable en cada detalle."
+
+#: inc/block-patterns.php:50
+msgid "Big Title with Two Columns Text"
+msgstr "Título grande con dos columnas de texto"
+
+#: inc/block-patterns.php:67
+msgid "Twenty Sixteen will make your WordPress website look beautiful everywhere. Take advantage of its custom color options and beautiful default color schemes."
+msgstr "Twenty Sixteen hará que tu web WordPress se vea bonita en todas partes. Aprovecha sus opciones personalizadas de color y sus bonitos esquemas de color por defecto."
+
+#: inc/block-patterns.php:87
+msgid "Large Blockquote"
+msgstr "Cita grande"
+
+#: inc/block-patterns.php:98
+msgid "Twenty Sixteen will make your WordPress look beautiful everywhere."
+msgstr "Twenty Sixteen hará que tu WordPress se vea bonito en todas partes."
+
+#: inc/block-patterns.php:102
+msgid "— Takashi Irie"
+msgstr "— Takashi Irie"
+
+#: inc/block-patterns.php:122
+msgid "Call to Action"
+msgstr "Llamada a la acción"
+
+#: inc/block-patterns.php:133
+msgid "My new book “Twenty Sixteen” is available for pre-order."
+msgstr "Mi nuevo libro «Twenty Sixteen» está disponible para reservar."
+
+#: inc/block-patterns.php:140
+msgid "Pre-Order Now"
+msgstr "Reservar ahora"
+
+#: inc/block-patterns.php:73
+msgid "The theme features a harmonious fluid grid using a mobile-first approach. The layout is a modern take on the horizontal masthead with an optional right sidebar."
+msgstr "El tema presenta una armoniosa cuadrícula fluida usando un enfoque principal para móviles. El diseño es una versión moderna de la cabecera horizontal con una barra lateral opcional a la derecha. "
+
+#: functions.php:222
+msgid "Bright Red"
+msgstr "Rojo brillante"
+
+#: functions.php:217
+msgid "Dark Red"
+msgstr "Rojo oscuro"
+
+#: functions.php:212
+msgid "Medium Brown"
+msgstr "Marrón medio"
+
+#: functions.php:207
+msgid "Dark Brown"
+msgstr "Marrón oscuro"
+
+#: functions.php:202
+msgid "Light Blue"
+msgstr "Azul claro"
+
+#: functions.php:197
+msgid "Bright Blue"
+msgstr "Azul brillante"
+
+#: functions.php:192
+msgid "Blue Gray"
+msgstr "Gris azulado"
+
+#: functions.php:187
+msgid "White"
+msgstr "Blanco"
+
+#: functions.php:182
+msgid "Light Gray"
+msgstr "Gris claro"
+
+#: functions.php:177
+msgid "Medium Gray"
+msgstr "Gris medio"
+
+#: functions.php:172
+msgid "Dark Gray"
+msgstr "Gris oscuro"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: image.php:90 template-parts/content-page.php:41
+#: template-parts/content-search.php:29 template-parts/content-search.php:44
+#: template-parts/content-single.php:49 template-parts/content.php:55
+msgid "Edit<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr "Editar<span class=\"screen-reader-text\"> \"%s\"</span>"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: inc/template-tags.php:210 template-parts/content.php:30
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr "Continuar leyendo<span class=\"screen-reader-text\"> \"%s\"</span>"
+
+#: inc/customizer.php:347
+msgid "Red"
+msgstr "Roja"
+
+#. translators: %s: Post title.
+#: comments.php:31
+msgctxt "comments title"
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr "Un comentario en &ldquo;%s&rdquo;"
+
+#. translators: Hidden accessibility text.
+#: searchform.php:25
+msgctxt "submit button"
+msgid "Search"
+msgstr "Buscar"
+
+#: searchform.php:20
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr "Buscar &hellip;"
+
+#. translators: Hidden accessibility text.
+#: searchform.php:17
+msgctxt "label"
+msgid "Search for:"
+msgstr "Buscar por:"
+
+#: footer.php:18
+msgid "Footer Primary Menu"
+msgstr "Menú principal del pié de página"
+
+#: footer.php:31
+msgid "Footer Social Links Menu"
+msgstr "Menú de enlaces sociales del pié de página"
+
+#: functions.php:298
+msgid "Add widgets here to appear in your sidebar."
+msgstr "Añade aquí los widgets para que aparezca en la barra lateral."
+
+#: template-parts/content.php:15
+msgid "Featured"
+msgstr "Destacado"
+
+#: template-parts/content-none.php:34
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Parece que no encontramos lo que estás buscando. Puede que una búsqueda te ayude."
+
+#: template-parts/content-none.php:29
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Lo sentimos, pero no encaja nada con los términos de la búsqueda. Inténtalo de nuevo con algunas palabras clave diferentes."
+
+#. translators: %s: Post editor URL.
+#: template-parts/content-none.php:23
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "¿Listo para publicar tu primera entrada? <a href=\"%1$s\">Empieza aquí</a>."
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr "Nada encontrado"
+
+#. translators: %s: The post author display name.
+#: template-parts/biography.php:36
+msgid "View all posts by %s"
+msgstr "Lee todas las entradas de %s"
+
+#: template-parts/biography.php:29
+msgid "Author:"
+msgstr "Autor:"
+
+#. translators: Hidden accessibility text.
+#: single.php:44
+msgid "Previous post:"
+msgstr "Entrada anterior:"
+
+#. translators: Hidden accessibility text.
+#: single.php:40
+msgid "Next post:"
+msgstr "Entrada siguiente:"
+
+#: single.php:42
+msgid "Previous"
+msgstr "Anterior"
+
+#: single.php:38
+msgid "Next"
+msgstr "Siguiente"
+
+#. translators: %s: The search query.
+#: search.php:21
+msgid "Search Results for: %s"
+msgstr "Resultados de búsqueda por: %s"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:128
+msgctxt "Used before tag names."
+msgid "Tags"
+msgstr "Etiquetas"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:118
+msgctxt "Used before category names."
+msgid "Categories"
+msgstr "Categorías"
+
+#: inc/template-tags.php:113 inc/template-tags.php:123
+msgctxt "Used between list items, there is a space after the comma."
+msgid ", "
+msgstr ", "
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:97
+msgctxt "Used before publish date."
+msgid "Posted on"
+msgstr "Publicado el"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:51
+msgctxt "Used before post format."
+msgid "Format"
+msgstr "Formato"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: inc/template-tags.php:65
+msgid "Leave a comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "Deja un comentario<span class=\"screen-reader-text\"> en %s</span>"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:34
+msgctxt "Used before post author name."
+msgid "Author"
+msgstr "Autor"
+
+#: functions.php:227 inc/customizer.php:357
+msgid "Yellow"
+msgstr "Amarillo"
+
+#: inc/customizer.php:337
+msgid "Gray"
+msgstr "Gris"
+
+#: inc/customizer.php:327
+msgid "Dark"
+msgstr "Oscuro"
+
+#: inc/customizer.php:242
+msgid "Secondary Text Color"
+msgstr "Color de texto secundario"
+
+#: inc/customizer.php:317
+msgid "Default"
+msgstr "Por defecto"
+
+#: inc/customizer.php:221
+msgid "Main Text Color"
+msgstr "Color principal del texto"
+
+#: inc/customizer.php:200
+msgid "Link Color"
+msgstr "Color de los enlaces"
+
+#: inc/customizer.php:176
+msgid "Page Background Color"
+msgstr "Color del fondo de la página"
+
+#: image.php:109 single.php:31
+msgctxt "Parent post link"
+msgid "<span class=\"meta-nav\">Published in</span><span class=\"post-title\">%title</span>"
+msgstr "<span class=\"meta-nav\">Publicado en</span><span class=\"post-title\">%title</span>"
+
+#: inc/customizer.php:153
+msgid "Base Color Scheme"
+msgstr "Esquema de color básico"
+
+#. translators: %s: The current WordPress version.
+#: inc/back-compat.php:45 inc/back-compat.php:62 inc/back-compat.php:85
+msgid "Twenty Sixteen requires at least WordPress version 4.4. You are running version %s. Please upgrade and try again."
+msgstr "Twenty Sixteen requiere al menos la versión 4.4 de WordPress. Estás usando la versión %s. Por favor, actualiza e inténtalo de nuevo."
+
+#. translators: Hidden accessibility text.
+#: image.php:79
+msgctxt "Used before full size attachment link."
+msgid "Full size"
+msgstr "Tamaño completo"
+
+#: image.php:58 template-parts/content-page.php:25
+#: template-parts/content-single.php:27 template-parts/content.php:37
+msgid "Pages:"
+msgstr "Páginas:"
+
+#: image.php:26
+msgid "Next Image"
+msgstr "Imagen siguiente"
+
+#: image.php:25
+msgid "Previous Image"
+msgstr "Imagen anterior"
+
+#: header.php:59
+msgid "Menu"
+msgstr "Menú"
+
+#. translators: Hidden accessibility text.
+#: header.php:31
+msgid "Skip to content"
+msgstr "Ir al contenido"
+
+#: functions.php:447
+msgid "expand child menu"
+msgstr "expande el menú inferior"
+
+#: functions.php:448
+msgid "collapse child menu"
+msgstr "plegar menú inferior"
+
+#: functions.php:320
+msgid "Content Bottom 2"
+msgstr "Contenido inferior 2"
+
+#: functions.php:310 functions.php:322
+msgid "Appears at the bottom of the content on posts and pages."
+msgstr "Aparece en la parte inferior del contenido, en entradas y páginas."
+
+#: functions.php:308
+msgid "Content Bottom 1"
+msgstr "Contenido inferior 1"
+
+#. translators: If there are characters in your language that are not supported
+#. by Inconsolata, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:367
+msgctxt "Inconsolata font: on or off"
+msgid "on"
+msgstr "on"
+
+#. translators: If there are characters in your language that are not supported
+#. by Montserrat, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:359
+msgctxt "Montserrat font: on or off"
+msgid "on"
+msgstr "on"
+
+#. translators: If there are characters in your language that are not supported
+#. by Merriweather, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:351
+msgctxt "Merriweather font: on or off"
+msgid "on"
+msgstr "on"
+
+#: functions.php:296
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: functions.php:104 header.php:76
+msgid "Social Links Menu"
+msgstr "Menú de enlaces sociales"
+
+#: functions.php:103 header.php:63
+msgid "Primary Menu"
+msgstr "Menú Primario"
+
+#. translators: %s: WordPress
+#: footer.php:64
+msgid "Proudly powered by %s"
+msgstr "Funciona gracias a %s"
+
+#: comments.php:71
+msgid "Comments are closed."
+msgstr "Comentarios cerrados."
+
+#. translators: 1: Number of comments, 2: Post title.
+#: comments.php:35
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "%1$s opinión en &ldquo;%2$s&rdquo;"
+msgstr[1] "%1$s opiniones en &ldquo;%2$s&rdquo;"
+
+#. translators: Hidden accessibility text.
+#: archive.php:55 image.php:63 index.php:52 search.php:47
+#: template-parts/content-page.php:30 template-parts/content-single.php:32
+#: template-parts/content.php:42
+msgid "Page"
+msgstr "Página"
+
+#: archive.php:53 index.php:50 search.php:45
+msgid "Next page"
+msgstr "Próxima página"
+
+#: archive.php:52 index.php:49 search.php:44
+msgid "Previous page"
+msgstr "Página anterior"
+
+#: 404.php:21
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr "Parece que no hay nada en esa ubicación ¿quieres probar a buscar?"
+
+#: 404.php:17
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "¡Vaya! Está página no se encuentra."
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "el equipo WordPress"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/twentysixteen/"
+msgstr "https://es.wordpress.org/themes/twentysixteen/"
+
+#. Author URI of the theme
+#: style.css footer.php:61
+#, gp-priority: low
+msgid "https://wordpress.org/"
+msgstr "https://es.wordpress.org/"
