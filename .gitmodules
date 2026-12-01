@@ -14,3 +14,7 @@
 	path = html/wp-content/plugins/wordpress-importer
 	url = https://github.com/projectestac/wordpress-importer.git
 	branch = upstream
+[submodule "html/wp-content/plugins/blogger-importer"]
+	path = html/wp-content/plugins/blogger-importer
+	url = https://github.com/projectestac/wordpress-blogger-importer.git
+	branch = master
