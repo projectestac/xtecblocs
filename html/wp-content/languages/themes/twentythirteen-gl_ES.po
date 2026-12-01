@@ -1,0 +1,515 @@
+# Translation of Themes - Twenty Thirteen in Galician
+# This file is distributed under the same license as the Themes - Twenty Thirteen package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-06-07 08:00:57+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: gl_ES\n"
+"Project-Id-Version: Themes - Twenty Thirteen\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "The 2013 theme for WordPress takes us back to the blog, featuring a full range of post formats, each displayed beautifully in their own unique way. Design details abound, starting with a vibrant color scheme and matching header images, beautiful typography and icons, and a flexible layout that looks great on any device, big or small."
+msgstr "O tema 2013 para WordPress remóntase ó clásico esquema de blog, destacando un amplío rango de tipos de entrada, despregando cada un deles dunha maneira fermosa e única. O deseño esta cheo de detalles, comezando pola paleta de cores vibrantes e imaxes de cabeceira correspondentes, continuando cunha fermosa mestura de tipografías e iconas e finalizando cun esquema totalmente flexible que permite visualiza-lo sitio perfectamente dende calquera dispositivo, cativo ou grande."
+
+#. Theme Name of the theme
+#: style.css inc/block-patterns.php:20
+#, gp-priority: high
+msgid "Twenty Thirteen"
+msgstr "Twenty Thirteen"
+
+#: functions.php:202
+msgid "Dark Sky"
+msgstr "Ceo escuro"
+
+#: functions.php:197
+msgid "Light Sky"
+msgstr "Ceo luminoso"
+
+#: functions.php:192
+msgid "Sunset Yellow"
+msgstr "Amarelo posta de sol"
+
+#: functions.php:187
+msgid "Autumn Brown"
+msgstr "Marrón outonal"
+
+#. translators: 1: Date, 2: Date, 3, Parent permalink, 4, Post title, 5: Post
+#. title.
+#: image.php:30
+msgid "Published on <time class=\"entry-date\" datetime=\"%1$s\">%2$s</time> in <a href=\"%3$s\" title=\"Go to %4$s\" rel=\"gallery\">%5$s</a>"
+msgstr "Publicada o <time class=\"entry-date\" datetime=\"%1$s\">%2$s</time> en <a href=\"%3$s\" title=\"Ir a %4$s\" rel=\"gallery\">%5$s</a>"
+
+#: inc/block-patterns.php:162
+msgid "Neil Armstrong<br>James Lovell Jr.<br>Dr. Sally Ride<br>Chris Hadfield"
+msgstr "Neil Armstrong<br>James Lovell Jr.<br>Dr. Sally Ride<br>Chris Hadfield"
+
+#: inc/block-patterns.php:156
+msgid "Yuri Gagarin<br>Alan B. Shepard Jr.<br>Valentina Tereshkova<br>John Glenn Jr."
+msgstr "Yuri Gagarin<br>Alan B. Shepard Jr.<br>Valentina Tereshkova<br>John Glenn Jr."
+
+#: inc/block-patterns.php:150
+msgid "FAMOUS ASTRONAUTS"
+msgstr "ASTRONAUTAS FAMOSOS"
+
+#: inc/block-patterns.php:146
+msgid "Informational List"
+msgstr "Lista de información"
+
+#: inc/block-patterns.php:136
+msgid "When you look at the stars and the galaxy, you feel that you are not just from any particular piece of land, but from the solar system."
+msgstr "Cando miras as estrelas e a galaxia, sentes que non es só dun anaco de terra concreto, senón do sistema solar."
+
+#: inc/block-patterns.php:127
+msgid "Big Quote"
+msgstr "Cita grande"
+
+#: inc/block-patterns.php:116 inc/block-patterns.php:136
+msgid "Kalpana Chawla"
+msgstr "Kalpana Chawla"
+
+#: inc/block-patterns.php:116
+msgid "When you look at <br>the stars and the galaxy, you feel that you are not <br>just from any particular piece of land, but from the solar system."
+msgstr "Cando miras <br>as estrelas e a galaxia, sentes que non es <br> só dun anaco de terra concreto, senón do sistema solar."
+
+#: inc/block-patterns.php:104
+msgid "Callout Quote"
+msgstr "Cita de chamada"
+
+#: inc/block-patterns.php:92
+msgid "Colonies"
+msgstr "Colonias"
+
+#: inc/block-patterns.php:76
+msgid "Space"
+msgstr "Espazo"
+
+#: inc/block-patterns.php:75 inc/block-patterns.php:83
+#: inc/block-patterns.php:91
+msgid "Write title…"
+msgstr "Escribe o título…"
+
+#: inc/block-patterns.php:70
+msgid "Decorative Columns"
+msgstr "Columnas decorativas"
+
+#: inc/block-patterns.php:59
+msgid "Discover More"
+msgstr "Descubrir máis"
+
+#: inc/block-patterns.php:54
+msgid "In the 1970s, NASA's Ames Research Center illustrated some explorations around what future space colonies could look like. This piece, illustrated by Rick Guidice, shows the inside of a toroidal shaped colony."
+msgstr "Nos anos 70, o centro de investigación Ames da NASA ilustrou algunhas exploracións sobre o aspecto que poderían ter as futuras colonias espaciais. Esta peza, ilustrada por Rick  Guidice, mostra o interior dunha colonia con forma  toroidal."
+
+#: inc/block-patterns.php:50
+msgid "Exploring Space"
+msgstr "Explorando o espazo"
+
+#: inc/block-patterns.php:46
+msgid "Informational Section"
+msgstr "Sección de información"
+
+#: inc/block-patterns.php:36 inc/block-patterns.php:132
+msgid "NASA Space Colony illustration, cutaway view of Bernal Sphere. The interior of the sphere is filled with greenery and houses, and a star shines brightly behind the colony."
+msgstr "Ilustración dunha colonia espacial da NASA, vista recortada da esfera de Bernal. O interior da esfera está cheo de vexetación e casas e unha estrela brilla intensamente detrás da colonia."
+
+#: inc/block-patterns.php:36
+msgid "NASA Space Colony illustration, cutaway view, exposing the interior of a toroidal colony. Trees and densely-packed housing line the inside of the torus."
+msgstr "Ilustración dunha colonia espacial da NASA, vista en corte, expoñendo o interior dunha colonia  toroidal. O interior do touro está recuberto de árbores e vivendas densamente poboadas."
+
+#: inc/block-patterns.php:36
+msgid "Solid orange square"
+msgstr "Cadrado laranxa sólido"
+
+#: inc/block-patterns.php:36
+msgid "NASA Space Colony illustration, interior view of a cylindrical space colony, looking out through large windows. The interior contains fields, forests, and a river snaking from the foreground into the background. Low clouds hang over the land."
+msgstr "Ilustración dunha colonia espacial da NASA, vista interior dunha colonia espacial  cilíndrica, mirando a través de grandes xanelas. O interior contén campos, bosques e un río que  serpentea desde o primeiro plano ata o fondo. Unhas nubes baixas cernense sobre a terra."
+
+#: inc/block-patterns.php:36
+msgid "NASA Space Colony illustration, interior view of torus colony. Public spaces appear in the foreground of the torus, while housing, rolling hills, and a river snake up into the background."
+msgstr "Ilustración dunha colonia espacial da NASA, vista interior da colonia touro. Os espazos públicos aparecen no primeiro plano do touro, mentres que as vivendas, os outeiros e un río  serpentean no fondo."
+
+#: inc/block-patterns.php:36
+msgid "Solid red square"
+msgstr "Cadrado vermello sólido"
+
+#: inc/block-patterns.php:32
+msgid "Decorative Gallery"
+msgstr "Galería decorativa"
+
+#: functions.php:959
+msgid "No Shadow"
+msgstr "Sen sombra"
+
+#. translators: %s: The post title.
+#: comments.php:29
+msgctxt "comments title"
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr "Un comentario en &ldquo;%s&rdquo;"
+
+#: functions.php:175
+msgid "Off-white"
+msgstr "Branco roto"
+
+#: functions.php:170
+msgid "Beige"
+msgstr "Beige"
+
+#: functions.php:165
+msgid "Light Brown"
+msgstr "Marrón claro"
+
+#: functions.php:160
+msgid "Medium Brown"
+msgstr "Marrón medio"
+
+#: functions.php:155
+msgid "Dark Brown"
+msgstr "Marrón escuro"
+
+#: functions.php:150
+msgid "White"
+msgstr "Branco"
+
+#: functions.php:145
+msgid "Yellow"
+msgstr "Amarelo"
+
+#: functions.php:140
+msgid "Light Orange"
+msgstr "Laranxa claro"
+
+#: functions.php:135
+msgid "Medium Orange"
+msgstr "Laranxe medio"
+
+#: functions.php:130
+msgid "Red"
+msgstr "Vermello"
+
+#: functions.php:125
+msgid "Dark Gray"
+msgstr "Gris escuro"
+
+#. translators: %s: Post format name.
+#: taxonomy-post_format.php:26
+msgid "%s Archives"
+msgstr "Arquivos de %s"
+
+#. translators: Tag title.
+#: tag.php:24
+msgid "Tag Archives: %s"
+msgstr "Arquivos da etiqueta: %s"
+
+#. translators: %s: Search query.
+#: search.php:21
+msgid "Search Results for: %s"
+msgstr "Resultados da busca para: %s"
+
+#: inc/custom-header.php:60
+msgctxt "header image description"
+msgid "Star"
+msgstr "Estrela"
+
+#: inc/custom-header.php:55
+msgctxt "header image description"
+msgid "Diamond"
+msgstr "Diamante"
+
+#: inc/custom-header.php:50
+msgctxt "header image description"
+msgid "Circle"
+msgstr "Círculo"
+
+#. translators: %s: WordPress version.
+#: inc/back-compat.php:43 inc/back-compat.php:60 inc/back-compat.php:83
+msgid "Twenty Thirteen requires at least WordPress version 3.6. You are running version %s. Please upgrade and try again."
+msgstr "Twenty Thirteen require ó menos a versión 3.6 de WordPress. Estás utilizando a versión %s. Por favor, actualiza e tentao de novo."
+
+#: image.php:64
+msgid "Next <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Seguintes <span class=\"meta-nav\">&rarr;</span>"
+
+#: image.php:63
+msgid "<span class=\"meta-nav\">&larr;</span> Previous"
+msgstr "<span class=\"meta-nav\">&larr;</span> Anteriores"
+
+#: image.php:51
+msgid "Full resolution"
+msgstr "Máxima resolución"
+
+#: image.php:50
+msgid "Link to full-size image"
+msgstr "Enlace á imaxe a tamaño completo"
+
+#. translators: Hidden accessibility text.
+#: header.php:28
+msgid "Skip to content"
+msgstr "Saltar ao contido"
+
+#: header.php:49
+msgid "Menu"
+msgstr "Menú"
+
+#. translators: %s: Post title.
+#: functions.php:646
+msgid "Permalink to %s"
+msgstr "Ligazón permanente a %s"
+
+#. translators: 1: Post format name, 2: Date.
+#: functions.php:637
+msgctxt "1: post format name. 2: date"
+msgid "%1$s on %2$s"
+msgstr "%1$s en %2$s"
+
+#. translators: %s: Author display name.
+#: functions.php:616
+msgid "View all posts by %s"
+msgstr "Ver todas as entradas de %s"
+
+#. translators: Used between list items, there is a space after the comma.
+#: functions.php:488
+msgid ", "
+msgstr ", "
+
+#: functions.php:593
+msgid "Sticky"
+msgstr "Fixo"
+
+#: functions.php:575
+msgctxt "Next post link"
+msgid "%title <span class=\"meta-nav\">&rarr;</span>"
+msgstr "%title <span class=\"meta-nav\">&rarr;</span>"
+
+#: functions.php:574
+msgctxt "Previous post link"
+msgid "<span class=\"meta-nav\">&larr;</span> %title"
+msgstr "<span class=\"meta-nav\">&larr;</span> %title"
+
+#. translators: Hidden accessibility text.
+#: functions.php:569
+msgid "Post navigation"
+msgstr "Navegación de artigos"
+
+#: functions.php:511
+msgid "Newer posts <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Entradas máis recentes <span class=\"meta-nav\">&rarr;</span>"
+
+#: functions.php:512
+msgid "<span class=\"meta-nav\">&larr;</span> Older posts"
+msgstr "<span class=\"meta-nav\">&larr;</span> Entradas máis antigas"
+
+#. translators: Hidden accessibility text.
+#: functions.php:522
+msgid "Posts navigation"
+msgstr "Ir as entradas"
+
+#: functions.php:466
+msgid "Appears on posts and pages in the sidebar."
+msgstr "Aparece en páxinas e artigos na barra lateral"
+
+#: functions.php:464
+msgid "Secondary Widget Area"
+msgstr "Área Secundaria de Widgets"
+
+#: functions.php:454
+msgid "Appears in the footer section of the site."
+msgstr "Aparece na sección de pé de páxina do sitio."
+
+#: functions.php:452
+msgid "Main Widget Area"
+msgstr "Zona principal de Widgets"
+
+#. translators: %s: Page number.
+#: functions.php:437
+msgid "Page %s"
+msgstr "Paxina %s"
+
+#. translators: If there are characters in your language that are not supported
+#. by Bitter, translate this to 'off'. Do not translate into your own language.
+#: functions.php:292
+msgctxt "Bitter font: on or off"
+msgid "on"
+msgstr "activa"
+
+#. translators: If there are characters in your language that are not supported
+#. by Source Sans Pro, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:286
+msgctxt "Source Sans Pro font: on or off"
+msgid "on"
+msgstr "activa"
+
+#: functions.php:250
+msgid "Navigation Menu"
+msgstr "Menú de navegación"
+
+#. translators: %s: WordPress
+#: footer.php:34
+msgid "Proudly powered by %s"
+msgstr "Fornecido con orgullo por %s"
+
+#: content-none.php:32
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Parece que non atopamos o que estás tentando localizar. É posible que a busca poida axudar."
+
+#: content-none.php:27
+msgid "Sorry, but nothing matched your search terms. Please try again with different keywords."
+msgstr "Sentímolo, pero non se encontra nada con estes termos de busca. Por favor, tentao de novo con diferentes palabras chave."
+
+#. translators: %s: Post editor URL.
+#: content-none.php:21
+msgid "Ready to publish your first post? <a href=\"%s\">Get started here</a>."
+msgstr "Listo para publicar a túa primeira entrada? <a href=\"%s\">Empeza aquí</a>."
+
+#: content-none.php:12
+msgid "Nothing Found"
+msgstr "Non se atopou nada"
+
+#: content-gallery.php:52 content-image.php:48 content-quote.php:38
+#: content-video.php:48 content.php:65
+msgid "View all % comments"
+msgstr "Ver todolos % comentarios"
+
+#: content-gallery.php:52 content-image.php:48 content-quote.php:38
+#: content-video.php:48 content.php:65
+msgid "One comment so far"
+msgstr "Un comentario por agora"
+
+#: content-gallery.php:52 content-image.php:48 content-quote.php:38
+#: content-video.php:48 content.php:65
+msgid "Leave a comment"
+msgstr "Deixa un comentario"
+
+#: content-aside.php:36 content-aside.php:44 content-audio.php:47
+#: content-chat.php:45 content-gallery.php:55 content-image.php:51
+#: content-link.php:19 content-quote.php:41 content-status.php:35
+#: content-video.php:51 content.php:31 image.php:56 page.php:51
+msgid "Edit"
+msgstr "Editar"
+
+#: content-aside.php:24 content-audio.php:35 content-chat.php:34
+#: content-gallery.php:35 content-image.php:34 content-link.php:35
+#: content-quote.php:24 content-status.php:24 content-video.php:34
+#: content.php:52 image.php:85 page.php:41
+msgid "Pages:"
+msgstr "Páxinas:"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: content-aside.php:17 content-audio.php:28 content-chat.php:27
+#: content-gallery.php:28 content-image.php:27 content-link.php:28
+#: content-quote.php:17 content-status.php:17 content-video.php:27
+#: content.php:45 functions.php:761
+msgid "Continue reading %s <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Seguir lendo %s <span class=\"meta-nav\">&rarr;</span>"
+
+#: comments.php:72
+msgid "Comments are closed."
+msgstr "Os comentarios están pechados."
+
+#: comments.php:67
+msgid "Newer Comments &rarr;"
+msgstr "Comentarios máis recentes &rarr;"
+
+#: comments.php:66
+msgid "&larr; Older Comments"
+msgstr "&larr; Comentarios máis antigos"
+
+#. translators: Hidden accessibility text.
+#: comments.php:63
+msgid "Comment navigation"
+msgstr "Navegación de comentarios"
+
+#. translators: 1: The number of comments, 2: The post title.
+#: comments.php:35
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "Un comentario en &ldquo;%2$s&rdquo;"
+msgstr[1] "%1$s comentarios en &ldquo;%2$s&rdquo;"
+
+#. translators: %s: Category title.
+#: category.php:22
+msgid "Category Archives: %s"
+msgstr "Arquivo da categoría: %s"
+
+#. translators: %s: Author display name.
+#: author.php:34
+msgid "All posts by %s"
+msgstr "Todolos artigos de: %s"
+
+#. translators: %s: Author display name.
+#: author-bio.php:37
+msgid "View all posts by %s <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Ver todas as entradas de %s <span class=\"meta-nav\">&rarr;</span>"
+
+#. translators: %s: Author display name.
+#: author-bio.php:29
+msgid "About %s"
+msgstr "Acerca de %s"
+
+#: archive.php:39
+msgid "Archives"
+msgstr "Arquivos"
+
+#. translators: %s: Date.
+#: archive.php:37
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr "Y"
+
+#. translators: %s: Date.
+#: archive.php:37
+msgid "Yearly Archives: %s"
+msgstr "Arquivos anuais: %s"
+
+#. translators: %s: Date.
+#: archive.php:34
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr "F Y"
+
+#. translators: %s: Date.
+#: archive.php:34
+msgid "Monthly Archives: %s"
+msgstr "Arquivos mensuais: %s"
+
+#. translators: %s: Date.
+#: archive.php:31
+msgid "Daily Archives: %s"
+msgstr "Arquivos diarios: %s"
+
+#: 404.php:22
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr "Asemella que non hai nada neste lugar. ¿E se probas unha busca?"
+
+#: 404.php:21
+msgid "This is somewhat embarrassing, isn&rsquo;t it?"
+msgstr "Isto é un pouco embarazoso, non é?"
+
+#: 404.php:16
+msgid "Not Found"
+msgstr "Non atopado"
+
+#. Author URI of the theme
+#: style.css footer.php:31
+#, gp-priority: low
+msgid "https://wordpress.org/"
+msgstr "https://wordpress.org/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "o equipo de WordPress"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/twentythirteen/"
+msgstr "https://wordpress.org/themes/twentythirteen/"

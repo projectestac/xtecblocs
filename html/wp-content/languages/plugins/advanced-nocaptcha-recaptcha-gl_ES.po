@@ -1,0 +1,1391 @@
+# Translation of Plugins - CAPTCHA 4WP &#8211; Antispam CAPTCHA solution for WordPress - Stable (latest release) in Galician
+# This file is distributed under the same license as the Plugins - CAPTCHA 4WP &#8211; Antispam CAPTCHA solution for WordPress - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-10-03 11:57:04+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: gl_ES\n"
+"Project-Id-Version: Plugins - CAPTCHA 4WP &#8211; Antispam CAPTCHA solution for WordPress - Stable (latest release)\n"
+
+#. Author of the plugin
+#: advanced-nocaptcha-recaptcha.php
+msgid "WPKube"
+msgstr "WPKube"
+
+#: includes/methods/class-c4wp-method-loader.php:182
+msgid "Premium license"
+msgstr "Licenza Premium"
+
+#: admin/templates/upgrade/index.php:305
+msgid "If you configure CAPTCHA to run invisibly on all pages, use this setting to exclude it from specific URLs."
+msgstr "Se configuras CAPTCHA para que se execute de forma invisible en todas as páxinas, usa este axuste para excluílo de URLs específicas."
+
+#: admin/templates/upgrade/index.php:305
+msgid "White-list specific URLs"
+msgstr "Inclúe URLs específicas na lista branca"
+
+#: admin/templates/upgrade/index.php:294
+msgid "White-list IPs to ensure automated process & integrations running to your website continue to operate smoothly."
+msgstr "Inclúe IPs na lista branca para asegurar que os procesos automáticos e as integracións que se executan na túa web continúen funcionando sen problemas."
+
+#: admin/templates/upgrade/index.php:294
+msgid "White-list specific IP addresses"
+msgstr "Inclúe enderezos IP específicos na lista branca"
+
+#: admin/templates/upgrade/index.php:283
+msgid "Logged in users can be trusted, so there is no need for CAPTCHA. You can also configure this by user role."
+msgstr "Os usuarios conectados son de fiar, polo que o CAPTCHA non é necesario. Podes tamén configurar isto segundo perfís de usuario."
+
+#: admin/templates/upgrade/index.php:283
+msgid "White-list logged in users"
+msgstr "Inclúe os usuarios conectados na lista branca"
+
+#: admin/templates/upgrade/index.php:272
+msgid "Request CAPTCHA on failed logins only for an improved user experience that doesn't compromise security."
+msgstr "Solicita CAPTCHA só nos intentos de acceso fallidos para unha experiencia de usuario mellorada que non compromete a seguridade."
+
+#: admin/templates/upgrade/index.php:272
+msgid "Strike a balance between security and usability"
+msgstr "Atopa o equilibrio entre seguridade e usabilidade"
+
+#: admin/templates/upgrade/index.php:261
+msgid "Use the plugin's shortcode or code snippet to add CAPTCHA tests to any type of forms, even non-WordPress PHP forms."
+msgstr "Emprega o shortcode ou o fragmento de código do plugin para engadir probas CAPTCHA a calquera tipo de formulario, mesmo formularios PHP que non sexan de WordPress."
+
+#: admin/templates/upgrade/index.php:250
+msgid "Out of the box support for many popular third-party plugins."
+msgstr "Compatibilidade inmediata con moitos plugins de terceiros populares."
+
+#: admin/templates/upgrade/index.php:250
+msgid "CAPTCHA spam protection for BuddyPress, bbPress, & many other third-party plugins"
+msgstr "Protección CAPTCHA contra spam para BuddyPress, bbPress e moitos outros plugins de terceiros"
+
+#: admin/templates/upgrade/index.php:239
+msgid "Add CAPTCHA to any MC4WP form at the click of a button. No shortcodes required."
+msgstr "Engade CAPTCHA a calquera formulario MC4WP con só facer clic nun botón. Non se requiren shortcodes."
+
+#: admin/templates/upgrade/index.php:227
+msgid "Add CAPTCHA to any form built with WPForms at the click of a button. No shortcodes required."
+msgstr "Engade CAPTCHA a calquera formulario creado con WPForms con só facer clic nun botón. Non se requiren shortcodes."
+
+#: admin/templates/upgrade/index.php:227
+msgid "1-click spam protection for forms built with WPForms"
+msgstr "Protección contra spam con 1 clic para formularios creados con WPForms"
+
+#: admin/templates/upgrade/index.php:215
+msgid "Add CAPTCHA to any form built with Gravity Forms at the click of a button. No shortcodes required."
+msgstr "Engade CAPTCHA a calquera formulario creado con Gravity Forms con só facer clic nun botón. Non se requiren shortcodes."
+
+#: admin/templates/upgrade/index.php:215
+msgid "1-click spam protection for forms built with Gravity Forms"
+msgstr "Protección contra spam con 1 clic para formularios creados con Gravity Forms"
+
+#: admin/templates/upgrade/index.php:203
+msgid "Add CAPTCHA to any Contact Form 7 form at the click of a button. No shortcodes required."
+msgstr "Engade CAPTCHA a calquera formulario Contact Form 7 con só facer clic nun botón. Non se requiren shortcodes."
+
+#: admin/templates/upgrade/index.php:203
+msgid "1-click Contact Form 7 spam protection"
+msgstr "Protección contra spam con 1 clic para Contact Form 7"
+
+#: admin/templates/upgrade/index.php:192
+msgid "Personalize your customers' experience and meet your branding requirements."
+msgstr "Personaliza a experiencia dos teus clientes e cumpre os requisitos da túa marca."
+
+#: admin/templates/upgrade/index.php:181
+msgid "Add CAPTCHA to WooCommerce forms such as the login page and checkout at the click of a mouse."
+msgstr "Engade CAPTCHA a formularios de WooCommerce como a páxina de acceso e a de finalizar compra cun clic do rato."
+
+#: admin/templates/upgrade/index.php:170
+msgid "Avoid confusion and configure the plugin to automatically change the CAPTCHA text language to match that of the visitor."
+msgstr "Evita confusións e configura o plugin para cambiar automaticamente o idioma do texto do CAPTCHA para que coincida co do visitante."
+
+#: admin/templates/upgrade/index.php:158
+msgid "Configure CAPTCHA failover to eliminate false positives and ensure customers’ journeys are not disrupted. Choose from multiple failover options, depending on your requirements."
+msgstr "Configura a conmutación por erro do CAPTCHA para eliminar falsos positivos e asegurar que as experiencias dos clientes non se vexan interrompidas. Elixe entre varias opcións de conmutación, dependendo dos teus requisitos."
+
+#: admin/templates/upgrade/index.php:158
+msgid "Failover check for automated CAPTCHA"
+msgstr "Comprobación de conmutación por erro para CAPTCHA automatizado"
+
+#: admin/templates/upgrade/index.php:145
+msgid "Choose from multiple CAPTCHA text languages."
+msgstr "Elixe entre múltiples linguas para texto CAPTCHA."
+
+#: admin/templates/upgrade/index.php:145
+msgid "Configurable CAPTCHA language"
+msgstr "Lingua CAPTCHA configurable"
+
+#: admin/templates/upgrade/index.php:134
+msgid "Fine-tune CAPTCHA tests in real-time by setting the passmark score to avoid false positives."
+msgstr "Axusta as probas de CAPTCHA en tempo real establecendo a puntuación mínima requirida para evitar falsos positivos."
+
+#: admin/templates/upgrade/index.php:134
+msgid "Set CAPTCHA passmark score"
+msgstr "Establece a puntuación mínima requirida para o CAPTCHA"
+
+#: admin/templates/upgrade/index.php:123
+msgid "Select from different domains to prevent service outages due to domain restrictions."
+msgstr "Elixe entre diferentes dominios para previr interrupcións do servizo debido a restricións de dominio."
+
+#: admin/templates/upgrade/index.php:123
+msgid "Use CAPTCHA in any country"
+msgstr "Usa CAPTCHA en calquera país"
+
+#: admin/templates/upgrade/index.php:112
+msgid "Easily add CAPTCHA to protect your website from spam and fake users registration and lost password/reset pages from spam."
+msgstr "Engade CAPTCHA facilmente para protexer a túa web do spam e do rexistro de usuarios falsos, e as páxinas de contrasinal perdido/restablecemento do spam."
+
+#: admin/templates/upgrade/index.php:112
+msgid "WordPress registration and lost password/reset form protection"
+msgstr "Protección dos formularios de rexistro e de contrasinal perdido/restablecemento de WordPress"
+
+#: admin/templates/upgrade/index.php:101
+msgid "Easily add CAPTCHA to your WordPress login page and comments section to protect your website from spam."
+msgstr "Engade CAPTCHA facilmente á túa páxina de acceso de WordPress e á sección de comentarios para protexer a túa web do spam."
+
+#: admin/templates/upgrade/index.php:101
+msgid "WordPress login and comments spam protection"
+msgstr "Protección contra spam no acceso e nos comentarios de WordPress"
+
+#: admin/templates/upgrade/index.php:90
+msgid "With support for multiple CAPTCHA methods available straight out of the box, you can choose the one that best fits your requirements."
+msgstr "Ao ser compatible con varios métodos CAPTCHA de modo nativo, podes elixir o que mellor se axuste aos teus requisitos."
+
+#: admin/templates/upgrade/index.php:90
+msgid "Choose from different types of tests"
+msgstr "Elixe entre diferentes tipos de probas"
+
+#: admin/templates/upgrade/index.php:78
+msgid "Set up CAPTCHA in minutes and add it to virtually any form you want at the click of a button."
+msgstr "Configura CAPTCHA en minutos e engádeo a practicamente calquera formulario que queiras cun clic nun botón."
+
+#: admin/templates/upgrade/index.php:78
+msgid "Easy to set up and use"
+msgstr "Fácil de configurar e usar"
+
+#: admin/templates/upgrade/index.php:67
+msgid "We stand behind all of our products with world-class support and a team of professionals who absolutely care."
+msgstr "Apoiamos todos os nosos produtos con soporte de primeira categoría e un equipo de profesionais a quen de verdade lles importas."
+
+#: admin/templates/upgrade/index.php:67
+msgid "Email support and forum access"
+msgstr "Soporte por correo electrónico e acceso a foro"
+
+#: admin/templates/upgrade/index.php:55
+msgid "Add CAPTCHA antispam checks on any website from hCaptcha and Cloudflare Turnstile."
+msgstr "Engade verificacións antispam CAPTCHA de hCaptcha e Cloudflare Turnstile en calquera web."
+
+#: admin/templates/upgrade/index.php:55
+msgid "Add CAPTCHA checks from other services"
+msgstr "Engade verificacións CAPTCHA doutros servizos"
+
+#: admin/templates/upgrade/index.php:44
+msgid "Add CAPTCHA antispam checks on any website from Google reCAPTCHA."
+msgstr "Engade verificacións antispam CAPTCHA de Google reCAPTCHA en calquera web."
+
+#: admin/templates/upgrade/index.php:44
+msgid "Add CAPTCHA checks from Google reCAPTCHA"
+msgstr "Engade verificacións CAPTCHA de Google reCAPTCHA"
+
+#: admin/templates/upgrade/index.php:39
+msgid "Free"
+msgstr "Gratis"
+
+#: admin/templates/upgrade/index.php:36
+msgid "Premium"
+msgstr "Premium"
+
+#: admin/templates/help/sidebar.php:64
+msgid "Create, edit, and delete and easily manage WordPress user roles like a pro"
+msgstr "Crea, edita, borra e xestiona facilmente os perfís de usuario de WordPress como un profesional"
+
+#: admin/templates/help/help.php:43
+msgid "Premium email support"
+msgstr "Soporte por correo electrónico Premium"
+
+#: admin/templates/help/help.php:40
+msgid "Do you need technical support? If you are using the Free edition, use the free support forums. 1 to 1 email support is only provided to the Premium edition users."
+msgstr "Precisas soporte técnico? Se usas a edición gratuíta, usa os foros de soporte gratuítos. O soporte individual por correo electrónico só se ofrece aos usuarios da edición Premium."
+
+#: admin/class-c4wp-settings.php:2192
+msgid "Header"
+msgstr "Cabeceira"
+
+#: admin/class-c4wp-settings.php:2191
+msgid "Footer"
+msgstr "Pé de páxina"
+
+#: admin/class-c4wp-settings.php:2184
+msgid "File loading method"
+msgstr "Método de carga do arquivo"
+
+#: admin/class-c4wp-settings.php:2180
+msgid "Load file"
+msgstr "Cargar arquivo"
+
+#: admin/class-c4wp-settings.php:2179
+msgid "Load inline"
+msgstr "Cargar integrado"
+
+#: admin/class-c4wp-settings.php:2172
+msgid "Script loading method"
+msgstr "Método de carga de scripts"
+
+#: admin/class-c4wp-settings.php:2168
+msgid "By default the plugin loads its JS inline within wp_footer, would you like to switch to loading via a JS file instead? In can lead to increased performance in many instances."
+msgstr "Por defecto, o plugin carga o seu JS integrado en wp_footer. Queres cambiar para cargalo mediante un arquivo JS? Isto pode mellorar o rendemento en moitos casos."
+
+#: admin/class-c4wp-settings.php:2158
+msgid "Load scripts inline or via file?"
+msgstr "Cargar scripts integrados ou mediante arquivo?"
+
+#: admin/class-c4wp-settings.php:2069
+msgid "Force submission locale (testing):"
+msgstr "Forzar a configuración rexional do envío (probas):"
+
+#. translators:knowledge base link
+#: admin/class-c4wp-settings.php:1754
+msgid "To add CAPTCHA checks and geo-blocking rules to forms created with Contact Form 7, Gravity Forms, Ninja Forms, WPForms and other third party plugins, %1$s."
+msgstr "Para engadir verificacións CAPTCHA e regras de xeobloqueo a formularios creados con Contact Form 7, Gravity Forms, Ninja Forms, WPForms e outros plugins de terceiros, %1$s."
+
+#. translators:knowledge base link
+#: admin/class-c4wp-settings.php:1745
+msgid "Please refer to the %1$s for mre information about the plugin."
+msgstr "Consulta a %1$s para obter máis información acerca do plugin."
+
+#: admin/class-c4wp-settings.php:1411
+msgid "Are you sure to execute this action?"
+msgstr "Seguro que queres executar esta acción?"
+
+#: admin/class-c4wp-settings.php:1410
+msgid "Confirmation"
+msgstr "Confirmación"
+
+#: admin/class-c4wp-settings.php:1396
+msgid "Country blocking configuration"
+msgstr "Configuración de bloqueo de países"
+
+#: admin/class-c4wp-settings.php:1321
+msgid "* Currently you cannot use Geoblocking on Buddypress comments because it is not supported."
+msgstr "* Neste momento non podes empregar o xeobloqueo nos comentarios de Buddypress porque non é compatible."
+
+#: admin/class-c4wp-settings.php:608
+msgid "Hungarian"
+msgstr "Húngaro"
+
+#: admin/class-c4wp-settings.php:2139
+msgid "How to handle failed submissions"
+msgstr "Como xestionar os envíos fallidos"
+
+#: admin/class-c4wp-settings.php:2107
+msgid "When using a visible CAPTCHA method that requires users' interaction, should the plugin disable the submit button until the CAPTCHA challenge is completed?"
+msgstr "Cando se emprega un método CAPTCHA visible que require a interacción do usuario, debería o plugin desactivar o botón de envío ata que se complete a verificación CAPTCHA?"
+
+#: admin/class-c4wp-settings.php:1878
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+#: admin/class-c4wp-settings.php:1876
+msgid "V3 Invisible CAPTCHA"
+msgstr "CAPTCHA V3 invisible"
+
+#: admin/class-c4wp-settings.php:1875
+msgid "V2 Invisible CAPTCHA"
+msgstr "CAPTCHA V2 invisible"
+
+#: admin/class-c4wp-settings.php:1838
+msgid "Here you can choose which forms to begin protected with your chosen CAPTCHA method."
+msgstr "Aquí podes elixir que formularios desexas protexer co método CAPTCHA seleccionado."
+
+#: admin/class-c4wp-settings.php:1837
+msgid "Choose which forms to protect"
+msgstr "Elixe os formularios a protexer"
+
+#: admin/class-c4wp-settings.php:1398
+msgid "CAPTCHA Settings"
+msgstr "Axustes de CAPTCHA"
+
+#: admin/class-c4wp-settings.php:1197 admin/class-c4wp-settings.php:1247
+msgid "Form Placements"
+msgstr "Localizacións dos formularios"
+
+#: admin/class-c4wp-settings.php:1197 admin/class-c4wp-settings.php:1247
+msgid "CAPTCHA 4WP Forms"
+msgstr "Formularios CAPTCHA 4WP"
+
+#: admin/class-c4wp-settings.php:855
+msgid "Multisite Signup form"
+msgstr "Formulario de rexistro de multisitio"
+
+#: admin/class-c4wp-settings.php:849
+msgid "Multisite pages"
+msgstr "Páxinas de multisitio"
+
+#: admin/class-c4wp-settings.php:453
+msgid "(Includes WooCommerce Reviews)"
+msgstr "(Inclúe valoracións de WooCommerce)"
+
+#: admin/class-c4wp-settings.php:361
+msgid "In this page you can configure where on your website you want to add the CAPTCHA check as well as which forms you wish to enable location rules on."
+msgstr "Nesta páxina podes configurar onde queres engadir a verificación CAPTCHA na túa web e en que formularios queres activar as regras de localización."
+
+#: admin/class-c4wp-settings.php:217
+msgid "Load file header"
+msgstr "Cargar o arquivo na cabeceira"
+
+#: admin/class-c4wp-settings.php:206
+msgid "Load file footer"
+msgstr "Cargar o arquivo no pé de páxina"
+
+#: admin/class-c4wp-settings.php:195
+msgid "Load Inline (default)"
+msgstr "Cargar integrado (por defecto)"
+
+#: admin/class-c4wp-settings.php:184
+msgid "C4WP Script Loading"
+msgstr "Carga de scripts de C4WP"
+
+#: admin/class-c4wp-settings.php:173
+msgid "CloudFlare"
+msgstr "CloudFlare"
+
+#: admin/class-c4wp-settings.php:118
+msgid "C4WP Method Switcher"
+msgstr "Conmutador de método C4WP"
+
+#: admin/admin-notices/class-plugin-updated-notice.php:343
+msgid "Read the announcement"
+msgstr "Le o anuncio"
+
+#: admin/admin-notices/class-plugin-updated-notice.php:341
+msgid "As part of our ongoing efforts to focus more on our core plugins, we've decided to sell CAPTCHA 4WP to WPKube. Devesh and his team are well-known for their expertise in WordPress, and we're confident that CAPTCHA 4 WP will continue to thrive under their leadership."
+msgstr "Como parte dos nosos esforzos actuais para centrarnos máis nos nosos plugins principais, decidimos vender CAPTCHA 4WP a WPKube. Devesh e o seu equipo son moi coñecidos polo seu dominio de WordPress, e estamos convencidos de que CAPTCHA 4 WP seguirá prosperando baixo o seu liderado."
+
+#: admin/admin-notices/class-plugin-updated-notice.php:339
+msgid "CAPTCHA 4WP has been acquired by WPKube"
+msgstr "CAPTCHA 4WP foi adquirido por WPKube"
+
+#: admin/admin-notices/class-plugin-updated-notice.php:307
+#: admin/admin-notices/class-plugin-updated-notice.php:541
+msgid "Complete."
+msgstr "Completo."
+
+#: admin/admin-notices/class-plugin-updated-notice.php:89
+msgid "Read the release notes"
+msgstr "Le as notas de versión"
+
+#: admin/admin-notices/class-plugin-updated-notice.php:87
+msgid "You are now running the latest version of CAPTCHA 4WP. To see what's been included in this update, refer to the plugin's release notes and change log where we list all new features, updates, and bug fixes."
+msgstr "Agora estás a executar a última versión de CAPTCHA 4WP. Para ver que foi incluído nesta actualización, consulta as notas de versión do plugin e o rexistro de cambios onde enumeramos todas as novas características, actualizacións e correccións de erros."
+
+#: admin/admin-notices/class-plugin-updated-notice.php:85
+msgid "Captcha 4WP has been updated to version"
+msgstr "CAPTCHA 4WP foi actualizado á versión"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: advanced-nocaptcha-recaptcha.php
+msgid "https://captcha4wp.com/"
+msgstr "https://captcha4wp.com/"
+
+#: admin/class-c4wp-settings.php:162 admin/class-c4wp-settings.php:1877
+msgid "hCaptcha"
+msgstr "hCaptcha"
+
+#: admin/class-c4wp-settings.php:129 admin/class-c4wp-settings.php:1874
+msgid "V2 Checkbox"
+msgstr "Caixa de verificación V2"
+
+#: admin/class-c4wp-settings.php:385
+msgid "In this page you can configure several settings, such as whitelisting IP addresses, excluding logged in users from CAPTCHA checks and more."
+msgstr "Nesta páxina podes configurar varios axustes, como engadir enderezos IP á lista branca, excluír os usuarios conectados das verificacións CAPTCHA e máis."
+
+#: includes/class-c4wp-functions.php:832
+msgid "Get Premium!"
+msgstr "Consegue Premium!"
+
+#: admin/class-c4wp-settings.php:2147
+msgid "Fail submission"
+msgstr "Rexeitar o envío"
+
+#: admin/class-c4wp-settings.php:2146
+msgid "Proceed with submission"
+msgstr "Continuar co envío"
+
+#: admin/class-c4wp-settings.php:2135
+msgid "If a form is passed through our plugin for verification and no CAPTCHA field is present, you can choose to either allow the submission or return a failure."
+msgstr "Se un formulario pasa polo noso plugin para verificación e non inclúe un campo CAPTCHA, podes permitir o envío ou devolver un erro."
+
+#: admin/class-c4wp-settings.php:2125
+msgid "Should CAPTCHA 4WP pass or fail a submission if no CAPTCHA field is found?"
+msgstr "Debe CAPTCHA 4WP permitir ou rexeitar un envío se falta o campo CAPTCHA?"
+
+#: admin/class-c4wp-settings.php:2111
+msgid "Disable submit button"
+msgstr "Desactivar o botón de envío"
+
+#: admin/class-c4wp-settings.php:2097
+msgid "Disable submit button until CAPTCHA response is provided?"
+msgstr "Desactivar o botón de envío ata que se dea unha resposta CAPTCHA?"
+
+#: admin/class-c4wp-settings.php:662
+msgid "Chinese"
+msgstr "Chinés"
+
+#: admin/class-c4wp-settings.php:661
+msgid "Ukrainian (Ukraine)"
+msgstr "Ucraíno (Ucraína)"
+
+#: admin/class-c4wp-settings.php:658
+msgid "Klingon"
+msgstr "Klingon"
+
+#: admin/class-c4wp-settings.php:642
+msgid "Arabic (Egypt)"
+msgstr "Árabe (Exipto)"
+
+#. Description of the plugin
+#: advanced-nocaptcha-recaptcha.php
+msgid "Easily add Google reCAPTCHA to WordPress forms. Upgrade to Premium and gain access to additional features, including hCaptcha and CloudFlare Turnstile integration, CAPTCHA one-click form integration with plugins such as WooCommerce, Contact Form 7, and WP Forms, and many other features."
+msgstr "Engade facilmente Google reCAPTCHA aos formularios de WordPress. Pasa a Premium e accede a características adicionais, como a integración con hCaptcha e CloudFlare Turnstile, a integración de CAPTCHA cun só clic con plugins como WooCommerce, Contact Form 7 e WP Forms, e moitas outras características."
+
+#: admin/class-c4wp-settings.php:245 admin/class-c4wp-settings.php:1885
+msgid "Reconfigure CAPTCHA integration"
+msgstr "Reconfigurar a integración con CAPTCHA"
+
+#: includes/methods/class-cloudflare.php:62
+msgid "Cloudflare Turnstile (users might have to check a checkbox if service thinks it is spam traffic)"
+msgstr "Cloudflare Turnstile (os usuarios poderían ter que marcar unha caixa de verificación se o servizo considera que é tráfico de spam)"
+
+#: admin/templates/upgrade/index.php:22
+msgid "Get started with just a few clicks with CAPTCHA 4WP, the only plugin that supports multiple CAPTCHA services. Upgrade today and benefit from numerous features, some of which are listed below."
+msgstr "Comeza con só uns clics con CAPTCHA 4WP, o único plugin compatible con varios servizos CAPTCHA. Pasa a Premium hoxe e benefíciate de numerosas características, algunhas das cales se enumeran a continuación."
+
+#: admin/templates/upgrade/index.php:21
+msgid "Add antispam protection to block bots and allow real humans to interact with your website. Add CAPTCHA from services such as Google reCAPTCHA, hCaptcha and Cloudflare Turnstile to any form on your website such as comments forms, login pages and checkout forms."
+msgstr "Engade protección antispam para bloquear bots e permitir que as persoas reais interactúen coa túa web. Engade CAPTCHA de servizos como Google reCAPTCHA, hCaptcha e Cloudflare Turnstile en calquera formulario da túa web, como formularios de comentarios, páxinas de acceso e formularios de pago."
+
+#. translators: %s: link to article.
+#: admin/class-c4wp-settings.php:564
+msgid "By default, the ReCAPTCHA service can only assess user behavior via the scripts loaded on the form pages. However, when using V3, you can configure it to load on all pages. This allows ReCAPTCHA to get a better context of the traffic so that it can better determine what is spam and what is not. When ReCAPTCHA V3 is configured to load on all pages, it will never prompt or otherwise interrupt users on non-form pages. Note that the ReCAPTCHA V3 check still needs to be included in the form(s). Refer to the %1$s for more information on how to add CAPTCHA checks to your forms."
+msgstr "Por defecto, o servizo reCAPTCHA só pode avaliar o comportamento do usuario a través dos scripts cargados nas páxinas dos formularios. Con todo, ao usar a versión 3, podes configuralo para que se cargue en todas as páxinas. Isto permite que reCAPTCHA obteña un mellor contexto do tráfico e poida determinar con maior precisión que é spam e que non o é. Cando reCAPTCHA V3 está configurado para cargarse en todas as páxinas, nunca interromperá nin mostrará un aviso aos usuarios nas páxinas que non sexan formularios. Ten en conta que a verificación de reCAPTCHA V3 aínda debe incluírse no/s formulario/s. Consulta o %1$s para obter máis información sobre como engadir verificacións CAPTCHA aos teus formularios."
+
+#: admin/templates/help/sidebar.php:51
+msgid "Easily implement login and password policies for your WordPress users."
+msgstr "Implementa facilmente políticas de acceso e contrasinal para os teus usuarios de WordPress."
+
+#: admin/templates/help/sidebar.php:27 admin/templates/help/sidebar.php:40
+#: admin/templates/help/sidebar.php:53 admin/templates/help/sidebar.php:66
+msgid "Discover plugin"
+msgstr "Descobre o plugin"
+
+#: admin/class-c4wp-settings.php:2207
+msgid "Delete data"
+msgstr "Borrar datos"
+
+#: admin/class-c4wp-settings.php:2203
+msgid "Do you want delete all plugin data when uninstalling the plugin?"
+msgstr "Queres borrar todos os datos do plugin ao desinstalalo?"
+
+#: admin/class-c4wp-settings.php:1849
+msgid "Now that your chosen CAPTCHA service is fully integrated you can use the optional settings to fine-tune CAPTCHA to your requirements."
+msgstr "Agora que o servizo CAPTCHA seleccionado está completamente integrado, podes utilizar os axustes opcionais para axustar o CAPTCHA ás túas necesidades."
+
+#: admin/class-c4wp-settings.php:1809
+msgid "Proceed"
+msgstr "Continuar"
+
+#: admin/class-c4wp-settings.php:1806
+msgid "Validate & proceed"
+msgstr "Validar e continuar"
+
+#: admin/class-c4wp-settings.php:1802
+msgid "Using the response from your CAPTCHA input, we can validate your security key"
+msgstr "Usando a resposta da túa entrada CAPTCHA, podemos validar a túa clave de seguridade"
+
+#: admin/class-c4wp-settings.php:1801
+msgid "Step 3 - Validation and saving"
+msgstr "Paso 3 - Validación e gardado"
+
+#: admin/class-c4wp-settings.php:1797
+msgid "Proceed to secret key"
+msgstr "Continuar coa clave secreta"
+
+#: admin/class-c4wp-settings.php:1530
+msgid "Exempt logged in users, IP addresses and specific URLs from CAPTCHA checks."
+msgstr "Exclúe os usuarios conectados, os enderezos IP e as URL específicas das verificacións CAPTCHA."
+
+#: admin/class-c4wp-settings.php:1522
+msgid "Add CAPTCHA antispam checks also from hCaptcha and Cloudflare Turnstile."
+msgstr "Engade tamén verificacións antispam CAPTCHA desde hCaptcha e Cloudflare Turnstile."
+
+#: admin/class-c4wp-settings.php:1517
+msgid "Upgrade to Premium and benefit from the below features:"
+msgstr "Pasa a Premium e benefíciate das seguintes características:"
+
+#: admin/class-c4wp-settings.php:1343
+msgid "how to get the Cloudflare Turnstile keys"
+msgstr "como obter as claves de Cloudflare Turnstile"
+
+#. translators:link to help page
+#: admin/class-c4wp-settings.php:1342
+msgid "To utilize the Cloudflare Turnstile service on your website you need to get a Site and Secret key. If you do not have these keys yet, you can get them for free by registering to the Cloudflare Turnstile service. Refer to the document %s for a step by step explanation of how to get these keys."
+msgstr "Para utilizar o servizo Cloudflare Turnstile na túa web, necesitas obter unha clave de sitio e unha clave secreta. Se aínda non tes estas claves, podes conseguilas de forma gratuíta rexistrándote no servizo Cloudflare Turnstile. Consulta o documento %s para unha guía paso a paso sobre como obter estas claves."
+
+#: admin/class-c4wp-settings.php:1338
+msgid "how to get the hCaptcha keys"
+msgstr "como obter as claves hCaptcha"
+
+#. translators:link to help page
+#: admin/class-c4wp-settings.php:1337
+msgid "To utilize the hCaptcha service on your website you need to get a Site and Secret key. If you do not have these keys yet, you can get them for free by registering to the hCaptcha service. Refer to the document %s for a step by step explanation of how to get these keys."
+msgstr "Para utilizar o servizo hCaptcha na túa web, necesitas obter unha clave de sitio e unha clave secreta. Se aínda non tes estas claves, podes conseguilas de forma gratuíta rexistrándote no servizo hCaptcha. Consulta o documento %s para unha guía paso a paso sobre como obter estas claves."
+
+#. translators:link to help page
+#: admin/class-c4wp-settings.php:1327 admin/class-c4wp-settings.php:1332
+msgid "To utilize the Google reCAPTCHA service on your website you need to get a Site and Secret key. If you do not have these keys yet, you can get them for free by registering to the Google reCAPTCHA service. Refer to the document %s for a step by step explanation of how to get these keys."
+msgstr "Para utilizar o servizo Google reCAPTCHA na túa web, necesitas obter unha clave de sitio e unha clave secreta. Se aínda non tes estas claves, podes conseguilas de forma gratuíta rexistrándote no servizo Google reCAPTCHA. Consulta o documento %s para unha guía paso a paso sobre como obter estas claves."
+
+#: admin/class-c4wp-settings.php:520
+msgid "Once you enter the correct Site key above, the CAPTCHA method you want to use on your website will appear below. If the key is incorrect you will instead see an error. If you see an error make sure the CAPTCHA version, website domain and the Site keys match. Before the plugin verifies your secret key, it needs a response to send to your CAPTCHA provider. If needed, please interact with/complete the CAPTCHA challenge below if presented to you to proceed."
+msgstr "Unha vez que introduzas a clave de sitio correcta arriba, o método CAPTCHA que queres utilizar na túa web aparecerá a continuación. Se a clave é incorrecta, verás un erro no seu lugar. Se ves un erro, asegúrate de que a versión de CAPTCHA, o dominio da web e as claves de sitio coincidan. Antes de que o plugin verifique a túa clave secreta, necesita unha resposta para enviala ao teu provedor de CAPTCHA. Se é necesario, interactúa coa verificación CAPTCHA seguinte ou complétaa, se se che presenta, para continuar."
+
+#. translators: link to the settings page with text "Settings page"
+#: admin/class-c4wp-settings.php:341
+msgid "Use the CAPTCHA configuration wizard to configure CAPTCHA service integration with your website. Once you set up the integration, navigate to the %s page to configure where CAPTCHA should be added on your website, whitelist IP addresses, and other settings."
+msgstr "Utiliza o asistente de configuración de CAPTCHA para configurar a integración do servizo CAPTCHA coa túa web. Unha vez configurada a integración, vai á páxina %s para configurar onde se debe engadir CAPTCHA na túa web, incluír enderezos IP na lista branca e outros axustes."
+
+#: admin/class-c4wp-settings.php:477
+msgid "Google reCAPTCHA Version 2 (Users have to check the \"I’m not a robot” checkbox)"
+msgstr "Versión 2 de Google reCAPTCHA (os usuarios teñen que marcar a caixa de verificación «Non son un robot»)"
+
+#: admin/class-c4wp-settings.php:1319
+msgid "To switch the CAPTCHA method you need to replace the current Site and Secret keys. Do you want to proceed?"
+msgstr "Para cambiar o método CAPTCHA, debes substituír as claves de sitio e secreta actuais. Queres continuar?"
+
+#: admin/class-c4wp-settings.php:566 admin/class-c4wp-settings.php:1747
+msgid "CAPTCHA 4WP knowledge base"
+msgstr "Base de coñecementos CAPTCHA 4WP"
+
+#: admin/class-c4wp-settings.php:1982
+msgid "Return true (pass)"
+msgstr "Devolver verdadeiro (aprobado)"
+
+#: admin/class-c4wp-settings.php:1981
+msgid "Return false (failure)"
+msgstr "Devolver falso (erro)"
+
+#: admin/class-c4wp-settings.php:1980
+msgid "Do no override"
+msgstr "Non anular"
+
+#: admin/class-c4wp-settings.php:1974
+msgid "Override validation response"
+msgstr "Anular a resposta de validación"
+
+#: admin/class-c4wp-settings.php:1921
+msgid "Configure Google reCAPTCHA integration"
+msgstr "Configurar a integración de Google reCAPTCHA"
+
+#: admin/class-c4wp-settings.php:1905
+msgid "Failover redirect URL:"
+msgstr "URL de redirección de continxencia:"
+
+#: admin/class-c4wp-settings.php:1904
+msgid "Redirect to a URL"
+msgstr "Redirixir a unha URL"
+
+#: admin/class-c4wp-settings.php:1900
+msgid "v2 checkbox"
+msgstr "casa de verificación v2"
+
+#: admin/class-c4wp-settings.php:1900 admin/class-c4wp-settings.php:1904
+msgid "Failover action:"
+msgstr "Acción de continxencia:"
+
+#: admin/class-c4wp-settings.php:1896 admin/class-c4wp-settings.php:1901
+msgid "Site key:"
+msgstr "Clave do sitio:"
+
+#: admin/class-c4wp-settings.php:1895
+msgid "CAPTCHA version:"
+msgstr "Versión de CAPTCHA:"
+
+#: admin/class-c4wp-settings.php:1885
+msgid "Remove CAPTCHA integration"
+msgstr "Eliminar a integración con CAPTCHA"
+
+#: admin/class-c4wp-settings.php:1852
+msgid "Finish"
+msgstr "Rematar"
+
+#: admin/class-c4wp-settings.php:1848
+msgid "All done - you can now add CAPTCHA checks to your website"
+msgstr "Todo feito: xa podes engadir verificacións CAPTCHA á túa web"
+
+#: admin/class-c4wp-settings.php:1822
+msgid "To show the v2 reCAPTCHA checkbox you need to specify the Site and Secret keys. Please specify them below:"
+msgstr "Para mostrar a caixa de verificación reCAPTCHA v2 tes que especificar as claves de sitio e secreta. Especifícaas a continuación:"
+
+#: admin/class-c4wp-settings.php:1821
+msgid "Please specify the full URL, including the protocol (HTTP or HTTPS) where you would like the user to be redirected to. For example: "
+msgstr "Especifica a URL completa, incluído o protocolo (HTTP ou HTTPS), á que queres redirixir o usuario. Por exemplo: "
+
+#: admin/class-c4wp-settings.php:1818
+msgid "reCAPTCHA v3 is fully automated. This means that by default, if the CAPTCHA check fails the website visitor cannot proceed with what they are doing unless you configure a failover action. Use the below setting to configure the failover action."
+msgstr "reCAPTCHA v3 é completamente automático. Isto significa que, por defecto, se a verificación CAPTCHA falla, o visitante da web non poderá continuar co que está a facer a menos que configures unha acción de continxencia. Usa o axuste seguinte para configurar a acción de continxencia."
+
+#: admin/class-c4wp-settings.php:1817
+msgid "Step 4: Configure a failover action for reCAPTCHA v3 failure"
+msgstr "Paso 4: Configura unha acción de continxencia en caso de erro de reCAPTCHA v3"
+
+#: admin/class-c4wp-settings.php:1772 admin/class-c4wp-settings.php:1798
+#: admin/class-c4wp-settings.php:1808 admin/class-c4wp-settings.php:1832
+msgid "Back"
+msgstr "Volver"
+
+#: admin/class-c4wp-settings.php:1769 admin/class-c4wp-settings.php:1787
+#: admin/class-c4wp-settings.php:1810 admin/class-c4wp-settings.php:1833
+#: admin/class-c4wp-settings.php:1844
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: admin/class-c4wp-settings.php:1766
+msgid "Thank you for installing the CAPTCHA 4WP plugin. This wizard will help you get started with the plugin so you can configure CAPTCHA and protect your website from spam, and fake registrations and orders."
+msgstr "Grazas por instalar o plugin CAPTCHA 4WP. Este asistente axudarache a comezar co plugin para que poidas configurar CAPTCHA e protexer a túa web do spam e dos rexistros e pedidos falsos."
+
+#: admin/class-c4wp-settings.php:1765
+msgid "Getting started with the CAPTCHA 4WP plugin"
+msgstr "Primeiros pasos co plugin CAPTCHA 4WP"
+
+#: admin/class-c4wp-settings.php:1526
+msgid "One-click spam protection for forms built with Contact Form 7, Gravity Forms, WPForms & MailChimp for WordPress"
+msgstr "Protección antispam cun só clic para formularios creados con Contact Form 7, Gravity Forms, WPForms e MailChimp for WordPress"
+
+#: admin/class-c4wp-settings.php:1491
+msgid "CAPTCHA configuration"
+msgstr "Configuración de CAPTCHA"
+
+#: admin/class-c4wp-settings.php:1323
+msgid "This will remove the current CAPTCHA integration, which means all the CAPTCHA checks on your website will stop working. Would you like to proceed?"
+msgstr "Isto eliminará a integración CAPTCHA actual, o que significa que todas as comprobacións CAPTCHA da túa web deixarán de funcionar. Queres continuar?"
+
+#: admin/class-c4wp-settings.php:1322
+msgid "Confirm removal of CAPTCHA integration"
+msgstr "Confirmar a eliminación da integración CAPTCHA"
+
+#: admin/class-c4wp-settings.php:1320
+msgid "Confirm change of CAPTCHA integration"
+msgstr "Confirmar o cambio da integración de CAPTCHA"
+
+#: admin/class-c4wp-settings.php:878
+msgid "Contact Form 7, Gravity Forms, WPForms, MailChimp 4 WordPress forms"
+msgstr "Formularios de Contact Form 7, Gravity Forms, WPForms, MailChimp 4 WordPress"
+
+#: admin/class-c4wp-settings.php:755
+msgid "Redirect URL"
+msgstr "URL de redirección"
+
+#: admin/class-c4wp-settings.php:751
+msgid "Take no action"
+msgstr "Non facer nada"
+
+#: admin/class-c4wp-settings.php:750
+msgid "Redirect the website visitor to a URL"
+msgstr "Redirixir o visitante da web a unha URL"
+
+#: admin/class-c4wp-settings.php:749
+msgid "Show a v2 CAPTCHA checkbox"
+msgstr "Mostrar unha caixa de verificación v2 CAPTCHA"
+
+#: admin/class-c4wp-settings.php:743
+msgid "v3 failover action:"
+msgstr "acción de continxencia v3:"
+
+#: admin/class-c4wp-settings.php:528
+msgid "Optional settings: Fine-tune CAPTCHA to your requirements"
+msgstr "Axustes opcionais: Personaliza o CAPTCHA segundo as túas necesidades"
+
+#: admin/class-c4wp-settings.php:776
+msgid "Once you enter the correct Site and Secret keys above, the CAPTCHA method you want to use on your website will appear below. If the keys are incorrect you will instead see an error. If you see an error make sure the CAPTCHA version, website domain and both keys match."
+msgstr "Unha vez que introduzas as claves correctas de sitio e secreta arriba, o método CAPTCHA que queres usar na túa web aparecerá a continuación. Se as claves son incorrectas, verás un erro. Se ves un erro, asegúrate de que a versión de CAPTCHA, o dominio da web e ambas as claves coincidan."
+
+#. translators:link to help page
+#: admin/class-c4wp-settings.php:498
+msgid "To utilize the Google reCAPTCHA service on your website you need to get a Site and Secret key. If you do not have these keys yet, you can option them for free by registering to the Google reCAPTCHA service. Refer to the document %s for a step by step explanation of how to get these keys."
+msgstr "Para utilizar o servizo Google reCAPTCHA na túa web, necesitas obter unha clave de sitio e unha clave secreta. Se aínda non tes estas claves, podes conseguilas de forma gratuíta rexistrándote no servizo Google reCAPTCHA. Consulta o documento %s para unha guía paso a paso sobre como obter estas claves."
+
+#: admin/class-c4wp-settings.php:466
+msgid "Step 1: Select the type of CAPTCHA you want to use on your website."
+msgstr "Paso 1: Selecciona o tipo de CAPTCHA que queres utilizar na túa web."
+
+#: admin/class-c4wp-settings.php:254
+msgid "Configure failover action now"
+msgstr "Configura agora a acción de continxencia"
+
+#: admin/class-c4wp-settings.php:252
+msgid "In the latest version of CAPTCHA 4WP you can configure a failover action for your CAPTCHA check. This means that you can configure the plugin to show a CAPTCHA checkbox or redirect the user when the current v3 reCAPTCHA check fails. Use the buttons below to configure the failover or close this admin notice."
+msgstr "Na última versión de CAPTCHA 4WP podes configurar unha acción de continxencia para a verificación CAPTCHA. Isto significa que podes configurar o plugin para mostrar unha caixa de verificación CAPTCHA ou redirixir o usuario cando falle a verificación actual de reCAPTCHA v3. Usa os botóns seguintes para configurar a acción de continxencia ou pechar este aviso de administración."
+
+#: admin/class-c4wp-settings.php:248
+msgid "in the wizard until you get to the failover settings."
+msgstr "no asistente, ata chegar aos axustes da acción de continxencia"
+
+#: admin/class-c4wp-settings.php:247 admin/class-c4wp-settings.php:1768
+#: admin/class-c4wp-settings.php:1786 admin/class-c4wp-settings.php:1807
+#: admin/class-c4wp-settings.php:1831 admin/class-c4wp-settings.php:1843
+msgid "Next"
+msgstr "Seguinte"
+
+#: admin/class-c4wp-settings.php:246
+msgid "and click"
+msgstr "e fai clic"
+
+#: admin/class-c4wp-settings.php:1917
+msgid "Configure CAPTCHA integration"
+msgstr "Configura a integración con CAPTCHA"
+
+#: admin/class-c4wp-settings.php:244
+msgid "To reconfigure the failover now, once you are redirected to the plugin's configuration page click"
+msgstr "Para reconfigurar a acción de continxencia agora, unha vez redirixido á páxina de configuración do plugin, fai clic en"
+
+#: admin/class-c4wp-settings.php:243
+msgid "Important:"
+msgstr "Importante:"
+
+#: admin/class-c4wp-settings.php:519 admin/class-c4wp-settings.php:775
+msgid "Key Validation"
+msgstr "Validación da clave"
+
+#: admin/class-c4wp-settings.php:1394
+msgid "CAPTCHA integration & configuration"
+msgstr "Integración e configuración do CAPTCHA"
+
+#: admin/class-c4wp-settings.php:254 admin/class-c4wp-settings.php:1379
+msgid "I'll configure it later"
+msgstr "Configurareino máis tarde"
+
+#: admin/class-c4wp-settings.php:1378
+msgid "Configure it now"
+msgstr "Configúrao agora"
+
+#: admin/class-c4wp-settings.php:718
+msgid "Badge shows for invisible captcha v3"
+msgstr "A acreditación móstrase para o captcha invisible v3"
+
+#: admin/class-c4wp-settings.php:538
+msgid "Use the below settings to configure and fine-tune CAPTCHA to your requirements. All the below settings are optional and with them you can configure different aspects of the CAPTCHA checks on your website, such as look and feel and also sensitivity."
+msgstr "Usa os axustes seguintes para configurar e axustar CAPTCHA ás túas necesidades. Todos os axustes seguintes son opcionais e con eles podes configurar diferentes aspectos das verificacións CAPTCHA na túa web, como o aspecto e a sensibilidade."
+
+#: admin/class-c4wp-settings.php:342
+msgid "Settings & placements"
+msgstr "Axustes e localizacións"
+
+#: admin/templates/help/system-info.php:19
+msgid "System information"
+msgstr "Información do sistema"
+
+#: admin/templates/help/sidebar.php:38
+msgid "Add an extra layer of security to your login pages with 2FA & require your users to use it."
+msgstr "Engade unha capa de seguridade adicional ás túas páxinas de acceso coa verificación en dous pasos (2FA) e obriga os teus usuarios a empregala."
+
+#: admin/templates/help/sidebar.php:25
+msgid "Keep a log of users and under the hood site activity."
+msgstr "Mantén un rexistro dos usuarios e da actividade interna do sitio."
+
+#: admin/templates/help/sidebar.php:17
+msgid "Other plugins developed by us:"
+msgstr "Outros plugins desenvolvidos por nós:"
+
+#: admin/templates/help/index.php:23
+msgid "System Info"
+msgstr "Información do sistema"
+
+#: admin/templates/help/index.php:22
+msgid "Help"
+msgstr "Axuda"
+
+#: admin/templates/help/help.php:64
+msgid "Rate plugin"
+msgstr "Valora o plugin"
+
+#: admin/templates/help/help.php:62
+msgid "We work really hard to deliver a plugin that enables you to add CAPTCHA checks and tests on your WordPress website to protect it against spam bots and other automated malicious attacks. It takes thousands of man-hours every year and an endless amount of dedication to research, develop and maintain the free edition of CAPTCHA 4WP. If you like what you see, and find CAPTCHA 4WP useful we ask you nothing more than to please rate our plugin. We appreciate every star!"
+msgstr "Traballamos moi duro para ofrecerche un plugin que che permita engadir verificacións e probas CAPTCHA na túa web de WordPress, protexéndoa contra bots de spam e outros ataques automatizados maliciosos. Cada ano, investimos miles de horas de traballo e unha dedicación incansable en investigar, desenvolver e manter a edición gratuíta de CAPTCHA 4WP. Se che gusta o que ves e atopas útil CAPTCHA 4WP, o único que che pedimos é que valores o noso plugin. Agradecemos cada estrela!"
+
+#: admin/templates/help/help.php:60
+msgid "Rate CAPTCHA 4WP"
+msgstr "Valora CAPTCHA 4WP"
+
+#: admin/templates/help/help.php:54
+msgid "Knowledge Base"
+msgstr "Base de coñecementos"
+
+#: admin/templates/help/help.php:52
+msgid "For more technical information about the WP Activity Log plugin please visit the plugin’s knowledge base. Refer to the list of WordPress security events for a complete list of Events and IDs that the plugin uses to keep a log of all the changes in the WordPress activity log."
+msgstr "Para obter máis información técnica acerca do plugin WP Activity Log, visita a base de coñecementos do plugin. Consulta a lista de eventos de seguridade de WordPress para ver os detalles completos dos eventos e IDs que o plugin utiliza para rexistrar todos os cambios no rexistro de actividade de WordPress."
+
+#: admin/templates/help/help.php:50
+msgid "Plugin Documentation"
+msgstr "Documentación do plugin"
+
+#: admin/templates/help/help.php:42
+msgid "Free support forum"
+msgstr "Foro de soporte gratuíto"
+
+#: admin/templates/help/help.php:38
+msgid "Plugin Support"
+msgstr "Soporte do plugin"
+
+#: admin/templates/help/help.php:31
+msgid "It should only take you a few minutes to get started. Should you encounter any problems or require assistance, you can use any of the following options:"
+msgstr "Debería levarte só uns minutos comezar. Se atopas calquera problema ou necesitas asistencia, podes utilizar calquera das seguintes opcións:"
+
+#: admin/templates/help/help.php:28
+msgid "Configure on which pages you want to add the CAPTCHA test"
+msgstr "Configura en que páxinas queres engadir a proba CAPTCHA"
+
+#: admin/templates/help/help.php:27
+msgid "Configure the CAPTCHA and add specify the keys in the plugin"
+msgstr "Configura o CAPTCHA e especifica as claves no plugin"
+
+#: admin/templates/help/help.php:26
+msgid "Configure the CAPTCHA & Get the API keys"
+msgstr "Configura o CAPTCHA e consigue as claves API"
+
+#: admin/templates/help/help.php:24
+msgid "Adding CAPTCHA checks on your website with CAPTCHA 4WP is really easy. All you need to do is:"
+msgstr "Engadir verificacións CAPTCHA na túa web con CAPTCHA 4WP é moi fácil. Só necesitas facer o seguinte:"
+
+#: admin/templates/help/help.php:22
+msgid "Getting Started"
+msgstr "Primeiros pasos"
+
+#: admin/class-c4wp-settings.php:1531 admin/templates/upgrade/index.php:315
+msgid "No Ads!"
+msgstr "Sen anuncios!"
+
+#: admin/class-c4wp-settings.php:1529
+msgid "Boost login security, add CAPTCHA tests only failed logins"
+msgstr "Reforza a seguridade no acceso engadindo probas CAPTCHA só nos intentos de acceso fallidos"
+
+#: admin/class-c4wp-settings.php:1528 admin/templates/upgrade/index.php:261
+msgid "Add CAPTCHA to any type of form, even PHP forms"
+msgstr "Engade CAPTCHA a calquera tipo de formulario, mesmo a formularios PHP"
+
+#: admin/class-c4wp-settings.php:1527
+msgid "CAPTCHA tests & spam protection for BuddyPress, bbPress & other third party plugins"
+msgstr "Probas CAPTCHA e protección contra spam para BuddyPress, bbPress e outros plugins de terceiros"
+
+#: admin/templates/upgrade/index.php:239
+msgid "1-click spam protection for Mailchimp for WordPress forms"
+msgstr "Protección contra spam con 1 clic para formularios de Mailchimp for WordPress"
+
+#: admin/class-c4wp-settings.php:1525 admin/templates/upgrade/index.php:192
+msgid "Specify where to put the CAPTCHA test on WooCommerce checkout page"
+msgstr "Especifica onde situar a proba CAPTCHA na páxina de pago de WooCommerce"
+
+#: admin/class-c4wp-settings.php:1524 admin/templates/upgrade/index.php:181
+msgid "Spam protection for your WooCommerce stores"
+msgstr "Protección contra spam para as túas tendas WooCommerce"
+
+#: admin/class-c4wp-settings.php:1523 admin/templates/upgrade/index.php:170
+msgid "Use the language that your website viewers understand"
+msgstr "Emprega a lingua que entendan os visitantes da túa web"
+
+#: admin/class-c4wp-settings.php:1493
+msgid " updated"
+msgstr " actualizado"
+
+#: admin/class-c4wp-settings.php:1484
+msgid "The secret key that you have entered is invalid. Please try again."
+msgstr "A clave secreta que introduciches non é válida. Por favor, inténtao de novo."
+
+#: admin/class-c4wp-settings.php:1481
+msgid "The site key that you have entered is invalid. Please try again."
+msgstr "A clave do sitio que introduciches non é válida. Por favor, inténtao de novo."
+
+#: admin/class-c4wp-settings.php:1400
+msgid "CAPTCHA Placements"
+msgstr "Localizacións do CAPTCHA"
+
+#: admin/class-c4wp-settings.php:1318
+msgid "Please supply a valid IP"
+msgstr "Por favor, proporciona unha IP válida"
+
+#: admin/class-c4wp-settings.php:1202 admin/class-c4wp-settings.php:1252
+msgid "Premium Features ➤"
+msgstr "Características Premium ➤"
+
+#: admin/class-c4wp-settings.php:1199 admin/class-c4wp-settings.php:1249
+msgid "Help & Contact Us"
+msgstr "Axuda e contacta con nós"
+
+#: admin/class-c4wp-settings.php:1198 admin/class-c4wp-settings.php:1248
+msgid "CAPTCHA 4WP Settings"
+msgstr "Axustes de CAPTCHA 4WP"
+
+#: admin/class-c4wp-settings.php:1188 admin/class-c4wp-settings.php:1196
+#: admin/class-c4wp-settings.php:1245 admin/class-c4wp-settings.php:1246
+#: admin/class-c4wp-settings.php:1377
+msgid "CAPTCHA Configuration"
+msgstr "Configuración do CAPTCHA"
+
+#: admin/class-c4wp-settings.php:880
+msgid "And others"
+msgstr "E outros"
+
+#: admin/class-c4wp-settings.php:879
+msgid "BuddyPress and bbPress"
+msgstr "BuddyPress e bbPress"
+
+#: admin/class-c4wp-settings.php:877
+msgid "Checkout and login pages on WooCommerce stores"
+msgstr "Páxinas de acceso e pago de tendas WooCommerce"
+
+#: admin/class-c4wp-settings.php:874
+msgid "Find out more"
+msgstr "Saber máis"
+
+#: admin/class-c4wp-settings.php:873 admin/class-c4wp-settings.php:1533
+#: admin/templates/upgrade/index.php:24 admin/templates/upgrade/index.php:329
+msgid "Upgrade to Premium"
+msgstr "Actualizar a Premium"
+
+#: admin/class-c4wp-settings.php:801
+msgid "WordPress pages"
+msgstr "Páxinas de WordPress"
+
+#: admin/class-c4wp-settings.php:787
+msgid "Select where on your website you want to add the CAPTCHA check"
+msgstr "Selecciona en que lugar da túa web queres engadir a comprobación CAPTCHA"
+
+#: admin/class-c4wp-settings.php:731
+msgid "Use this setting to change the domain if Google is not accessible or blocked."
+msgstr "Utiliza este axuste para cambiar o dominio se Google non é accesible ou está bloqueado."
+
+#: admin/class-c4wp-settings.php:671
+msgid "Specify the message you want to show users who do not complete the CAPTCHA."
+msgstr "Especifica a mensaxe que queres mostrar aos usuarios que non completen o CAPTCHA."
+
+#: admin/class-c4wp-settings.php:670
+msgid "Please solve the CAPTCHA to proceed"
+msgstr "Resolve o CAPTCHA para continuar"
+
+#: admin/class-c4wp-settings.php:577
+msgid "Select a language"
+msgstr "Elixe unha lingua"
+
+#: admin/class-c4wp-settings.php:571
+msgid "CAPTCHA language"
+msgstr "Lingua do CAPTCHA"
+
+#: admin/class-c4wp-settings.php:457
+msgid "(Incompatible with Jetpack comments)"
+msgstr "(Incompatible cos comentarios de Jetpack)"
+
+#: admin/class-c4wp-settings.php:553
+msgid "Load ReCAPTCHA v3 scripts on:"
+msgstr "Cargar os scripts de reCAPTCHA v3 en:"
+
+#: admin/class-c4wp-settings.php:550
+msgid "Use this setting to specify sensitivity of the CAPTCHA check. The closer to 1 the more sensitive the CAPTCHA check will be, which also means more traffic will be marked as spam. This option is only available for reCAPTCHA v3."
+msgstr "Utiliza este axuste para especificar a sensibilidade da verificación CAPTCHA. Canto máis se achegue a 1, máis sensible será a verificación CAPTCHA, o que tamén significa que se marcará máis tráfico como spam. Esta opción só está dispoñible para reCAPTCHA v3."
+
+#: admin/class-c4wp-settings.php:499 admin/class-c4wp-settings.php:1328
+#: admin/class-c4wp-settings.php:1333
+msgid "how to get the Google reCAPTCHA keys"
+msgstr "como obter as claves do reCAPTCHA de Google"
+
+#: admin/class-c4wp-settings.php:479
+msgid "Google reCAPTCHA 3 (verify request with a score without user interaction)"
+msgstr "Google reCAPTCHA v3 (verificar a solicitude cunha puntuación sen interacción do usuario)"
+
+#: admin/class-c4wp-settings.php:478
+msgid "Google reCAPTCHA 2 (No user interaction needed, however, if traffic is suspicious, users are asked to solve a CAPTCHA)"
+msgstr "Google reCAPTCHA v2 (Non é necesaria a interacción do usuario; con todo, se o tráfico é sospeitoso, pedirase aos usuarios que resolvan un CAPTCHA)"
+
+#: includes/methods/class-hcaptcha.php:63
+msgid "hCaptcha (Users have to check the \"I’m not a robot” checkbox)"
+msgstr "hCaptcha (Os usuarios deben marcar a caixa de verificación «Non son un robot»)"
+
+#: admin/class-c4wp-settings.php:447
+msgid " In the Premium edition you can configure the plugin to automatically detect the language settings of the visitor's and use that language."
+msgstr " Na edición Premium podes configurar o plugin para detectar automaticamente o axuste de idioma do visitante e utilizar ese idioma."
+
+#: admin/class-c4wp-settings.php:445 admin/class-c4wp-settings.php:1756
+msgid "upgrade to Premium"
+msgstr "actualizar a Premium"
+
+#. translators:link to upgrade page
+#: admin/class-c4wp-settings.php:444
+msgid "To add CAPTCHA checks to WooCommerce, Contact Form 7, BuddyPress and other forms created by third party plugins you need to %s"
+msgstr "Para engadir comprobacións CAPTCHA a WooCommerce, Contact Form 7, BuddyPress e outros formularios creados por plugins de terceiros, precisas %s"
+
+#: admin/class-c4wp-settings.php:439
+msgid "Use the setting below to select the language of the text used in the CAPTCHA text."
+msgstr "Utiliza o axuste a continuación para seleccionar o idioma do texto empregado no texto do CAPTCHA."
+
+#: admin/class-c4wp-settings.php:438
+msgid "You can add a CAPTCHA check to the below list of pages on WordPress."
+msgstr "Podes engadir unha comprobación CAPTCHA á seguinte lista de páxinas en WordPress."
+
+#: admin/class-c4wp-settings.php:1487
+msgid "CAPTCHA settings"
+msgstr "Axustes de CAPTCHA"
+
+#: admin/class-c4wp-settings.php:487
+msgid "Step 2: Specify the Site & Secret keys"
+msgstr "Paso 2: Especifica a clave do sitio e a clave secreta"
+
+#. Plugin Name of the plugin
+#: advanced-nocaptcha-recaptcha.php admin/class-c4wp-settings.php:1189
+#: admin/class-c4wp-settings.php:1245
+msgid "CAPTCHA 4WP"
+msgstr "CAPTCHA 4WP"
+
+#: admin/class-c4wp-settings.php:436
+msgid "This means that you might end up locked out from your website. Therefore test this on a staging website website beforehand."
+msgstr "Isto significa que poderías acabar bloqueado fóra da túa web. Por tanto, próbao antes nunha web de preparación."
+
+#: admin/class-c4wp-settings.php:434
+msgid "very restrictive"
+msgstr "moi restritivo"
+
+#. translators: expression "very restrictive" in bold
+#: admin/class-c4wp-settings.php:433
+msgid "Any value above 0.5 is %s."
+msgstr "Calquera valor por encima de 0.5 é %s."
+
+#: admin/admin-notices/class-plugin-updated-notice.php:302
+#: admin/admin-notices/class-plugin-updated-notice.php:536
+#: admin/class-c4wp-settings.php:1658 admin/class-c4wp-settings.php:1668
+#: admin/class-c4wp-settings.php:1938 admin/class-c4wp-settings.php:1947
+#: includes/class-c4wp-captcha-class.php:246
+#: includes/class-c4wp-captcha-class.php:280
+msgid "Nonce Verification Failed."
+msgstr "Fallou a verificación do nonce."
+
+#: admin/class-c4wp-settings.php:544
+msgid "Captcha Score"
+msgstr "Puntuación Captcha"
+
+#: admin/class-c4wp-settings.php:560
+msgid "Form Pages"
+msgstr "Páxinas de formulario"
+
+#: admin/class-c4wp-settings.php:559
+msgid "All Pages"
+msgstr "Todas as páxinas"
+
+#: admin/class-c4wp-settings.php:151
+msgid "V3"
+msgstr "V3"
+
+#: admin/class-c4wp-settings.php:140
+msgid "V2 Invisible"
+msgstr "V2 invisible"
+
+#: includes/class-c4wp-captcha-class.php:971
+#: includes/class-c4wp-captcha-class.php:983
+msgid "Comment Submission Failure"
+msgstr "Erro ao enviar o comentario"
+
+#. translators:field type
+#: admin/class-c4wp-settings.php:1073
+msgid "No hook defined for %s"
+msgstr "Non hai ningún gancho definido para %s"
+
+#: admin/class-c4wp-settings.php:734
+msgid "Remove CSS"
+msgstr "Eliminar CSS"
+
+#: includes/class-c4wp-captcha-class.php:481
+msgid "Please solve Captcha correctly"
+msgstr "Por favor, resolve o captcha correctamente"
+
+#: admin/class-c4wp-settings.php:511
+msgid "Secret Key"
+msgstr "Clave secreta"
+
+#: includes/class-c4wp-captcha-class.php:483
+msgid "ERROR"
+msgstr "ERRO"
+
+#: admin/class-c4wp-settings.php:706
+msgid "Badge shows for invisible captcha"
+msgstr "Acreditación mostrada para o captcha invisible"
+
+#: admin/class-c4wp-settings.php:704
+msgid "Inline"
+msgstr "Integrado"
+
+#: admin/class-c4wp-settings.php:703 admin/class-c4wp-settings.php:716
+msgid "Bottom Left"
+msgstr "Abaixo á esquerda"
+
+#: admin/class-c4wp-settings.php:702 admin/class-c4wp-settings.php:715
+msgid "Bottom Right"
+msgstr "Abaixo á dereita"
+
+#: admin/class-c4wp-settings.php:696 admin/class-c4wp-settings.php:709
+msgid "Badge"
+msgstr "Acreditación"
+
+#: admin/class-c4wp-settings.php:692
+msgid "Compact"
+msgstr "Compacto"
+
+#: admin/class-c4wp-settings.php:691
+msgid "Normal"
+msgstr "Normal"
+
+#: admin/class-c4wp-settings.php:681
+msgid "Dark"
+msgstr "Escuro"
+
+#: admin/class-c4wp-settings.php:680
+msgid "Light"
+msgstr "Claro"
+
+#: includes/class-c4wp-functions.php:85
+msgid "<strong>ERROR</strong>: "
+msgstr "<strong>ERRO</strong>: "
+
+#: admin/class-c4wp-settings.php:739
+msgid "This css increase login page width to adjust with Captcha width."
+msgstr "Este CSS aumenta o ancho da páxina de acceso para axustalo co ancho do captcha."
+
+#: admin/class-c4wp-settings.php:738
+msgid "Remove this plugin's css from login page?"
+msgstr "Eliminar o CSS deste plugin da páxina de acceso?"
+
+#: admin/class-c4wp-settings.php:668
+msgid "Error message"
+msgstr "Mensaxe de erro"
+
+#: admin/class-c4wp-settings.php:685
+msgid "Size"
+msgstr "Tamaño"
+
+#: admin/class-c4wp-settings.php:674
+msgid "Theme"
+msgstr "Tema"
+
+#: admin/class-c4wp-settings.php:1897 admin/class-c4wp-settings.php:1902
+msgid "Secret key:"
+msgstr "Clave secreta:"
+
+#: admin/class-c4wp-settings.php:505
+msgid "Site Key"
+msgstr "Clave do sitio"
+
+#: admin/class-c4wp-settings.php:450
+msgid "Comments form"
+msgstr "Formulario de comentarios"
+
+#: admin/class-c4wp-settings.php:809
+msgid "Reset password form"
+msgstr "Formulario de restablecemento de contrasinal"
+
+#: admin/class-c4wp-settings.php:810
+msgid "Lost password form"
+msgstr "Formulario de contrasinal perdido"
+
+#: admin/class-c4wp-settings.php:808
+msgid "Registration form"
+msgstr "Formulario de rexistro"
+
+#: admin/class-c4wp-settings.php:807
+msgid "Login form"
+msgstr "Formulario de acceso"
+
+#: admin/class-c4wp-settings.php:632
+msgid "Vietnamese"
+msgstr "Vietnamita"
+
+#: admin/class-c4wp-settings.php:631 admin/class-c4wp-settings.php:660
+msgid "Ukrainian"
+msgstr "Ucraíno"
+
+#: admin/class-c4wp-settings.php:630 admin/class-c4wp-settings.php:659
+msgid "Turkish"
+msgstr "Turco"
+
+#: admin/class-c4wp-settings.php:629
+msgid "Thai"
+msgstr "Tailandés"
+
+#: admin/class-c4wp-settings.php:628
+msgid "Swedish"
+msgstr "Sueco"
+
+#: admin/class-c4wp-settings.php:627
+msgid "Spanish (Latin America)"
+msgstr "Castelán (Latinoamérica)"
+
+#: admin/class-c4wp-settings.php:626 admin/class-c4wp-settings.php:646
+msgid "Spanish"
+msgstr "Castelán"
+
+#: admin/class-c4wp-settings.php:625
+msgid "Slovenian"
+msgstr "Esloveno"
+
+#: admin/class-c4wp-settings.php:624
+msgid "Slovak"
+msgstr "Eslovaco"
+
+#: admin/class-c4wp-settings.php:623
+msgid "Serbian"
+msgstr "Serbio"
+
+#: admin/class-c4wp-settings.php:622 admin/class-c4wp-settings.php:657
+msgid "Russian"
+msgstr "Ruso"
+
+#: admin/class-c4wp-settings.php:621
+msgid "Romanian"
+msgstr "Romanés"
+
+#: admin/class-c4wp-settings.php:620
+msgid "Portuguese (Portugal)"
+msgstr "Portugués (Portugal)"
+
+#: admin/class-c4wp-settings.php:619 admin/class-c4wp-settings.php:656
+msgid "Portuguese (Brazil)"
+msgstr "Portugués (Brasil)"
+
+#: admin/class-c4wp-settings.php:618 admin/class-c4wp-settings.php:655
+msgid "Portuguese"
+msgstr "Portugués"
+
+#: admin/class-c4wp-settings.php:617 admin/class-c4wp-settings.php:654
+msgid "Polish"
+msgstr "Polaco"
+
+#: admin/class-c4wp-settings.php:616 admin/class-c4wp-settings.php:647
+msgid "Persian"
+msgstr "Persa"
+
+#: admin/class-c4wp-settings.php:615
+msgid "Norwegian"
+msgstr "Noruegués"
+
+#: admin/class-c4wp-settings.php:614
+msgid "Lithuanian"
+msgstr "Lituano"
+
+#: admin/class-c4wp-settings.php:613
+msgid "Latvian"
+msgstr "Letón"
+
+#: admin/class-c4wp-settings.php:612 admin/class-c4wp-settings.php:652
+msgid "Korean"
+msgstr "Coreano"
+
+#: admin/class-c4wp-settings.php:611 admin/class-c4wp-settings.php:651
+msgid "Japanese"
+msgstr "Xaponés"
+
+#: admin/class-c4wp-settings.php:610 admin/class-c4wp-settings.php:650
+msgid "Italian"
+msgstr "Italiano"
+
+#: admin/class-c4wp-settings.php:609 admin/class-c4wp-settings.php:649
+msgid "Indonesian"
+msgstr "Indonesio"
+
+#: admin/class-c4wp-settings.php:607
+msgid "Hindi"
+msgstr "Hindi"
+
+#: admin/class-c4wp-settings.php:606
+msgid "Hebrew"
+msgstr "Hebreo"
+
+#: admin/class-c4wp-settings.php:605
+msgid "Greek"
+msgstr "Grego"
+
+#: admin/class-c4wp-settings.php:604
+msgid "German (Switzerland)"
+msgstr "Alemán (Suíza)"
+
+#: admin/class-c4wp-settings.php:603
+msgid "German (Austria)"
+msgstr "Alemán (Austria)"
+
+#: admin/class-c4wp-settings.php:602 admin/class-c4wp-settings.php:644
+msgid "German"
+msgstr "Alemán"
+
+#: admin/class-c4wp-settings.php:601
+msgid "French (Canadian)"
+msgstr "Francés (Canadense)"
+
+#: admin/class-c4wp-settings.php:600 admin/class-c4wp-settings.php:648
+msgid "French"
+msgstr "Francés"
+
+#: admin/class-c4wp-settings.php:599
+msgid "Finnish"
+msgstr "Finlandés"
+
+#: admin/class-c4wp-settings.php:598
+msgid "Filipino"
+msgstr "Filipino"
+
+#: admin/class-c4wp-settings.php:597 admin/class-c4wp-settings.php:645
+msgid "English (US)"
+msgstr "Inglés (US)"
+
+#: admin/class-c4wp-settings.php:596
+msgid "English (UK)"
+msgstr "Inglés (UK)"
+
+#: admin/class-c4wp-settings.php:595 admin/class-c4wp-settings.php:653
+msgid "Dutch"
+msgstr "Neerlandés"
+
+#: admin/class-c4wp-settings.php:594
+msgid "Danish"
+msgstr "Danés"
+
+#: admin/class-c4wp-settings.php:593
+msgid "Czech"
+msgstr "Checo"
+
+#: admin/class-c4wp-settings.php:592
+msgid "Croatian"
+msgstr "Croata"
+
+#: admin/class-c4wp-settings.php:664
+msgid "Chinese (Traditional)"
+msgstr "Chinés (Tradicional)"
+
+#: admin/class-c4wp-settings.php:591 admin/class-c4wp-settings.php:663
+msgid "Chinese (Simplified)"
+msgstr "Chinés (simplificado)"
+
+#: admin/class-c4wp-settings.php:590
+msgid "Catalan"
+msgstr "Catalán"
+
+#: admin/class-c4wp-settings.php:589
+msgid "Bulgarian"
+msgstr "Búlgaro"
+
+#: admin/class-c4wp-settings.php:588 admin/class-c4wp-settings.php:643
+msgid "Arabic"
+msgstr "Árabe"
+
+#: admin/class-c4wp-settings.php:1198 admin/class-c4wp-settings.php:1248
+#: admin/class-c4wp-settings.php:1596
+msgid "Settings"
+msgstr "Axustes"

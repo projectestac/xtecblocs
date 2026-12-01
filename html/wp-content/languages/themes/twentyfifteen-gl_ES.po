@@ -1,0 +1,530 @@
+# Translation of Themes - Twenty Fifteen in Galician
+# This file is distributed under the same license as the Themes - Twenty Fifteen package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-06-07 07:56:32+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: gl_ES\n"
+"Project-Id-Version: Themes - Twenty Fifteen\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Our 2015 default theme is clean, blog-focused, and designed for clarity. Twenty Fifteen's simple, straightforward typography is readable on a wide variety of screen sizes, and suitable for multiple languages. We designed it using a mobile-first approach, meaning your content takes center-stage, regardless of whether your visitors arrive by smartphone, tablet, laptop, or desktop computer."
+msgstr "O noso tema por defecto 2015 é limpo, centrado no blog, e deseñado para maior claridade. A Tipografía simple, pódese ler nunha ampla variedade de tamaños de pantalla, e adecuado para múltiples idiomas. Deseñámolo utilizando un enfoque móbil primeiro, é dicir, o seu contido toma o centro do escenario, con independencia de que os seus visitantes cheguen via smartphone, tablet, portátil ou computadora de escritorio."
+
+#. Theme Name of the theme
+#: style.css inc/block-patterns.php:20
+#, gp-priority: high
+msgid "Twenty Fifteen"
+msgstr "Twenty Fifteen"
+
+#: functions.php:331
+msgid "Light Blue Gradient"
+msgstr "Degradado azul claro "
+
+#: functions.php:326
+msgid "Bright Blue Gradient"
+msgstr "Degradado azul brillante"
+
+#: functions.php:321
+msgid "Blue Gray Gradient"
+msgstr "Degradado gris azulado"
+
+#: functions.php:316
+msgid "Purple Gradient"
+msgstr "Degradado morado"
+
+#: functions.php:311
+msgid "Dark Purple Gradient"
+msgstr "Degradado morado escuro"
+
+#: functions.php:306
+msgid "Light Pink Gradient"
+msgstr "Degradado  rosa claro"
+
+#: functions.php:301
+msgid "Medium Pink Gradient"
+msgstr "Degradado rosa medio"
+
+#: functions.php:296
+msgid "Dark Brown Gradient"
+msgstr "Degradado marrón escuro"
+
+#: functions.php:291
+msgid "Yellow Gradient"
+msgstr "Degradado amarelo"
+
+#: functions.php:286
+msgid "White Gradient"
+msgstr "Degradado branco"
+
+#: functions.php:281
+msgid "Light Gray Gradient"
+msgstr "Degradado gris claro"
+
+#: functions.php:276
+msgid "Dark Gray Gradient"
+msgstr "Degradado gris escuro"
+
+#: inc/block-patterns.php:65
+msgid "Snacks"
+msgstr "Aperitivos"
+
+#: inc/block-patterns.php:65
+msgid "Swimsuit"
+msgstr "Traxe de baño"
+
+#: inc/block-patterns.php:65
+msgid "Water Bottle"
+msgstr "Botella de auga"
+
+#: inc/block-patterns.php:65
+msgid "Camera"
+msgstr "Cámara"
+
+#: inc/block-patterns.php:65
+msgid "Towels"
+msgstr "Toallas"
+
+#: inc/block-patterns.php:65
+msgid "As I watched, the planet seemed to grow larger and smaller and to advance and recede, but that was simply that my eye was tired. Forty millions of miles it was from us — more than forty millions of miles of void. Few people realize the immensity of vacancy in which the dust of the material universe swims."
+msgstr "Mentres observaba, o planeta parecía agrandarse e  empequenecerse e avanzar e retroceder, pero iso era simplemente que o meu ollo estaba canso. Estaba a corenta millóns de quilómetros de nós — máis de corenta millóns de quilómetros baleiros. Poucas persoas danse conta da inmensidade do baleiro no que nada o po do universo material."
+
+#: inc/block-patterns.php:65
+msgid "You don’t need a lot, trust us!"
+msgstr "Non necesitas moito, confía en nós!"
+
+#: inc/block-patterns.php:65
+msgid "What to pack for the beach"
+msgstr "Que levar á praia"
+
+#: inc/block-patterns.php:63
+msgid "Columns with a List"
+msgstr "Columnas cunha lista"
+
+#: inc/block-patterns.php:55
+msgid "A boatload of people putting back came leaping out as I rushed past. The stones under my feet were muddy and slippery, and the river was so low."
+msgstr "Un barco cheo de persoas que regresaban saltaba cando eu pasaba apresuradamente. As pedras baixo os meus pés estaban embarradas e esvaradías e o río estaba moi baixo. "
+
+#: inc/block-patterns.php:55
+msgid "Travels"
+msgstr "Viaxes"
+
+#: inc/block-patterns.php:55
+msgid "I faced about again, and rushed towards the approaching Martian, rushed right down the gravelly beach and headlong into the water. Others did the same."
+msgstr "Volvín dar a cara e abalanceime cara ao marciano que se achegaba, precipiteime pola praia de grava e metinme de cabeza na auga. Outros fixeron o mesmo."
+
+#: inc/block-patterns.php:55
+msgid "Adventure"
+msgstr "Aventura"
+
+#: inc/block-patterns.php:53
+msgid "Two Columns with Images"
+msgstr "Dúas columnas con imaxes"
+
+#: inc/block-patterns.php:45
+msgid "City, State, 00000"
+msgstr "Cidade, Provincia, 00000"
+
+#: inc/block-patterns.php:45
+msgid "123 Main Street"
+msgstr "Rúa Principal, 123"
+
+#: inc/block-patterns.php:45
+msgid "Address"
+msgstr "Enderezo"
+
+#: inc/block-patterns.php:45
+msgid "(123) 555-5555"
+msgstr "+34 999 999 999"
+
+#: inc/block-patterns.php:45
+msgid "Phone"
+msgstr "Teléfono"
+
+#: inc/block-patterns.php:45
+msgid "Follow us"
+msgstr "Síguenos"
+
+#: inc/block-patterns.php:45
+msgid "example@example.com"
+msgstr "exemplo@exemplo.com"
+
+#: inc/block-patterns.php:45
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: inc/block-patterns.php:43
+msgid "Contact area"
+msgstr "Área de contacto"
+
+#: inc/block-patterns.php:35
+msgid "Our default 2015 theme is clean, blog-focused, and designed for clarity. Twenty Fifteen’s simple, straightforward typography is readable on a wide variety of screen sizes, and suitable for multiple languages."
+msgstr "O noso tema por defecto para 2015 é limpo, centrado no blog e deseñado para ser claro. A tipografía sinxela e directa de  Twenty  Fifteen é lexible nunha ampla variedade de tamaños de pantalla e é adecuado para varios idiomas."
+
+#: inc/block-patterns.php:35
+msgid "A pier at sunset"
+msgstr "Un embarcadoiro á tardiña"
+
+#: inc/block-patterns.php:35 inc/block-patterns.php:55
+msgid "A pier with seagulls."
+msgstr "Un embarcadoiro con gaivotas."
+
+#: inc/block-patterns.php:35 inc/block-patterns.php:55
+msgid "A pier with a seagull."
+msgstr "Un embarcadoiro cunha gaivota."
+
+#: inc/block-patterns.php:33
+msgid "Gallery and Description"
+msgstr "Galería e descrición"
+
+#: functions.php:264
+msgid "Light Blue"
+msgstr "Azul claro"
+
+#: functions.php:259
+msgid "Bright Blue"
+msgstr "Azul brillante"
+
+#: functions.php:214
+msgid "Light Gray"
+msgstr "Gris claro"
+
+#: functions.php:209
+msgid "Dark Gray"
+msgstr "Gris escuro"
+
+#: functions.php:229
+msgid "Dark Brown"
+msgstr "Marrón escuro"
+
+#: functions.php:219
+msgid "White"
+msgstr "Branco"
+
+#: functions.php:239
+msgid "Light Pink"
+msgstr "Rosa claro"
+
+#: functions.php:234
+msgid "Medium Pink"
+msgstr "Rosa medio"
+
+#: functions.php:254
+msgid "Blue Gray"
+msgstr "Gris azulado"
+
+#: functions.php:244
+msgid "Dark Purple"
+msgstr "Morado escuro"
+
+#. translators: %s: Post title.
+#: comments.php:31
+msgctxt "comments title"
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr "Un comentario en &ldquo;%s&rdquo;"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: inc/template-tags.php:146
+msgid "Leave a comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "Deixa un comentario<span class=\"screen-reader-text\"> en %s</span>"
+
+#. translators: Hidden accessibility text.
+#: single.php:41
+msgid "Previous post:"
+msgstr "Artigo anterior:"
+
+#: single.php:39
+msgid "Previous"
+msgstr "Anterior"
+
+#. translators: Hidden accessibility text.
+#: single.php:37
+msgid "Next post:"
+msgstr "Artigo Seguinte:"
+
+#: single.php:35
+msgid "Next"
+msgstr "Seguinte"
+
+#. translators: %s: Search query.
+#: search.php:21
+msgid "Search Results for: %s"
+msgstr "Resultados da busca para: %s"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:136
+msgctxt "Used before full size attachment link."
+msgid "Full size"
+msgstr "Tamaño completo"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:123
+msgctxt "Used before tag names."
+msgid "Tags"
+msgstr "Etiquetas"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:113
+msgctxt "Used before category names."
+msgid "Categories"
+msgstr "Categorias"
+
+#: inc/template-tags.php:108 inc/template-tags.php:118
+msgctxt "Used between list items, there is a space after the comma."
+msgid ", "
+msgstr ", "
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:102
+msgctxt "Used before post author name."
+msgid "Author"
+msgstr "Autor"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:66
+msgctxt "Used before post format."
+msgid "Format"
+msgstr "Formato"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:91
+msgctxt "Used before publish date."
+msgid "Posted on"
+msgstr "Publicado o"
+
+#: inc/template-tags.php:56
+msgid "Featured"
+msgstr "Destacado"
+
+#: inc/template-tags.php:36
+msgid "Newer Comments"
+msgstr "Comentarios recentes"
+
+#: inc/template-tags.php:31
+msgid "Older Comments"
+msgstr "Comentarios máis antigos"
+
+#. translators: Hidden accessibility text.
+#: inc/template-tags.php:26
+msgid "Comment navigation"
+msgstr "Navegación de comentarios"
+
+#: inc/customizer.php:239
+msgid "Blue"
+msgstr "Azul"
+
+#: functions.php:249 inc/customizer.php:228
+msgid "Purple"
+msgstr "Púrpura"
+
+#: inc/customizer.php:217
+msgid "Pink"
+msgstr "Rosa"
+
+#: functions.php:224 inc/customizer.php:206
+msgid "Yellow"
+msgstr "Amarelo"
+
+#: inc/customizer.php:195
+msgid "Dark"
+msgstr "Escuro"
+
+#: inc/customizer.php:184
+msgid "Default"
+msgstr "Predeterminado"
+
+#: inc/customizer.php:103
+msgid "Header and Sidebar Background Color"
+msgstr "Cor de Fondo da Cabeceira e Barra lateral "
+
+#: inc/customizer.php:78
+msgid "Header and Sidebar Text Color"
+msgstr "Cor do Texto da Cabeceira e Barra lateral"
+
+#: inc/customizer.php:79 inc/customizer.php:104 inc/customizer.php:111
+msgid "Applied to the header on small screens and the sidebar on wide screens."
+msgstr "Aplicado á cabeceira en pantallas pequenas e a barra lateral en pantallas anchas."
+
+#: inc/customizer.php:55
+msgid "Base Color Scheme"
+msgstr "Esquema de cores de base"
+
+#: image.php:89
+msgctxt "Parent post link"
+msgid "<span class=\"meta-nav\">Published in</span><span class=\"post-title\">%title</span>"
+msgstr "<span class=\"meta-nav\">Publicado en</span><span class=\"post-title\">%title</span>"
+
+#. translators: %s: WordPress version.
+#: inc/back-compat.php:43 inc/back-compat.php:60 inc/back-compat.php:83
+msgid "Twenty Fifteen requires at least WordPress version 4.1. You are running version %s. Please upgrade and try again."
+msgstr "Twenty Fifteen require polo menos WordPress versión 4.1. Está executando a versión %s. Por favor, actualicea e ténteo de novo."
+
+#: image.php:25
+msgid "Next Image"
+msgstr "Imaxe Seguinte"
+
+#: image.php:25
+msgid "Previous Image"
+msgstr "Imaxe Anterior"
+
+#: header.php:53
+msgid "Menu and widgets"
+msgstr "Menú e Widgets"
+
+#. translators: Hidden accessibility text.
+#: header.php:27
+msgid "Skip to content"
+msgstr "Saltar ao contido"
+
+#. translators: Hidden accessibility text.
+#: functions.php:477
+msgid "expand child menu"
+msgstr "expandir menú fillo"
+
+#. translators: Hidden accessibility text.
+#: functions.php:479
+msgid "collapse child menu"
+msgstr "colapsar menú fillo"
+
+#. translators: If there are characters in your language that are not supported
+#. by Inconsolata, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:399
+msgctxt "Inconsolata font: on or off"
+msgid "on"
+msgstr "aceso"
+
+#. translators: If there are characters in your language that are not supported
+#. by Noto Serif, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:391
+msgctxt "Noto Serif font: on or off"
+msgid "on"
+msgstr "aceso"
+
+#. translators: If there are characters in your language that are not supported
+#. by Noto Sans, translate this to 'off'. Do not translate into your own
+#. language.
+#: functions.php:383
+msgctxt "Noto Sans font: on or off"
+msgid "on"
+msgstr "aceso"
+
+#: functions.php:356
+msgid "Add widgets here to appear in your sidebar."
+msgstr "Engadir widgets aquí para a barra lateral."
+
+#: functions.php:354
+msgid "Widget Area"
+msgstr "Área de Widgets"
+
+#: functions.php:99
+msgid "Social Links Menu"
+msgstr "Menú de Conexións sociais "
+
+#: functions.php:98
+msgid "Primary Menu"
+msgstr "Menú principal"
+
+#. translators: %s: WordPress
+#: footer.php:33
+msgid "Proudly powered by %s"
+msgstr "Fornecido con orgullo por %s"
+
+#: content-none.php:36
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Parece que non atopamos o que estás tentando localizar. É posible que a busca poida axudar."
+
+#: content-none.php:31
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Sentímolo, pero non hai nada que corresponda aos seus criterios de busca. Por favor, ténteo de novo con palabras distintas."
+
+#. translators: %s: Post editor URL.
+#: content-none.php:25
+msgid "Ready to publish your first post? <a href=\"%s\">Get started here</a>."
+msgstr "Preparado para publicar a túa primeira entrada? <a href=\"%s\">Empeza aquí</a>."
+
+#: content-none.php:15
+msgid "Nothing Found"
+msgstr "Non se atopou nada"
+
+#: content-link.php:61 content-page.php:38 content-search.php:28
+#: content-search.php:33 content.php:62 image.php:75
+msgid "Edit"
+msgstr "Editar"
+
+#: content-link.php:39 content-page.php:26 content.php:41 image.php:61
+msgid "Pages:"
+msgstr "Páxinas:"
+
+#. translators: %s: Post title. Only visible to screen readers.
+#: content-link.php:32 content.php:34 inc/template-tags.php:268
+msgid "Continue reading %s"
+msgstr "Continúe lendo %s"
+
+#: comments.php:71
+msgid "Comments are closed."
+msgstr "Os comentarios están pechados."
+
+#. translators: 1: Number of comments, 2: Post title.
+#: comments.php:35
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "%1$s comentario en &ldquo;%2$s&rdquo;"
+msgstr[1] "%1$s comentarios en &ldquo;%2$s&rdquo;"
+
+#. translators: %s: Author display name.
+#: author-bio.php:36
+msgid "View all posts by %s"
+msgstr "Ver todas as entradas de %s"
+
+#: author-bio.php:12
+msgid "Published by"
+msgstr "Publicado por"
+
+#. translators: Hidden accessibility text.
+#: archive.php:54 content-link.php:44 content-page.php:31 content.php:46
+#: image.php:66 index.php:51 search.php:49
+msgid "Page"
+msgstr "Páxina"
+
+#: archive.php:52 index.php:49 search.php:47
+msgid "Next page"
+msgstr "Páxina seguinte"
+
+#: archive.php:51 index.php:48 search.php:46
+msgid "Previous page"
+msgstr "Páxina anterior"
+
+#: 404.php:21
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr "Asemella que non hai nada neste lugar. ¿E se probas unha busca?"
+
+#: 404.php:17
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "Oops! Esta páxina non se pode atopar."
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "o equipo de WordPress"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/twentyfifteen/"
+msgstr "https://wordpress.org/themes/twentyfifteen/"
+
+#. Author URI of the theme
+#: style.css footer.php:30
+#, gp-priority: low
+msgid "https://wordpress.org/"
+msgstr "https://wordpress.org/"

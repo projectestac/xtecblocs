@@ -1,0 +1,284 @@
+# Translation of Plugins - Simple Local Avatars - Stable (latest release) in Galician
+# This file is distributed under the same license as the Plugins - Simple Local Avatars - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-10-01 10:43:25+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: gl_ES\n"
+"Project-Id-Version: Plugins - Simple Local Avatars - Stable (latest release)\n"
+
+#: includes/class-simple-local-avatars.php:1703
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Non tes permisos suficientes para acceder a esta páxina."
+
+#: includes/class-simple-local-avatars.php:1375
+msgid "This attachment was not uploaded by this user."
+msgstr "Este adxunto non foi subido por este usuario."
+
+#: 10up-lib/wp-compat-validation-tool/src/Validator.php:152
+msgid "%s error:"
+msgstr "Erro de %s:"
+
+#: 10up-lib/wp-compat-validation-tool/src/Validator.php:127
+msgid "The maximum PHP version supported is %s"
+msgstr "A versión máxima de PHP compatible é %s"
+
+#: 10up-lib/wp-compat-validation-tool/src/Validator.php:121
+msgid "The minimum PHP version required is %s"
+msgstr "A versión mínima de PHP requirida é %s"
+
+#: includes/class-simple-local-avatars.php:1370
+msgid "Media ID did not match a valid attachment."
+msgstr "O ID do medio non coincide cun adxunto válido."
+
+#: includes/class-simple-local-avatars.php:1359
+msgid "Request did not contain a valid media_id field."
+msgstr "A solicitude non contiña un campo media_id válido."
+
+#: includes/class-simple-local-avatars.php:1573
+msgid "Note that this avatar needs to be publicly available or a broken image will be shown."
+msgstr "Ten en conta que este avatar ten que estar dispoñible publicamente ou amosarase unha imaxe rota."
+
+#. translators: %s: Formatted size.
+#: includes/class-simple-local-avatars.php:1108
+msgid "Max allowed avatar size is %s"
+msgstr "O tamaño máximo permitido do avatar é de %s"
+
+#: includes/class-simple-local-avatars.php:1100
+msgid "Only images can be uploaded as an avatar"
+msgstr "Só se poden subir imaxes como avatar"
+
+#. Author of the plugin
+#: simple-local-avatars.php
+msgid "10up"
+msgstr "10up"
+
+#: includes/class-simple-local-avatars.php:511
+msgid "Avatar photo"
+msgstr "Fotografía de avatar"
+
+#: includes/class-simple-local-avatars.php:142
+msgid "Default Crop"
+msgstr "Recorte por defecto"
+
+#: includes/class-simple-local-avatars.php:1572
+msgid "Choose Default Avatar"
+msgstr "Elixe o avatar por defecto"
+
+#: includes/class-simple-local-avatars.php:863
+msgid "Choose default avatar"
+msgstr "Elixe o avatar por defecto"
+
+#: includes/class-simple-local-avatars.php:722
+#: includes/class-simple-local-avatars.php:726
+msgid "Mode"
+msgstr "Modo"
+
+#: includes/class-simple-local-avatars.php:254
+msgid "Settings"
+msgstr "Axustes"
+
+#: includes/class-simple-local-avatars.php:915
+msgid "Clear cache"
+msgstr "Baleirar a caché"
+
+#: includes/class-simple-local-avatars.php:734
+msgid "Local avatars only"
+msgstr "Só avatares locais"
+
+#: includes/class-simple-local-avatars.php:866
+msgid "Migration in progress."
+msgstr "Migración en progreso."
+
+#: includes/class-simple-local-avatars.php:857
+msgid "Select avatar and Crop"
+msgstr "Seleccionar o avatar e recortar"
+
+#: includes/class-simple-local-avatars.php:650
+#: includes/class-simple-local-avatars.php:764
+msgid "Shared network avatars"
+msgstr "Avatares compartidos na rede"
+
+#: includes/class-simple-local-avatars.php:749
+msgid "Local upload permissions"
+msgstr "Permisos de subida local"
+
+#: includes/class-simple-local-avatars.php:679
+msgid "Clear local avatar cache"
+msgstr "Baleirar a caché dos avatares locais"
+
+#: includes/class-simple-local-avatars.php:672
+msgid "Migrate Other Local Avatars"
+msgstr "Migrar outros avatares locais"
+
+#. translators: 1: Offset, 2: Total users
+#: includes/class-simple-local-avatars.php:1501
+msgid "Processing %1$s/%2$s users..."
+msgstr "Procesando %1$s/%2$s usuarios..."
+
+#: includes/class-simple-local-avatars.php:718
+msgid "Simple Local Avatars Settings"
+msgstr "Axustes de Simple Local Avatars"
+
+#: includes/class-simple-local-avatars.php:685
+msgid "Clear cache of stored avatars"
+msgstr "Baleirar a caché dos avatares almacenados"
+
+#: includes/class-simple-local-avatars.php:728
+msgid "Enforce the settings below across all sites"
+msgstr "Forzar os seguintes axustes en todos os sitios"
+
+#: includes/class-simple-local-avatars.php:865
+#: includes/class-simple-local-avatars.php:1760
+msgid "No avatars were migrated from WP User Avatar."
+msgstr "Non se migrou ningún avatar desde WP User Avatar."
+
+#: includes/class-simple-local-avatars.php:1752
+msgid "Do you want to migrate avatars from WP User Avatar?"
+msgstr "Queres migrar os avatares desde WP User Avatar?"
+
+#. translators: %s Total users
+#: includes/class-simple-local-avatars.php:1514
+msgid "Completed clearing cache for all %s user(s) avatars."
+msgstr "Completado o baleirado da caché para todos os %s avatares de usuarios."
+
+#: includes/class-simple-local-avatars.php:727
+msgid "Default to the settings below when creating a new site"
+msgstr "Por defecto, os seguintes axustes ao crear un novo sitio"
+
+#: includes/class-simple-local-avatars.php:940
+msgid "Migrate avatars from WP User Avatar to Simple Local Avatars"
+msgstr "Migrar os avatares de WP User Avatar a Simple Local Avatars"
+
+#: includes/class-simple-local-avatars.php:864
+#: includes/class-simple-local-avatars.php:1766
+msgid "Number of avatars successfully migrated from WP User Avatar"
+msgstr "Número de avatares migrados correctamente desde WP User Avatar"
+
+#: includes/class-simple-local-avatars.php:862
+msgid "Something went wrong while clearing cache, please try again."
+msgstr "Algo saíu mal ao baleirar a caché. Por favor, inténtao de novo."
+
+#: includes/class-simple-local-avatars.php:927
+msgid "Simple Local Avatar settings are currently enforced across all sites on the network."
+msgstr "Actualmente, os axustes de Simple Local Avatar fórzanse en todos os sitios da rede."
+
+#: includes/class-simple-local-avatars.php:657
+#: includes/class-simple-local-avatars.php:771
+msgid "Uploaded avatars will be shared across the entire network, instead of being unique per site"
+msgstr "Os avatares subidos compartiranse en toda a rede, en lugar de ser únicos por sitio"
+
+#: includes/class-simple-local-avatars.php:631
+#: includes/class-simple-local-avatars.php:741
+msgid "Only allow local avatars (still uses Gravatar for default avatars)"
+msgstr "Só permitir avatares locais (seguirase usando Gravatar para os avatares por defecto)"
+
+#: includes/class-simple-local-avatars.php:643
+#: includes/class-simple-local-avatars.php:756
+msgid "Only allow users with file upload capabilities to upload local avatars (Authors and above)"
+msgstr "Só permitir subir avatares locais aos usuarios con capacidades de subida (autores e superiores)"
+
+#: includes/class-simple-local-avatars.php:1018
+#: includes/class-simple-local-avatars.php:1021
+msgid "Rating"
+msgstr "Valoración"
+
+#: includes/class-simple-local-avatars.php:952
+msgid "Avatar"
+msgstr "Avatar"
+
+#: includes/class-simple-local-avatars.php:956
+msgid "Upload Avatar"
+msgstr "Subir avatar"
+
+#: includes/class-simple-local-avatars.php:856
+msgid "Set as avatar"
+msgstr "Establecer como avatar"
+
+#. Author URI of the plugin
+#: simple-local-avatars.php
+msgid "https://10up.com"
+msgstr "https://10up.com"
+
+#: includes/class-simple-local-avatars.php:624
+msgid "Local Avatars Only"
+msgstr "Só avatares locais"
+
+#: includes/class-simple-local-avatars.php:1001
+msgid "Remove local avatar"
+msgstr "Borrar o avatar local"
+
+#. Plugin Name of the plugin
+#: simple-local-avatars.php
+msgid "Simple Local Avatars"
+msgstr "Simple Local Avatars"
+
+#: includes/class-simple-local-avatars.php:636
+msgid "Local Upload Permissions"
+msgstr "Permisos de subida local"
+
+#: includes/class-simple-local-avatars.php:998
+msgid "Choose from Media Library"
+msgstr "Elixir desde a biblioteca de medios"
+
+#: includes/class-simple-local-avatars.php:992
+msgid "Choose an image from your computer:"
+msgstr "Elixe unha imaxe desde o teu ordenador:"
+
+#. translators: Content suitability rating:
+#. https://en.wikipedia.org/wiki/Motion_Picture_Association_of_America_film_rating_system
+#: includes/class-simple-local-avatars.php:596
+msgid "G &#8212; Suitable for all audiences"
+msgstr "G &#8212; Para todos os públicos"
+
+#. translators: Content suitability rating:
+#. https://en.wikipedia.org/wiki/Motion_Picture_Association_of_America_film_rating_system
+#: includes/class-simple-local-avatars.php:602
+msgid "X &#8212; Even more mature than above"
+msgstr "X &#8212; Incluso máis adulto que os anteriores"
+
+#: includes/class-simple-local-avatars.php:1143
+msgid "There was an error uploading the avatar:"
+msgstr "Houbo un erro ao subir o avatar:"
+
+#: includes/class-simple-local-avatars.php:1183
+msgid "You do not have permission to edit this user."
+msgstr "Non tes permiso para editar este usuario."
+
+#. translators: Content suitability rating:
+#. https://en.wikipedia.org/wiki/Motion_Picture_Association_of_America_film_rating_system
+#: includes/class-simple-local-avatars.php:600
+msgid "R &#8212; Intended for adult audiences above 17"
+msgstr "R &#8212; Destinado a un público adulto maior de 17 anos"
+
+#. Plugin URI of the plugin
+#: simple-local-avatars.php
+msgid "https://10up.com/plugins/simple-local-avatars-wordpress/"
+msgstr "https://10up.com/plugins/simple-local-avatars-wordpress/"
+
+#: includes/class-simple-local-avatars.php:1007
+msgid "No local avatar is set. Set up your avatar at Gravatar.com."
+msgstr "Non se configurou ningún avatar. Configura o teu avatar en Gravatar.com."
+
+#. translators: Content suitability rating:
+#. https://en.wikipedia.org/wiki/Motion_Picture_Association_of_America_film_rating_system
+#: includes/class-simple-local-avatars.php:598
+msgid "PG &#8212; Possibly offensive, usually for audiences 13 and above"
+msgstr "PG &#8212; Posiblemente ofensivo, normalmente para maiores de 13 anos"
+
+#: includes/class-simple-local-avatars.php:1031
+msgid "If the local avatar is inappropriate for this site, Gravatar will be attempted."
+msgstr "Se o avatar local non é apropiado para este sitio, intentarase con Gravatar."
+
+#: includes/class-simple-local-avatars.php:1009
+msgid "You do not have media management permissions. To change your local avatar, contact the blog administrator."
+msgstr "Non tes os permisos necesarios. Para cambiar o teu avatar contacta co administrador do blog."
+
+#. Description of the plugin
+#: simple-local-avatars.php
+msgid "Adds an avatar upload field to user profiles. Generates requested sizes on demand, just like Gravatar! Simple and lightweight."
+msgstr "Engade un campo de subida de avatar aos perfís de usuario. Xera os tamaños solicitados demandados, como Gravatar! Sinxelo e lixeiro."
