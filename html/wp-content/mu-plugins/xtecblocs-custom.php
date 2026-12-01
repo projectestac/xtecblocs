@@ -1,10 +1,11 @@
 <?php
 
 /**
- * Plugin Name:       XTEC Admin Menu
- * Description:       Shows the menu of the administration always expanded.
+ * Plugin Name:       XTECBlocs Custom
+ * Description:       Customizations of XTECBlocs: the menu of the administration always expanded and the classic editor
+ *                    of widgets.
  * Version:           1.0
- * Requires at least: 5.0
+ * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Toni Ginard
  * License:           GPL v2
@@ -30,8 +31,11 @@
 
 defined('ABSPATH') || exit;
 
-add_action('admin_head', 'xtec_admin_menu_expand');
-add_action('enqueue_block_editor_assets', 'xtec_admin_menu_exit_fullscreen');
+add_action('admin_head', 'xtecblocs_expand_admin_menu');
+add_action('enqueue_block_editor_assets', 'xtecblocs_exit_fullscreen_editor');
+
+// WordPress uses the block editor of widgets since version 5.8, unless this filter says otherwise
+add_filter('use_widgets_block_editor', '__return_false');
 
 /**
  * Expands the menu of the administration. WordPress folds it when the user has collapsed it (setting 'mfold') and,
@@ -39,7 +43,7 @@ add_action('enqueue_block_editor_assets', 'xtec_admin_menu_exit_fullscreen');
  * only for the current request, right before WordPress uses them to set the classes of the body, so the preferences
  * of the user aren't saved.
  */
-function xtec_admin_menu_expand(): void
+function xtecblocs_expand_admin_menu(): void
 {
     global $_updated_user_settings;
 
@@ -53,7 +57,7 @@ function xtec_admin_menu_expand(): void
  * Turns off the fullscreen mode of the block editor of the posts, which hides the menu of the administration. The mode
  * is a preference of the user, so it is turned off once the editor is loaded only if it is on.
  */
-function xtec_admin_menu_exit_fullscreen(): void
+function xtecblocs_exit_fullscreen_editor(): void
 {
     $script = <<<'JS'
 wp.domReady(function () {
