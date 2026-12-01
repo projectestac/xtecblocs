@@ -1,0 +1,283 @@
+# Translation of Themes - Reddle in French (France)
+# This file is distributed under the same license as the Themes - Reddle package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-09-22 13:54:15+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fr\n"
+"Project-Id-Version: Themes - Reddle\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Everything about Reddle's minimal design elegantly adapts to how you want to use your blog and what you want to use it for. Want to use your blog for a simple one-column link blog? A two-column business site with a custom header and no posts? Reddle can do that too &mdash; and look good doing it too."
+msgstr "Tout dans le design minimal de Reddle s'adapte élégamment à la façon dont vous souhaitez utiliser votre blog et à ce pour quoi vous voulez l'utiliser. Vous souhaitez un blog simple de liens sur colonne unique ? Un site d'entreprise à deux colonnes avec un en-tête personnalisé et aucunes publications ? Reddle peut aussi faire ça, et aussi d'une jolie manière..."
+
+#: searchform.php:10 searchform.php:11 searchform.php:12
+msgid "Search"
+msgstr "Recherche"
+
+#: search.php:39
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Désolé, mais rien ne correspond à votre recherche. Veuillez réessayer avec des mots différents."
+
+#: search.php:17
+msgid "Search Results for: %s"
+msgstr "Résultats de recherche pour %s"
+
+#: image.php:51
+msgid "Next &rarr;"
+msgstr "Suivant &rarr;"
+
+#: image.php:50
+msgid "&larr; Previous"
+msgstr "&larr; Précédent"
+
+#: header.php:45
+msgid "Skip to content"
+msgstr "Aller au contenu"
+
+#: header.php:47
+msgid "Main menu"
+msgstr "Menu principal"
+
+#: functions.php:355
+msgid "View all posts by %s"
+msgstr "Afficher tous les articles par %s"
+
+#: functions.php:353
+msgid "<span class=\"byline\">Posted by <span class=\"author vcard\"><a class=\"url fn n\" href=\"%1$s\" title=\"%2$s\" rel=\"author\">%3$s</a></span></span>"
+msgstr "<span class=\"byline\">Publi&eacute; par <span class=\"author vcard\"><a class=\"url fn n\" href=\"%1$s\" title=\"%2$s\" rel=\"author\">%3$s</a></span></span>"
+
+#: functions.php:327
+msgctxt "1: date, 2: time"
+msgid "%1$s at %2$s"
+msgstr "%1$s à %2$s"
+
+#: functions.php:321
+msgid "Your comment is awaiting moderation."
+msgstr "Votre commentaire est en attente de validation."
+
+#: functions.php:306
+msgid "Pingback:"
+msgstr "Ping&nbsp;:"
+
+#: functions.php:278
+msgid "Newer posts <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Articles plus récents <span class=\"meta-nav\">&rarr;</span>"
+
+#: functions.php:274
+msgid "<span class=\"meta-nav\">&larr;</span> Older posts"
+msgstr "<span class=\"meta-nav\">&larr;</span> Articles plus anciens"
+
+#: functions.php:269
+msgctxt "Next post link"
+msgid "&rarr;"
+msgstr "&rarr;"
+
+#: functions.php:268
+msgctxt "Previous post link"
+msgid "&larr;"
+msgstr "&larr;"
+
+#: functions.php:264
+msgid "Post navigation"
+msgstr "Navigation des articles"
+
+#: functions.php:237
+msgid "Info"
+msgstr "Infos"
+
+#: functions.php:236
+msgid "Topics"
+msgstr "Sujets"
+
+#: functions.php:202
+msgid "Second Footer Area"
+msgstr "Deuxième zone de pied de page"
+
+#: functions.php:212
+msgid "Third Footer Area"
+msgstr "Troisième zone de pied de page"
+
+#: functions.php:235
+msgid "Pages"
+msgstr "Pages"
+
+#: functions.php:184
+msgid "An optional second sidebar area"
+msgstr "Une seconde barre latérale en option"
+
+#: functions.php:192
+msgid "First Footer Area"
+msgstr "Première zone du pied de page"
+
+#: functions.php:194 functions.php:204 functions.php:214
+msgid "An optional widget area for your site footer"
+msgstr "Une zone facultative de widgets pour le pied de page de votre site"
+
+#: functions.php:182
+msgid "Sidebar 2"
+msgstr "Colonne latérale 2"
+
+#: functions.php:173
+msgid "Sidebar 1"
+msgstr "Colonne latérale 1"
+
+#: functions.php:81
+msgid "Primary Menu"
+msgstr "Menu principal"
+
+#: footer.php:26
+msgid "Theme: %1$s by %2$s."
+msgstr "Thème %1$s par %2$s."
+
+#: footer.php:24
+msgid "Proudly powered by %s"
+msgstr "Fièrement propulsé par %s"
+
+#: footer.php:24
+msgid "A Semantic Personal Publishing Platform"
+msgstr "Une plate-forme sémantique de publication personnelle"
+
+#: footer.php:24
+msgid "http://wordpress.org/"
+msgstr "http://wordpress.org/"
+
+#: content-single.php:37 content.php:39 functions.php:143
+msgid "Continue reading <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Continuer la lecture <span class=\"meta-nav\">&rarr;</span>"
+
+#: content-page.php:23 content-single.php:38 content.php:40 image.php:71
+msgid "Pages:"
+msgstr "Pages&nbsp;:"
+
+#: content-image.php:91 content-page.php:26 content-single.php:76
+#: content.php:78 functions.php:306 functions.php:329 image.php:44
+msgid "Edit"
+msgstr "Modifier"
+
+#: content-image.php:77 content-single.php:62 content.php:64
+msgid "Tagged %1$s"
+msgstr "Étiqueté %1$s"
+
+#: content-image.php:67 content-single.php:56 content.php:58
+msgid "Posted in %1$s"
+msgstr "Publié dans  %1$s"
+
+#. translators: used between list items, there is a space after the comma
+#: content-image.php:63 content-image.php:73 content-single.php:44
+#: content-single.php:47 content.php:46 content.php:49
+msgid ", "
+msgstr ", "
+
+#: content-image.php:51 content-single.php:27 content.php:29
+msgid "%"
+msgstr "%"
+
+#: content-image.php:51 content-single.php:27 content.php:29
+msgid "1"
+msgstr "1"
+
+#: content-image.php:51 content-single.php:27 content.php:29
+msgid "0"
+msgstr ""
+
+#: content-404.php:10
+msgid "Hi there. You seem to be lost."
+msgstr "Bonjour. Vous &ecirc;tes perdu?"
+
+#: content-404.php:14
+msgid "It looks like nothing was found at this location. Perhaps it <em>was</em> there but now it&rsquo;s gone. Maybe try one of the links below or a search?"
+msgstr "Contenu Introuvable. L'outil de Recherche ou les Liens ci-dessous vous remettront peut-être sur la voie&hellip;"
+
+#: content-image.php:23 content-image.php:31 content-image.php:82
+#: content-single.php:67 content.php:13 content.php:69
+msgid "Permalink to %s"
+msgstr "Permalien vers %s"
+
+#: comments.php:62
+msgid "Comments are closed."
+msgstr "Les commentaires sont fermés."
+
+#: comments.php:32 comments.php:52
+msgid "Newer Comments &rarr;"
+msgstr "Commentaires plus récents &rarr;"
+
+#: comments.php:31 comments.php:51
+msgid "&larr; Older Comments"
+msgstr "&larr; Commentaire plus ancien"
+
+#: comments.php:30 comments.php:50
+msgid "Comment navigation"
+msgstr "Navigation des commentaires"
+
+#: comments.php:23
+msgid "One thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "Une réflexion au sujet de &laquo;&nbsp;%2$s&nbsp;&raquo;"
+msgstr[1] "%1$s réflexions au sujet de &laquo;&nbsp;%2$s&nbsp;&raquo;"
+
+#: archive.php:106 index.php:47
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Il semblerait que nous ne soyons pas en mesure de trouver votre contenu. Essayez en lançant une recherche."
+
+#: archive.php:102 index.php:43 search.php:35
+msgid "Nothing Found"
+msgstr "Rien de trouvé"
+
+#: archive.php:67 functions.php:234
+msgid "Archives"
+msgstr "Archives"
+
+#: archive.php:64
+msgid "Links"
+msgstr "Liens"
+
+#: archive.php:61
+msgid "Quotes"
+msgstr "Citations"
+
+#: archive.php:58
+msgid "Videos"
+msgstr "Vidéos"
+
+#: archive.php:55
+msgid "Images"
+msgstr "Images"
+
+#: archive.php:52
+msgid "Asides"
+msgstr "En passant"
+
+#: archive.php:49
+msgid "Year: %s"
+msgstr "Année : %s"
+
+#: archive.php:46
+msgid "Month: %s"
+msgstr "Mois : %s"
+
+#: archive.php:43
+msgid "Day: %s"
+msgstr "Jour : %s"
+
+#: archive.php:35
+msgid "Author: %s"
+msgstr "Auteur : %s"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.com/themes/"
+msgstr "https://wordpress.com/themes/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "Automattic"
+msgstr "Automattic"

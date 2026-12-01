@@ -1,0 +1,1280 @@
+# Translation of Plugins - Simple Calendar &#8211; Google Calendar, Events, &amp; ICS Feeds - Stable (latest release) in French (France)
+# This file is distributed under the same license as the Plugins - Simple Calendar &#8211; Google Calendar, Events, &amp; ICS Feeds - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-21 16:20:52+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fr\n"
+"Project-Id-Version: Plugins - Simple Calendar &#8211; Google Calendar, Events, &amp; ICS Feeds - Stable (latest release)\n"
+
+#: includes/admin/metaboxes/settings.php:375
+msgid "Weeks"
+msgstr "Semaine(s)"
+
+#: includes/admin/metaboxes/settings.php:398
+msgid "Months"
+msgstr "mois"
+
+#: includes/admin/metaboxes/settings.php:421
+msgid "Years"
+msgstr "Années"
+
+#: includes/admin/metaboxes/settings.php:353
+msgid "Days"
+msgstr "Jours"
+
+#: includes/calendars/admin/default-calendar-admin.php:324
+msgid "Yes, display on all days of event"
+msgstr "Oui, afficher l&rsquo;évènement sur tous les jours."
+
+#: includes/calendars/admin/default-calendar-admin.php:325
+msgid "No, display only on first day of event"
+msgstr "Non, afficher l'évènement uniquement le premier jour de l&rsquo;occurence."
+
+#: includes/admin/pages/advanced.php:53
+msgid "Manage front end assets that handle the calendars appearance."
+msgstr "Gérer les éléments de l&rsquo;apparence des calendriers su votre site."
+
+#: includes/calendars/admin/default-calendar-admin.php:326
+msgid "No, display on all days of event up to current day (list view only)"
+msgstr "Non, afficher l&rsquo;évènement tous les jours jusqu&rsquo;au jour en cours (vue liste uniquement)."
+
+#: includes/admin/pages/advanced.php:89
+msgid "Disable CSS"
+msgstr "Désactiver la feuille de style."
+
+#: includes/admin/pages/advanced.php:50
+msgid "Styles"
+msgstr "Styles"
+
+#: includes/admin/metaboxes/settings.php:748
+msgid "No line breaks, no auto paragraphs"
+msgstr "Pas de saut de ligne, pas de paragraphe automatique."
+
+#: includes/admin/metaboxes/settings.php:747
+msgid "No line breaks, auto paragraphs"
+msgstr "Pas de saut de ligne, paragraphe automatique."
+
+#: includes/admin/metaboxes/settings.php:729
+msgid "Event Formatting"
+msgstr "Formatage des évènements."
+
+#: includes/admin/metaboxes/settings.php:746
+msgid "Preserve line breaks, auto paragraphs (default)"
+msgstr "Garder les sauts de ligne et les paragraphes (par défaut)."
+
+#. translators: %s: URL to the Simple Calendar website
+#: includes/abstracts/calendar.php:1099
+msgid "Powered by <a href=\"%s\" target=\"_blank\">Simple Calendar</a>"
+msgstr "Propulsé par <a href=\"%s\" target=\"_blank\">Simple Calendar</a>."
+
+#: includes/admin/metaboxes/settings.php:739
+msgid "How to preserve line breaks and paragraphs in the event template builder."
+msgstr "Comment garder les sauts de ligne et les paragraphes dans le constructeur de modèles d&rsquo;évènements."
+
+#: includes/events/event-builder.php:920
+msgctxt "human date event builder code modifier"
+msgid "ago"
+msgstr "Après"
+
+#: includes/events/event-builder.php:922
+msgctxt "human date event builder code modifier"
+msgid "from now"
+msgstr "À partir de maintenant"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: google-calendar-events.php
+msgid "https://simplecalendar.io"
+msgstr "https://simplecalendar.io"
+
+#: includes/post-types.php:269
+msgid "Calendars not found in Trash"
+msgstr "Aucun calendrier trouvé dans la Corbeille"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: google-calendar-events.php includes/admin/pages/connect/layout.php:22
+#: includes/admin/pages/connect/steps/welcome.php:44
+#: includes/admin/views/page-add-ons.php:27
+#: includes/admin/views/page-misc-settings.php:44
+#: includes/widgets/calendar.php:49
+msgid "Simple Calendar"
+msgstr "Simple Calendar"
+
+#: includes/widgets/calendar.php:51
+msgid "Display a calendar of events from one of your calendar feeds."
+msgstr "Affiche un calendrier d’évènements à partir de flux de calendriers."
+
+#: includes/widgets/calendar.php:158
+msgid "No calendars found."
+msgstr "Aucun calendrier trouvé"
+
+#: includes/post-types.php:267
+msgid "Search Calendar"
+msgstr "Chercher un calendrier"
+
+#: includes/post-types.php:268
+msgid "Calendars not found"
+msgstr "Aucun calendrier trouvé"
+
+#: includes/widgets/calendar.php:152
+msgid "Calendar:"
+msgstr "Calendrier&nbsp;:"
+
+#: includes/post-types.php:255
+msgctxt "Post Type General Name"
+msgid "Calendars"
+msgstr "Calendriers"
+
+#: includes/post-types.php:256
+msgctxt "Post Type Singular Name"
+msgid "Calendar"
+msgstr "Calendrier"
+
+#: includes/post-types.php:260
+msgid "All Calendars"
+msgstr "Tous les calendriers"
+
+#: includes/post-types.php:263
+msgid "New Calendar"
+msgstr "Nouveau calendrier"
+
+#: includes/post-types.php:265
+msgid "Update Calendar"
+msgstr "Mettre à jour le calendrier"
+
+#: includes/post-types.php:259
+msgid "Parent Calendar:"
+msgstr "Calendrier parent&nbsp;:"
+
+#: includes/calendars/views/default-calendar-grid.php:200
+#: includes/calendars/views/default-calendar-list.php:201
+#: includes/post-types.php:264
+msgid "Edit Calendar"
+msgstr "Modifier le calendrier"
+
+#: includes/post-types.php:266
+msgid "View Calendar"
+msgstr "Voir le calendrier"
+
+#: includes/post-types.php:137
+msgid "Popular Categories"
+msgstr "Catégories populaires"
+
+#: includes/post-types.php:134
+msgid "Separate categories with commas"
+msgstr "Séparer les catégories par des virgules"
+
+#: includes/post-types.php:135
+msgid "Add or remove categories"
+msgstr "Ajouter ou enlever des catégories"
+
+#: includes/post-types.php:138
+msgid "Search Categories"
+msgstr "Chercher des catégories"
+
+#: includes/post-types.php:133
+msgid "View Category"
+msgstr "Voir la catégorie"
+
+#: includes/post-types.php:132
+msgid "Update Category"
+msgstr "Mettre à jour la catégorie"
+
+#: includes/post-types.php:129
+msgid "New Category"
+msgstr "Nouvelle catégorie"
+
+#: includes/post-types.php:130
+msgid "Add New Category"
+msgstr "Nouvelle Catégorie"
+
+#: includes/post-types.php:131
+msgid "Edit Category"
+msgstr "Modifer la catégorie"
+
+#: includes/post-types.php:128
+msgid "Parent Category:"
+msgstr "Catégorie Parente:"
+
+#: includes/post-types.php:127
+msgid "Parent Category"
+msgstr "Catégorie parente"
+
+#: includes/post-types.php:126
+msgid "All Categories"
+msgstr "Toutes catégories"
+
+#: includes/post-types.php:89
+msgid "Calendar Types"
+msgstr "Types de calendriers"
+
+#: includes/post-types.php:92
+msgid "All Calendar Types"
+msgstr "Tous les types de calendriers"
+
+#: includes/post-types.php:96
+msgid "Add New Calendar Type"
+msgstr "Ajouter un type de calendrier"
+
+#: includes/post-types.php:97
+msgid "Edit Calendar Type"
+msgstr "Modifier le type de calendrier"
+
+#: includes/post-types.php:98
+msgid "Update Calendar Type"
+msgstr "Mettre à jour le type de calendrier"
+
+#: includes/post-types.php:99
+msgid "View Calendar Type"
+msgstr "Voir le type de calendrier"
+
+#: includes/post-types.php:100
+msgid "Separate calendar types with commas"
+msgstr "Séparer les types de calendrier par des virgules"
+
+#: includes/post-types.php:101
+msgid "Add or remove calendar types"
+msgstr "Ajouter ou enlever des types de calendrier"
+
+#: includes/post-types.php:103
+msgid "Popular calendar types"
+msgstr "Types de calendrier fréquents"
+
+#: includes/post-types.php:104
+msgid "Search Calendar Types"
+msgstr "Chercher un type de calendrier"
+
+#: includes/post-types.php:93
+msgid "Parent Calendar Type"
+msgstr "Type de calendrier parent"
+
+#: includes/post-types.php:94
+msgid "Parent Calendar Type:"
+msgstr "Type de calendrier parent&nbsp;:"
+
+#: includes/post-types.php:95
+msgid "New Calendar Type"
+msgstr "Nouveau type de calendrier"
+
+#: includes/post-types.php:123 includes/post-types.php:125
+#: includes/post-types.php:159
+msgid "Categories"
+msgstr "Catégories"
+
+#: includes/post-types.php:68 includes/post-types.php:102
+#: includes/post-types.php:136
+msgid "Choose from the most used"
+msgstr "Choisir à partir du plus utilisé"
+
+#: includes/post-types.php:71 includes/post-types.php:105
+#: includes/post-types.php:139
+msgid "Not Found"
+msgstr "Non trouvé"
+
+#: includes/post-types.php:55
+msgid "Events Source Types"
+msgstr "Type de source d’évènements"
+
+#: includes/post-types.php:56 includes/post-types.php:57
+msgid "Events Source Type"
+msgstr "Type de source d’évènements"
+
+#: includes/post-types.php:58
+msgid "All Events Source Types"
+msgstr "Tous les types de sources d’évènements"
+
+#: includes/post-types.php:66
+msgid "Separate events source types with commas"
+msgstr "Séparer les sources d’évènements par des virgules"
+
+#: includes/post-types.php:69
+msgid "Popular events source types"
+msgstr "Type des sources des évènements fréquents"
+
+#: includes/functions/shared.php:554
+msgid "See more details"
+msgstr "Voir plus de détails"
+
+#: includes/post-types.php:59
+msgid "Parent Events Source Type"
+msgstr "Type de source d&rsquo;évènement parent"
+
+#: includes/post-types.php:62
+msgid "Add New Events Source Type"
+msgstr "Ajouter un type de source d&rsquo;évènements"
+
+#: includes/post-types.php:63
+msgid "Edit Events Source Type"
+msgstr "Modifier le type de source d&rsquo;évènements"
+
+#: includes/post-types.php:64
+msgid "Update Events Source Type"
+msgstr "Mettre à jour le type de source d&rsquo;évènements"
+
+#: includes/post-types.php:65
+msgid "View Events Source Type"
+msgstr "Voir le type de source d&rsquo;évènement"
+
+#: includes/post-types.php:67
+msgid "Add or remove events source types"
+msgstr "Ajouter ou enlever des types de sources d&rsquo;évènements"
+
+#: includes/post-types.php:70
+msgid "Search Events Source Types"
+msgstr "Chercher des types sources d&rsquo;évènements"
+
+#: includes/post-types.php:60
+msgid "Parent Events Source Type:"
+msgstr "Type de source d&rsquo;évènements parent&nbsp;:"
+
+#: includes/post-types.php:61
+msgid "New Events Source Type"
+msgstr "Ajouter un type de source d&rsquo;évènements"
+
+#: includes/functions/admin.php:1098
+msgid "Send me the coupon"
+msgstr "Envoyez-moi le coupon"
+
+#: includes/functions/admin.php:1108
+msgid "Thank you!"
+msgstr "Merci&nbsp;!"
+
+#: includes/feeds/admin/grouped-calendars-admin.php:178
+msgid "There are no calendar categories yet."
+msgstr "Il n&rsquo;y a pas encore de catégorie de calendrier."
+
+#. translators: %s: keyboard shortcut to copy (e.g. Ctrl+C)
+#: includes/functions/admin.php:1002
+msgid "Press %s to copy."
+msgstr "Appuyez %s pour copier."
+
+#: includes/feeds/google.php:472
+msgid "Only you can see this notice."
+msgstr "Uniquement vous pourrez voir cette avertissement."
+
+#: includes/feeds/grouped-calendars.php:46 includes/objects.php:48
+msgid "Grouped Calendar"
+msgstr "Calendrier groupé"
+
+#: includes/functions/admin.php:1081
+msgid "Your Email"
+msgstr "Votre adresse e-mail"
+
+#: includes/functions/admin.php:1089
+msgid "First Name"
+msgstr "Prénom"
+
+#: includes/feeds/admin/grouped-calendars-admin.php:144
+#: includes/feeds/admin/grouped-calendars-admin.php:169
+msgid "No results found."
+msgstr "Aucun r&eacute;sultat."
+
+#: includes/feeds/admin/grouped-calendars-admin.php:110
+msgid "Choose from which calendar feeds you want to get events from. Choose them individually or select all those belonging to calendar feed categories."
+msgstr "Choisir à partir de quels flux de calendrier vous voulez obtenir les évènements. Choisissez-les individuellement ou sélectionnez ceux qui font partie de catégories de flux."
+
+#: includes/calendars/views/default-calendar-grid.php:259
+#: includes/calendars/views/default-calendar-grid.php:262
+msgid "Next Month"
+msgstr "Mois suivant"
+
+#: includes/calendars/views/default-calendar-grid.php:522
+#: includes/post-types.php:311 includes/post-types.php:330
+msgid "Event"
+msgstr "Évènement"
+
+#. translators: 1: start date, 2: end date
+#: includes/calendars/views/default-calendar-list.php:545
+msgid "Nothing from %1$s to %2$s."
+msgstr "Rien de %1$s à %2$s."
+
+#: includes/events/event-builder.php:311
+msgid "No end time"
+msgstr "Pas de temps de fin"
+
+#: includes/events/event-builder.php:1129
+msgctxt "No one yet rsvp to attend the event."
+msgid "No one yet"
+msgstr "Aucun pour le moment"
+
+#. translators: Someone replied with 'maybe' to a rsvp request.
+#: includes/events/event-builder.php:1158
+msgid "Maybe attending"
+msgstr "Participant possible"
+
+#. translators: Someone did not send yet a rsvp confirmation to join an event.
+#: includes/events/event-builder.php:1161
+msgid "Response pending"
+msgstr "Réponse en attente"
+
+#: includes/feeds/admin/google-admin.php:221
+#: includes/feeds/admin/ics-feed-admin.php:207
+msgid "Type in keywords if you only want display events that match these terms. You can use basic boolean search operators too."
+msgstr "Écrire les mots clés pour lesquels vous voulez afficher les évènements qui correspondent à ces termes. Les opérateurs basiques booléens de recherche peuvent être utilisés également."
+
+#: includes/feeds/admin/google-admin.php:225
+#: includes/feeds/admin/ics-feed-admin.php:211
+msgid "Filter events to display by search terms..."
+msgstr "Filtrer les évènements à afficher par des termes de recherche&hellip;"
+
+#: includes/feeds/admin/google-admin.php:232
+#: includes/feeds/admin/ics-feed-admin.php:218
+msgid "Events that are programmed to repeat themselves periodically."
+msgstr "Évènements programmés pour se répéter périodiquement."
+
+#: includes/feeds/admin/google-admin.php:235
+#: includes/feeds/admin/ics-feed-admin.php:221
+msgid "Only show first occurrence"
+msgstr "Afficher uniquement la première occurrence"
+
+#: includes/feeds/admin/google-admin.php:243
+#: includes/feeds/admin/ics-feed-admin.php:230
+msgid "Maximum Events"
+msgstr "Évènements Maximum"
+
+#: includes/feeds/admin/google-admin.php:244
+msgid "Google Calendar only allows to query for a maximum amount of 2500 events from a calendar each time."
+msgstr "Google Calendar ne permet des requêtes que pour un maximum de 2500 évènements par calendrier à chaque requête."
+
+#: includes/feeds/admin/grouped-calendars-admin.php:103
+msgid "Manual selection"
+msgstr "Sélection manuelle"
+
+#. translators: %s: URL to Simple Calendar settings page
+#: includes/feeds/admin/google-admin.php:384
+msgid "Your Google Calendar events will not show up until you <a href=\"%s\">create and save a Google API key</a>."
+msgstr "Vos évènements de votre calendrier Google Calendar n&rsquo;apparaîtront que quand vous aurez <a href=\"%s\">créé et enregistré votre clé API Google</a>."
+
+#: includes/feeds/admin/google-admin.php:423 includes/feeds/google.php:468
+msgid "Please ensure that both your Google Calendar ID and API Key are valid and that the Google Calendar you want to display is public."
+msgstr "Assurez-vous qu&rsquo;à la fois votre ID de Calendrier Google et votre clé API sont valides et que le calendrier Google que vous souhaitez est défini comme public."
+
+#: includes/feeds/admin/google-admin.php:419 includes/feeds/google.php:465
+msgid "While trying to retrieve events, Google returned an error:"
+msgstr "Lors de la récupération des évènements, Google a renvoyé une erreur :"
+
+#: includes/feeds/admin/google-admin.php:89
+msgid "To read events from your public Google Calendars you'll need create a Google API key and save it here."
+msgstr "Pour lire les évènements de vos calendrier Google vous aurez besoin de créer une clé API Google et de la sauvegarder ici."
+
+#: includes/feeds/admin/google-admin.php:206
+msgid "Calendar ID"
+msgstr "ID du calendrier"
+
+#: includes/feeds/admin/google-admin.php:207
+msgid "Visit your Google Calendar account, copy your public calendar ID, then paste it here."
+msgstr "Rendez-vous sur votre compte de Calendriers Google, copiez l’ID de votre calendrier public, et collez-le ici."
+
+#: includes/feeds/admin/google-admin.php:211
+msgid "Enter a valid Google Calendar ID from a public calendar"
+msgstr "Saisir un ID de calendrier Google valide d’un calendrier public"
+
+#: includes/feeds/admin/google-admin.php:234
+#: includes/feeds/admin/ics-feed-admin.php:220
+msgid "Show all"
+msgstr "Tout afficher"
+
+#: includes/calendars/views/default-calendar-grid.php:214
+#: includes/calendars/views/default-calendar-grid.php:217
+msgid "Previous Month"
+msgstr "Mois précédent"
+
+#: includes/feeds/admin/grouped-calendars-admin.php:108
+#: includes/frontend/sc-event-single.php:643 includes/post-types.php:124
+msgid "Category"
+msgstr "Catégorie"
+
+#. translators: Someone replied with 'yes' to a rsvp request.
+#: includes/events/event-builder.php:1152
+msgid "Attending"
+msgstr "Participe"
+
+#. translators: Someone replied with 'no' to a rsvp request.
+#: includes/events/event-builder.php:1155
+msgid "Not attending"
+msgstr "Ne participe pas"
+
+#: includes/calendars/default-calendar.php:127
+msgid "Default"
+msgstr "Par défaut"
+
+#: includes/calendars/admin/default-calendar-admin.php:364
+msgid "Dark"
+msgstr "Foncé"
+
+#: includes/calendars/admin/default-calendar-admin.php:208
+msgid "Month(s)"
+msgstr "Mois"
+
+#: includes/calendars/admin/default-calendar-admin.php:363
+msgid "Light"
+msgstr "Lumière"
+
+#: includes/calendars/admin/default-calendar-admin.php:204
+msgid "Range of events to show on each calendar page."
+msgstr "Champ d’évènements à afficher dans chaque page de calendrier."
+
+#: includes/calendars/admin/default-calendar-admin.php:211
+msgid "Event(s)"
+msgstr "Évènement(s)"
+
+#: includes/calendars/admin/default-calendar-admin.php:286
+msgid "Limit the number of initial visible events on each day to a set maximum."
+msgstr "Limiter le nombre d’évènements visible par jour à un maximum."
+
+#: includes/calendars/admin/default-calendar-admin.php:361
+msgid "Choose a calendar theme to match your site theme."
+msgstr "Choisir un thème de calendrier qui correspond au thème de votre site."
+
+#: includes/calendars/admin/default-calendar-admin.php:142
+msgid "Shorten event titles in calendar grid to a specified length in characters."
+msgstr "Réduire le titre des évènements dans la grille calendaire à une longueur spécifique de caractères."
+
+#: includes/calendars/admin/default-calendar-admin.php:181
+msgid "Span"
+msgstr "Intervalle"
+
+#: includes/calendars/admin/default-calendar-admin.php:230
+msgid "You can use this to hide the month header for this calendar."
+msgstr "Vous pouvez utiliser ceci pour cacher l’en-tête du mois pour ce calendrier."
+
+#: includes/calendars/admin/default-calendar-admin.php:249
+msgid "Make an events list more compact by grouping together events from different days in a single list."
+msgstr "Faire une liste d’évènements compacte en groupant les évènements de jours différents dans une simple liste."
+
+#: includes/calendars/admin/default-calendar-admin.php:350
+msgid "Theme"
+msgstr "Thème"
+
+#: includes/calendars/admin/default-calendar-admin.php:111
+msgid "Hover"
+msgstr "Au survol"
+
+#: includes/calendars/admin/default-calendar-admin.php:103
+msgid "Open event bubbles in calendar grid by clicking or hovering on event titles. On mobile devices it will always default to tapping."
+msgstr "Ouvrir des info-bulles dans la grille calendaire en cliquant ou en survolant les titres des évènements. Sur les appareils mobiles, cela se fait toujours par défaut en appuyant dessus."
+
+#: includes/calendars/admin/default-calendar-admin.php:110
+msgid "Click"
+msgstr "Cliquez sur"
+
+#. translators: 1: plugin name, 2: changelog URL, 3: new version number
+#: includes/admin/updater.php:225
+msgid "There is a new version of %1$s available. <a target=\"_blank\" class=\"thickbox\" href=\"%2$s\">View version %3$s details</a>."
+msgstr "Une nouvelle version de %1$s est disponible. <a target=\"_blank\" class=\"thickbox\" href=\"%2$s\">Afficher les détails de la version %3$s</a>."
+
+#. translators: 1: plugin name, 2: changelog URL, 3: new version number, 4:
+#. update URL
+#: includes/admin/updater.php:239
+msgid "There is a new version of %1$s available. <a target=\"_blank\" class=\"thickbox\" href=\"%2$s\">View version %3$s details</a> or <a href=\"%4$s\">update now</a>."
+msgstr "Une nouvelle version de %1$s est disponible. <a target=\"_blank\" class=\"thickbox\" href=\"%2$s\">Afficher les détails de la version %3$s</a> ou <a href=\"%4$s\">mettre à jour automatiquement</a>."
+
+#: includes/admin/post-types.php:571
+msgid "Please add and configure new calendar first."
+msgstr "Cliquez sur « Ajouter » et configurez votre premier calendrier."
+
+#: includes/admin/updater.php:391
+msgid "You do not have permission to install plugin updates"
+msgstr "Vous n’avez pas les droits suffisants pour installer les mises à jour de l’extension."
+
+#: includes/admin/assets.php:179 includes/admin/updater.php:392
+msgid "Error"
+msgstr "Erreur"
+
+#: includes/admin/post-types.php:331
+msgid "Clone"
+msgstr "Cloner"
+
+#: includes/admin/post-types.php:406 includes/admin/post-types.php:502
+msgid "Clear cache"
+msgstr "Nettoyer le cache"
+
+#: includes/admin/post-types.php:415
+msgid "Cache cleared."
+msgstr "Le cache a été effacé."
+
+#: includes/admin/pages/connect/partials/render-connect-fields.php:79
+#: includes/admin/pages/connect/partials/render-connect-fields.php:80
+#: includes/admin/post-types.php:451
+msgid "Copy"
+msgstr "Copier"
+
+#: includes/admin/post-types.php:81
+msgid "Shortcode"
+msgstr "Code court"
+
+#: includes/admin/pages/system-status.php:571
+msgid "Platform:"
+msgstr "Plateforme :"
+
+#: includes/admin/post-types.php:79
+msgid "Events Source"
+msgstr "Source des évènements"
+
+#: includes/admin/metaboxes/settings.php:198 includes/admin/post-types.php:80
+#: includes/post-types.php:90 includes/post-types.php:91
+msgid "Calendar Type"
+msgstr "Type de calendrier"
+
+#: includes/admin/pages/system-status.php:585
+msgid "Browser"
+msgstr "Navigateur"
+
+#: includes/admin/pages/system-status.php:580
+msgid "IP Address"
+msgstr "Adresse IP"
+
+#: includes/admin/pages/system-status.php:569
+msgid "User Agent:"
+msgstr "Agent utilisateur :"
+
+#: includes/admin/pages/system-status.php:567
+msgid "Version:"
+msgstr "Version :"
+
+#: includes/admin/pages/system-status.php:479
+msgid "MySQL Version"
+msgstr "Version MySQL"
+
+#: includes/admin/pages/system-status.php:292
+msgid "Parent Theme"
+msgstr "Thème parent"
+
+#: includes/admin/pages/system-status.php:485
+msgid "Server Timezone"
+msgstr "Fuseau horaire du serveur"
+
+#. translators: %s: server timezone name
+#: includes/admin/pages/system-status.php:403
+msgid "Server default timezone is %s - it should be UTC"
+msgstr "Le fuseau horaire par défaut est %s - Cela devrait être UTC."
+
+#: includes/admin/pages/system-status.php:565
+msgid "Name:"
+msgstr "Nom :"
+
+#: includes/admin/pages/system-status.php:468
+msgid "Web Server"
+msgstr "Serveur web"
+
+#: includes/admin/pages/system-status.php:473
+msgid "PHP Version"
+msgstr "Version de PHP"
+
+#: includes/admin/pages/system-status.php:280
+msgid "Theme Information"
+msgstr "Information du Thème"
+
+#: includes/admin/pages/system-status.php:286
+msgid "Child Theme"
+msgstr "Thème enfant"
+
+#: includes/admin/pages/system-status.php:255
+#: includes/admin/pages/system-status.php:269
+#: includes/admin/pages/system-status.php:346
+msgid "Author"
+msgstr "Auteur"
+
+#. translators: %s: available theme version number
+#. translators: %s: available plugin version number
+#: includes/admin/pages/system-status.php:246
+#: includes/admin/pages/system-status.php:336
+msgid "%s is available"
+msgstr "%s est disponible"
+
+#: includes/admin/pages/system-status.php:253
+#: includes/admin/pages/system-status.php:267
+msgid "Name"
+msgstr "Nom"
+
+#: includes/admin/pages/system-status.php:181
+msgid "Locale"
+msgstr "Code local"
+
+#: includes/admin/pages/system-status.php:197
+msgid "Permalinks"
+msgstr "Permaliens"
+
+#: includes/admin/pages/system-status.php:191
+msgid "Multisite"
+msgstr "Multisite"
+
+#: includes/admin/pages/system-status.php:176
+#: includes/admin/pages/system-status.php:257
+#: includes/admin/pages/system-status.php:271
+#: includes/admin/pages/system-status.php:348
+msgid "Version"
+msgstr "Version"
+
+#: includes/admin/pages/system-status.php:161
+msgid "Site Name"
+msgstr "Nom du site"
+
+#: includes/admin/pages/system-status.php:166
+msgid "Home URL"
+msgstr "URL de l'accueil"
+
+#: includes/admin/pages/system-status.php:171
+msgid "Site URL"
+msgstr "URL du site"
+
+#. translators: 1: memory limit, 2: Codex URL for increasing PHP memory
+#: includes/admin/pages/system-status.php:142
+msgid "%1$s - It is recomendend to set memory to at least 64MB. See: <a href=\"%2$s\" target=\"_blank\">Increasing memory allocated to PHP</a>"
+msgstr "%1$s - Il est recommandé d&rsquo;allouer au moins 64MB à la mémoire. Voir : <a href=\"%2$s\" target=\"_blank\">Augmentation de la mémoire allouée à PHP</a>"
+
+#: includes/admin/pages/system-status.php:110
+msgid "Client Information"
+msgstr "Information client"
+
+#: includes/admin/pages/system-status.php:127
+#: includes/admin/pages/system-status.php:193
+#: includes/admin/pages/system-status.php:288
+#: includes/admin/pages/system-status.php:421
+#: includes/admin/pages/system-status.php:441
+#: includes/admin/pages/system-status.php:521
+#: includes/admin/pages/system-status.php:535
+#: includes/admin/pages/system-status.php:542
+msgid "No"
+msgstr "Non"
+
+#: includes/admin/pages/system-status.php:102
+msgid "Active Plugins"
+msgstr "Extensions activées"
+
+#: includes/admin/pages/system-status.php:106
+msgid "Server Environment"
+msgstr "Environnement serveur"
+
+#: includes/admin/pages/system-status.php:45
+msgid "System Report"
+msgstr "Rapport système"
+
+#: includes/admin/pages/system-status.php:94
+msgid "WordPress Installation"
+msgstr "Installation Wordpress"
+
+#: includes/admin/pages/licenses.php:33
+msgid "Add-on Licenses"
+msgstr "Licences des modules complémentaires"
+
+#: includes/admin/pages/add-ons.php:282 includes/admin/pages/licenses.php:64
+msgid "Delete your license keys"
+msgstr "Supprimer les clés de licence"
+
+#: includes/admin/pages/licenses.php:81
+msgid "Premium Add-on License Keys"
+msgstr "Clé de licence du module Premium."
+
+#: includes/admin/pages/system-status.php:72
+msgid "Please copy and paste this information when contacting support:"
+msgstr "Merci de copier/coller cette information quand vous contactez le support client :"
+
+#: includes/admin/pages/licenses.php:84
+msgid "Enter your add-on license keys below, making sure to activate each one to ensure they are valid."
+msgstr "Saisissez votre clé de licence de module ci-dessous, activez chacune d&rsquo;entre elles pour vous assurer de leur validité."
+
+#: includes/admin/pages/feeds.php:42
+msgid "Event Sources"
+msgstr "Sources d&rsquo;évènements"
+
+#: includes/admin/pages/system-status.php:81
+msgid "Download System Report"
+msgstr "Télécharger le rapport système"
+
+#: includes/admin/pages/system-status.php:77
+msgid "You can also download your information as a text file to attach, or simply view it below."
+msgstr "Vous pouvez également télécharger cette information en tant que fichier texte à joindre ou simplement le voir ci-dessous."
+
+#: includes/admin/pages/calendars.php:152
+msgid "Attach Calendars"
+msgstr "Joindre des calendriers"
+
+#: includes/admin/pages/calendars.php:153
+msgid "You can choose on which content types to add the ability to attach calendars."
+msgstr "Vous pouvez choisir sur quels types de contenu ajouter la possibilité de joindre des calendriers."
+
+#: includes/admin/pages/licenses.php:90
+msgid "Your license keys are used for access to automatic upgrades and premium support."
+msgstr "Vos clés de licence sont utilisées pour accéder à des mises à jour automatiques et à un support premium."
+
+#: includes/admin/pages/add-ons.php:277 includes/admin/pages/licenses.php:60
+msgid "WARNING: Are you sure you want to start over and delete all license keys from the settings?"
+msgstr "ATTENTION&nbsp;: Êtes vous certain de vouloir recommencer et de supprimer toutes les clés de licences des réglages&nbsp;?"
+
+#: includes/admin/pages/system-status.php:98
+msgid "Active Theme"
+msgstr "Thème actif"
+
+#: includes/admin/metaboxes/settings.php:1121
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/admin/metaboxes/settings.php:1159
+msgid "Hour(s)"
+msgstr "Heure(s)"
+
+#: includes/admin/metaboxes/settings.php:1164
+#: includes/calendars/admin/default-calendar-admin.php:210
+msgid "Day(s)"
+msgstr "Jour(s)"
+
+#: includes/admin/metaboxes/settings.php:1169
+#: includes/calendars/admin/default-calendar-admin.php:209
+msgid "Week(s)"
+msgstr "Semaine(s)"
+
+#: includes/admin/pages/advanced.php:64
+msgid "Installation"
+msgstr "Installation"
+
+#: includes/admin/pages/calendars.php:77
+#: includes/admin/views/page-misc-settings.php:18
+msgid "General"
+msgstr "Réglages généraux"
+
+#: includes/admin/metaboxes/settings.php:1154
+msgid "Minute(s)"
+msgstr "Minute(s)"
+
+#: includes/admin/pages/advanced.php:119
+msgid "Delete settings"
+msgstr "Effacer les réglages"
+
+#: includes/admin/pages/advanced.php:120
+msgid "Tick this option if you want to wipe this plugin settings from database when uninstalling."
+msgstr "Cliquez cette option si vous souhaitez supprimer les réglages de l’extension de la base de données lors de sa désinstallation."
+
+#: includes/admin/pages/advanced.php:131
+msgid "Erase calendar data"
+msgstr "Effacer les données du calendrier"
+
+#: includes/admin/metaboxes/settings.php:1110
+msgid "Some calendars may use this setting to display the start of the week. It is recommended to keep the site default setting."
+msgstr "Certains calendriers peuvent utiliser ce paramétrage pour afficher le début de la semaine. Il est recommandé d&rsquo;utiliser le paramétrage par défaut du site."
+
+#: includes/admin/pages/advanced.php:67
+msgid "Manage your data (plugin settings and saved calendars)."
+msgstr "Gérer vos données (réglage extension et calendriers enregistrés)"
+
+#: includes/admin/pages/advanced.php:132
+msgid "By default your data will be retained in database even after uninstall. Tick this option if you want to delete all your calendar data when uninstalling."
+msgstr "Par défaut, vos données restent dans la base de donner même après la désinstallation. Cliquez sur cette option si vous voulez effacer toutes les données du calendrier lors de la désinstallation."
+
+#: includes/admin/metaboxes/settings.php:613
+msgid "Miscellaneous"
+msgstr "Option diverses"
+
+#: includes/admin/metaboxes/settings.php:450
+msgid "Specific date"
+msgstr "Date spécifique"
+
+#: includes/admin/metaboxes/settings.php:462
+msgid "The calendar default opening date. It will automatically adapt based on the chosen calendar type."
+msgstr "La date d’ouverture par défaut du calendrier. S’adapte automatiquement au type de calendrier choisi."
+
+#: includes/admin/metaboxes/settings.php:846
+#: includes/admin/metaboxes/settings.php:898
+#: includes/admin/metaboxes/settings.php:1020
+#: includes/admin/metaboxes/settings.php:1095
+msgctxt "Use a custom setting"
+msgid "Custom"
+msgstr "Personnaliser"
+
+#: includes/admin/metaboxes/settings.php:904
+#: includes/admin/metaboxes/settings.php:1026
+msgid "Custom (PHP format)"
+msgstr "Personnalisé (Format PHP)"
+
+#: includes/admin/metaboxes/settings.php:573
+msgid "Weeks(s) after start date"
+msgstr "Semaine(s) suivante(s)"
+
+#: includes/admin/metaboxes/settings.php:699
+msgid "Remove the navigation arrows and fix the calendar view to its initial state."
+msgstr "Retirer les flèches de navigation et fixer la vue du calendrier à son état initial."
+
+#: includes/admin/metaboxes/settings.php:516
+msgid "Month(s) before start date"
+msgstr "Mois avant la date de début"
+
+#: includes/admin/metaboxes/settings.php:498
+msgid "Same as start date"
+msgstr "Identique à la date de début"
+
+#: includes/admin/metaboxes/settings.php:522
+msgid "Year(s) before start date"
+msgstr "Année(s) avant la date de début"
+
+#: includes/admin/metaboxes/settings.php:561
+msgid "Day end of start date"
+msgstr "Fin de la journée de la date de début"
+
+#: includes/admin/metaboxes/settings.php:567
+msgid "Day(s) after start date"
+msgstr "Jour(s) après la date de début"
+
+#: includes/admin/metaboxes/settings.php:579
+msgid "Month(s) after start date"
+msgstr "Mois après la date de début"
+
+#: includes/admin/metaboxes/settings.php:585
+msgid "Year(s) after start date"
+msgstr "Année(s) après la date de début"
+
+#. translators: %s: link to PHP date format documentation
+#: includes/admin/metaboxes/settings.php:936
+msgid "Enter a date format using %s values."
+msgstr "Saisissez un format de date en utilisant les valeurs %s"
+
+#: includes/admin/metaboxes/settings.php:963
+msgid "Used to divide date and time when both are shown."
+msgstr "Utilisé pour séparer date et heure quand elles sont affichées ensemble."
+
+#: includes/admin/metaboxes/settings.php:588
+msgid "Set the date for the latest possible event to show on calendar. There will not be events after this date."
+msgstr "Définir la date pour afficher le dernier évènement à afficher du calendrier. Il n&rsquo;y aura pas d'évènement affiché après cette date."
+
+#: includes/admin/metaboxes/settings.php:718
+msgid "Some calendars may display a message when no events are found. You can change the default message here."
+msgstr "Certains calendriers peuvent afficher un message quand aucun évènement n’est trouvé. Vous pouvez modifier ce message par défaut ici."
+
+#: includes/admin/metaboxes/settings.php:525
+msgid "Set the date for the earliest possible event to show in calendar. There will not be events before this date."
+msgstr "Définir la date du premier évènement à afficher dans le calendrier. Il n&rsquo;y aura pas d&rsquo;évènement avant cette date."
+
+#: includes/admin/metaboxes/settings.php:1029
+msgid "This option sets how calendars display event times. It is recommended to keep your site default setting."
+msgstr "Cette option définit l&rsquo;affichage des heures des évènements. Il est recommandé de laisser le réglage par défaut de votre site."
+
+#. translators: %s: link to PHP date format documentation
+#: includes/admin/metaboxes/settings.php:1058
+msgid "Enter a time format using %s values."
+msgstr "Saisir un format d&rsquo;heure en utilisant les valeurs %s."
+
+#: includes/admin/metaboxes/settings.php:504
+msgid "Day(s) before start date"
+msgstr "Jour(s) avant la date de début"
+
+#: includes/admin/metaboxes/settings.php:510
+msgid "Week(s) before start date"
+msgstr "Semaine(s) précédente(s)"
+
+#: includes/admin/metaboxes/settings.php:907
+msgid "This option sets how calendars display event dates. It is recommended to keep your site default setting."
+msgstr "Cette option définit l’affichage des évènements. Il est recommandé de laisser le réglage par défaut de votre site."
+
+#: includes/admin/metaboxes/settings.php:798
+msgid "Date and Time"
+msgstr "Date et heure"
+
+#: includes/admin/metaboxes/settings.php:405
+msgid "This month"
+msgstr "Mois en cours"
+
+#: includes/admin/metaboxes/settings.php:428
+msgid "This year"
+msgstr "Année en cours"
+
+#: includes/admin/metaboxes/settings.php:443
+msgid "Other"
+msgstr "Autres options"
+
+#: includes/admin/metaboxes/settings.php:366
+msgid "Day(s) before today"
+msgstr "Jour(s) avant aujourd’hui"
+
+#: includes/admin/metaboxes/settings.php:373
+msgid "Day(s) after today"
+msgstr "Jour(s) après aujourd’hui"
+
+#: includes/admin/metaboxes/settings.php:396
+msgid "Week(s) after current"
+msgstr "Semaine(s) suivante(s)"
+
+#: includes/admin/metaboxes/settings.php:389
+msgid "Week(s) before current"
+msgstr "Semaine(s) précédente(s)"
+
+#: includes/admin/metaboxes/settings.php:412
+msgid "Month(s) before current"
+msgstr "Mois avant le mois en cours"
+
+#: includes/admin/metaboxes/settings.php:419
+msgid "Month(s) after current"
+msgstr "Mois après le mois en cours"
+
+#: includes/admin/metaboxes/settings.php:434
+msgid "Year(s) before current"
+msgstr "Année(s) avant l’année en cours"
+
+#: includes/admin/metaboxes/settings.php:441
+msgid "Year(s) after current"
+msgstr "Année(s) après l’année en cours"
+
+#: includes/admin/metaboxes/settings.php:382
+msgid "This week"
+msgstr "Semaine en cours"
+
+#: includes/admin/metaboxes/settings.php:359
+msgid "Now"
+msgstr "Maintenant"
+
+#: includes/admin/metaboxes/settings.php:356
+#: includes/calendars/admin/default-calendar-admin.php:371
+msgid "Today"
+msgstr "Aujourd&rsquo;hui"
+
+#: includes/admin/metaboxes/settings.php:250 includes/post-types.php:310
+msgid "Events"
+msgstr "Évènements"
+
+#: includes/admin/metaboxes/settings.php:267
+#: includes/admin/pages/advanced.php:33
+msgid "Advanced"
+msgstr "Avancée"
+
+#: includes/admin/metaboxes/settings.php:220
+msgid "View to display"
+msgstr "Vue à afficher"
+
+#: includes/admin/metaboxes/settings.php:256
+msgid "Appearance"
+msgstr "Apparence"
+
+#: includes/admin/metaboxes/settings.php:217
+msgid "View"
+msgstr "Vues"
+
+#: includes/admin/metaboxes/settings.php:200
+msgid "Calendar to use"
+msgstr "Calendrier à utiliser"
+
+#: includes/admin/meta-boxes.php:124
+msgid "Calendar Shortcode"
+msgstr "Code court du calendrier"
+
+#: includes/admin/meta-boxes.php:90
+msgid "Calendar Settings"
+msgstr "Réglages du calendrier"
+
+#: includes/admin/meta-boxes.php:145
+msgid "Attach Calendar"
+msgstr "Joindre un calendrier"
+
+#: includes/admin/metaboxes/settings.php:169
+msgid "Event Source"
+msgstr "Source d&rsquo;évènements"
+
+#: includes/admin/metaboxes/settings.php:172
+msgctxt "From which calendar source to load events from"
+msgid "Get events from"
+msgstr "Collecter les évènements de"
+
+#: includes/post-types.php:258 includes/post-types.php:287
+#: includes/widgets/calendar.php:128
+msgid "Calendar"
+msgstr "Calendrier"
+
+#: includes/admin/menus.php:214 includes/admin/pages/calendars.php:43
+#: includes/post-types.php:257
+msgid "Calendars"
+msgstr "Calendriers"
+
+#: includes/admin/pages/connect/partials/helpful-links.php:47
+msgid "Support"
+msgstr "Support"
+
+#: includes/admin/menus.php:165 includes/admin/menus.php:166
+#: includes/admin/menus.php:241 includes/admin/pages/add-ons.php:31
+msgid "Add-ons"
+msgstr "Modules"
+
+#: includes/admin/menus.php:177 includes/admin/menus.php:178
+#: includes/admin/views/page-tools.php:12
+msgid "Tools"
+msgstr "Outils"
+
+#: includes/admin/fields/license.php:151
+msgid "(active)"
+msgstr "(actif)"
+
+#: includes/admin/menus.php:153 includes/admin/menus.php:154
+msgid "Settings"
+msgstr "Réglages"
+
+#: includes/admin/fields/license.php:140
+msgid "Activate"
+msgstr "Activée"
+
+#: includes/admin/fields/datetime-format.php:307
+msgid "Hours"
+msgstr "Horaires"
+
+#: includes/admin/fields/datetime-format.php:339
+msgid "Minutes"
+msgstr "Minutes"
+
+#: includes/admin/fields/datetime-format.php:388
+msgctxt "A character to separate two elements"
+msgid "Divider"
+msgstr "Séparateur"
+
+#: includes/admin/fields/datetime-format.php:362
+msgid "Meridiem"
+msgstr "Midi"
+
+#: includes/admin/fields/license.php:125
+msgid "Deactivate"
+msgstr "Désactiver"
+
+#: includes/admin/fields/datetime-format.php:249
+msgid "Month"
+msgstr "Mois"
+
+#: includes/admin/fields/datetime-format.php:281
+msgid "Year"
+msgstr "Année"
+
+#: includes/admin/fields/datetime-format.php:197
+msgid "Weekday"
+msgstr "Jour de la semaine"
+
+#: includes/admin/fields/datetime-format.php:223
+msgid "Day"
+msgstr "Jour"
+
+#: includes/admin/fields/datetime-format.php:95
+#: includes/admin/metaboxes/settings.php:913
+#: includes/admin/metaboxes/settings.php:942
+#: includes/admin/metaboxes/settings.php:1035
+#: includes/admin/metaboxes/settings.php:1064
+msgid "Preview"
+msgstr "Prévisualiser"
+
+#: includes/admin/ajax.php:346
+msgid "License key is invalid."
+msgstr "Clé de licence non valide."
+
+#: includes/admin/ajax.php:293
+msgid "Add-on unspecified or invalid action."
+msgstr "Module non spécifié ou action invalide."
+
+#. translators: %s: error details
+#: includes/admin/ajax.php:246 includes/admin/ajax.php:277
+#: includes/admin/ajax.php:283 includes/admin/ajax.php:387
+#: includes/admin/ajax.php:394
+msgid "An error occurred: %s"
+msgstr "Une erreur s’est produite&nbsp;: %s"
+
+#. translators: %s: error message
+#: includes/admin/ajax.php:327
+msgid "There was an error processing your request: %s"
+msgstr "Une erreur s’est produite lors de votre requête&nbsp;: %s"
+
+#: includes/post-types.php:262
+msgid "Add New"
+msgstr "Ajouter"
+
+#: includes/calendars/default-calendar.php:130
+#: includes/calendars/views/default-calendar-list.php:116
+msgid "List"
+msgstr "Liste"
+
+#: includes/admin/metaboxes/settings.php:950
+msgid "Separator"
+msgstr "Séparateur"
+
+#: includes/admin/metaboxes/sc-event-details.php:73
+#: includes/admin/post-types.php:156
+msgid "Location"
+msgstr "Lieu"
+
+#: includes/frontend/sc-event-single.php:533
+msgid "Description"
+msgstr "Description"
+
+#: includes/admin/fields/checkbox.php:91
+#: includes/admin/pages/system-status.php:129
+#: includes/admin/pages/system-status.php:132
+#: includes/admin/pages/system-status.php:193
+#: includes/admin/pages/system-status.php:288
+#: includes/admin/pages/system-status.php:418
+#: includes/admin/pages/system-status.php:438
+#: includes/admin/pages/system-status.php:493
+#: includes/admin/pages/system-status.php:520
+#: includes/admin/pages/system-status.php:535
+#: includes/admin/pages/system-status.php:541
+msgid "Yes"
+msgstr "Oui"
+
+#: includes/admin/pages/connect/partials/helpful-links.php:33
+msgid "Documentation"
+msgstr "Documentation"
+
+#: includes/admin/metaboxes/settings.php:804
+#: includes/admin/pages/system-status.php:186
+msgid "Timezone"
+msgstr "Fuseau horaire"
+
+#: includes/admin/metaboxes/settings.php:828
+#: includes/admin/metaboxes/settings.php:892
+#: includes/admin/metaboxes/settings.php:1014
+#: includes/admin/metaboxes/settings.php:1090
+msgctxt "Use this site default setting"
+msgid "Site default"
+msgstr "Site par défaut"
+
+#: includes/feeds/google.php:119 includes/functions/admin.php:272
+#: includes/objects.php:47
+msgid "Google Calendar"
+msgstr "Calendrier Google"
+
+#: includes/widgets/calendar.php:140
+msgid "Title:"
+msgstr "Titre :"
+
+#: includes/calendars/default-calendar.php:129
+#: includes/calendars/views/default-calendar-grid.php:98
+msgid "Grid"
+msgstr "Grille"
+
+#: includes/feeds/admin/google-admin.php:113 includes/functions/admin.php:278
+msgid "Google API Key"
+msgstr "Clé de l’API Google"
+
+#: includes/admin/post-types.php:337
+msgid "Clear Cache"
+msgstr "Vider le cache"
+
+#: includes/calendars/views/default-calendar-list.php:215
+#: includes/calendars/views/default-calendar-list.php:218
+msgid "Previous"
+msgstr "Précédent"
+
+#: includes/admin/post-types.php:551
+msgid "Add a calendar to your post."
+msgstr "Ajouter un calendrier à votre article."
+
+#: includes/admin/post-types.php:565
+msgid "Insert Calendar"
+msgstr "Insérer un calendrier"
+
+#: includes/admin/post-types.php:530 includes/admin/post-types.php:550
+msgid "Add Calendar"
+msgstr "Ajouter un calendrier"
+
+#: includes/admin/post-types.php:570
+msgid "Could not find any calendars to add to this post."
+msgstr "Impossible de trouver un calendrier à ajouter à cet article."
+
+#: includes/calendars/views/default-calendar-list.php:240
+#: includes/calendars/views/default-calendar-list.php:243
+msgid "Next"
+msgstr "Suivant"
