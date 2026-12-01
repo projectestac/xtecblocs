@@ -1,0 +1,322 @@
+# Translation of Themes - Fukasawa in Galician
+# This file is distributed under the same license as the Themes - Fukasawa package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-02-25 14:45:24+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: gl_ES\n"
+"Project-Id-Version: Themes - Fukasawa\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Fukasawa is a minimal masonry style blog theme for photographers and collectors. It features responsive & retina-ready design, Block Editor support, support for the image, gallery and video post formats, two custom widgets, an archive page template, a gallery slideshow, custom accent color support, custom logo support, editor styles, and much more. Demo: https://andersnoren.se/themes/fukasawa/"
+msgstr "Fukasawa é un tema de estilo minimalista e con deseño de muro para fotógrafos e coleccionistas. Ofrece un deseño adaptable e preparado para pantallas Retina compatible con Gutengerg, compatible con formatos de entradas para imaxes, galerías e vídeos, dous widgets personalizados, un modelo para a páxina de arquivos, presentación de galerías, compatible con logotipos e cores personalizadas, editor de estilos e moito máis. Demostración: https://andersnoren.se/themes/fukasawa/"
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Fukasawa"
+msgstr "Fukasawa"
+
+#: index.php:78
+msgid "We couldn't find any results for your search query. You can give it another try through the search form below."
+msgstr "Non puidemos encontrar ningún resultado para a túa busca. Podes volver a intentalo a través do seguinte formulario."
+
+#: header.php:22
+msgid "Skip to the content"
+msgstr "Saltar ao contido"
+
+#: functions.php:532
+msgctxt "Short name of the larger font size in the Gutenberg editor."
+msgid "XL"
+msgstr "XL"
+
+#: functions.php:531
+msgctxt "Name of the larger font size in Gutenberg"
+msgid "Larger"
+msgstr "Máis grande"
+
+#: functions.php:526
+msgctxt "Short name of the large font size in the Gutenberg editor."
+msgid "L"
+msgstr "L"
+
+#: functions.php:525
+msgctxt "Name of the large font size in Gutenberg"
+msgid "Large"
+msgstr "Grande"
+
+#: functions.php:520
+msgctxt "Short name of the regular font size in the Gutenberg editor."
+msgid "M"
+msgstr "M"
+
+#: functions.php:519
+msgctxt "Name of the regular font size in Gutenberg"
+msgid "Regular"
+msgstr "Normal"
+
+#: functions.php:514
+msgctxt "Short name of the small font size in the Gutenberg editor."
+msgid "S"
+msgstr "S"
+
+#: functions.php:513
+msgctxt "Name of the small font size in Gutenberg"
+msgid "Small"
+msgstr "Pequeno"
+
+#: functions.php:503
+msgctxt "Name of the white color in the Gutenberg palette"
+msgid "White"
+msgstr "Branco"
+
+#: functions.php:498
+msgctxt "Name of the light gray color in the Gutenberg palette"
+msgid "Light Gray"
+msgstr "Gris claro"
+
+#: functions.php:493
+msgctxt "Name of the medium gray color in the Gutenberg palette"
+msgid "Medium Gray"
+msgstr "Gris medio"
+
+#: functions.php:488
+msgctxt "Name of the dark gray color in the Gutenberg palette"
+msgid "Dark Gray"
+msgstr "Gris oscuro"
+
+#: functions.php:483
+msgctxt "Name of the black color in the Gutenberg palette"
+msgid "Black"
+msgstr "Negro"
+
+#: functions.php:478
+msgctxt "Name of the accent color in the Gutenberg palette"
+msgid "Accent"
+msgstr "Acento"
+
+#: index.php:17 index.php:21
+msgid "Page %1$s of %2$s"
+msgstr "Páxina %1$s de %2$s"
+
+#: singular.php:83 singular.php:128
+msgid "Edit post"
+msgstr "Editar entrada"
+
+#: index.php:15
+msgctxt "Variable: search query text"
+msgid "Search results: \"%s\""
+msgstr "Resultados da busca: \"%s\""
+
+#: comments.php:37
+msgid "%s Pingback"
+msgid_plural "%s Pingbacks"
+msgstr[0] "%s Pingback"
+msgstr[1] "%s Pingbacks"
+
+#: comments.php:19
+msgid "%s Comment"
+msgid_plural "%s Comments"
+msgstr[0] "%s Comentario"
+msgstr[1] "%s Comentarios"
+
+#: widgets/recent-posts.php:10
+msgid "Recent Posts"
+msgstr "Artigos recentes"
+
+#: widgets/recent-comments.php:10
+msgid "Recent Comments"
+msgstr "Comentarios recentes"
+
+#. Template Name of the theme
+msgid "Archive Template"
+msgstr "Plantilla de arquivo"
+
+#: widgets/recent-posts.php:144
+msgid "Number of posts to display:"
+msgstr "Número de entradas a amosar:"
+
+#: widgets/recent-posts.php:8
+msgid "Displays recent blog entries."
+msgstr "Amosa as entradas de blog recentes"
+
+#: widgets/recent-comments.php:97 widgets/recent-posts.php:146
+msgid "Defaults to 5 if empty"
+msgstr "Se está baleiro, o valor por defecto é 5"
+
+#: widgets/recent-comments.php:95
+msgid "Number of comments to display:"
+msgstr "Número de comentarios a amosar:"
+
+#: widgets/recent-comments.php:8
+msgid "Displays recent comments with user avatars."
+msgstr "Amosa comentarios recentes cos avatares dos usuarios."
+
+#: widgets/recent-comments.php:90 widgets/recent-posts.php:139
+msgid "Title:"
+msgstr "Título:"
+
+#: template-parts/archive-list.php:70
+msgid "Archives by Day"
+msgstr "Arquivo diario"
+
+#: template-parts/archive-list.php:64
+msgid "Archives by Month"
+msgstr "Arquivo mensual"
+
+#: template-parts/archive-list.php:58
+msgid "Archives by Year"
+msgstr "Arquivo anual"
+
+#: template-parts/archive-list.php:52
+msgid "Contributors"
+msgstr "Contribuíntes"
+
+#: template-parts/archive-list.php:37
+msgid "Tags"
+msgstr "Etiquetas"
+
+#: template-parts/archive-list.php:31
+msgid "Categories"
+msgstr "Categorías"
+
+#: template-parts/archive-list.php:11
+msgid "Posts"
+msgstr "Artigos"
+
+#: singular.php:156
+msgid "Next post"
+msgstr "Artigo seguinte"
+
+#: singular.php:150
+msgid "Previous post"
+msgstr "Entrada anterior"
+
+#: singular.php:121
+msgid "In"
+msgstr "en"
+
+#: singular.php:98
+msgid "Pages:"
+msgstr "Páxinas:"
+
+#: image.php:43
+msgid "Resolution:"
+msgstr "Resolución:"
+
+#: image.php:37
+msgid "Uploaded by"
+msgstr "Subido por"
+
+#: header.php:120
+msgid "Theme by"
+msgstr "Tema de"
+
+#: header.php:119
+msgid "Powered by"
+msgstr "Creado con"
+
+#: header.php:102
+msgid "Close"
+msgstr "Pechar"
+
+#: header.php:101
+msgid "Menu"
+msgstr "Menú"
+
+#: inc/classes/class-fukasawa-customize.php:23
+msgid "Accent Color"
+msgstr "Cor de énfase"
+
+#: inc/classes/class-fukasawa-customize.php:40
+msgid "Upload a logo to replace the default site title in the sidebar/header"
+msgstr "Subir un logotipo que substitúa ao título por defecto do sitio na barra lateral/cabeceira do tema"
+
+#: inc/classes/class-fukasawa-customize.php:38
+#: inc/classes/class-fukasawa-customize.php:48
+msgid "Logo"
+msgstr "Logo"
+
+#: functions.php:437
+msgid "Reply"
+msgstr "Responder"
+
+#: functions.php:429
+msgid "Your comment is awaiting moderation."
+msgstr "O teu comentario está pendente de moderación."
+
+#: functions.php:391 functions.php:444
+msgid "Edit"
+msgstr "Editar"
+
+#: functions.php:391
+msgid "Pingback:"
+msgstr "Pingback: "
+
+#: functions.php:144
+msgid "Widgets in this area will be shown in the sidebar."
+msgstr "Os widgets nesta zona aparecerán na barra lateral."
+
+#: functions.php:142
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: functions.php:48
+msgid "Primary Menu"
+msgstr "Menú principal"
+
+#: content.php:52
+msgid "View"
+msgstr "Amosar"
+
+#: comments.php:58
+msgid "Newer"
+msgstr "máis recentes"
+
+#: comments.php:54 comments.php:58
+msgid "Comments"
+msgstr "Comentarios"
+
+#: comments.php:54
+msgid "Older"
+msgstr "máis antigos"
+
+#: pagination.php:4
+msgid "Newer posts"
+msgstr "Artigos seguintes"
+
+#: pagination.php:3
+msgid "Older posts"
+msgstr "Artigos antigos"
+
+#: 404.php:15
+msgid "It seems like you have tried to open a page that doesn't exist. It could have been deleted, moved, or it never existed at all. You are welcome to search for what you are looking for with the form below."
+msgstr "Parece que intentaches abrir unha páxina que non existe, ou talvez, fora borrada ou movida. Pode que atopes o que buscas usando o formulario de abaixo."
+
+#: 404.php:10
+msgid "Error 404"
+msgstr "Erro 404"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://andersnoren.se"
+msgstr "https://andersnoren.se"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "Anders Norén"
+msgstr "Anders Norén"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://andersnoren.se/teman/fukasawa-wordpress-theme/"
+msgstr "https://andersnoren.se/teman/fukasawa-wordpress-theme/"
