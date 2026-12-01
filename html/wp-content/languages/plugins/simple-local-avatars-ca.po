@@ -1,0 +1,276 @@
+# Copyright (C) 2026 10up
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Simple Local Avatars 2.8.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simple-local-avatars\n"
+"Last-Translator: XTEC\n"
+"Language-Team: Catalan\n"
+"Language: ca\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T19:53:15+01:00\n"
+"PO-Revision-Date: 2026-12-01 20:00+0100\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: simple-local-avatars\n"
+
+#. Plugin Name of the plugin
+#: simple-local-avatars.php
+msgid "Simple Local Avatars"
+msgstr "Simple Local Avatars"
+
+#. Plugin URI of the plugin
+#: simple-local-avatars.php
+msgid "https://10up.com/plugins/simple-local-avatars-wordpress/"
+msgstr ""
+
+#. Description of the plugin
+#: simple-local-avatars.php
+msgid "Adds an avatar upload field to user profiles. Generates requested sizes on demand, just like Gravatar! Simple and lightweight."
+msgstr "Afegeix al perfil dels usuaris un camp per pujar un avatar. Genera les mides que calen quan es demanen, com el Gravatar. Senzilla i lleugera."
+
+#. Author of the plugin
+#: simple-local-avatars.php
+msgid "10up"
+msgstr ""
+
+#. Author URI of the plugin
+#: simple-local-avatars.php
+msgid "https://10up.com"
+msgstr ""
+
+#: includes/class-simple-local-avatars.php:142
+msgid "Default Crop"
+msgstr "Retall per defecte"
+
+#: includes/class-simple-local-avatars.php:254
+msgid "Settings"
+msgstr "Configuració"
+
+#: includes/class-simple-local-avatars.php:529
+msgid "Avatar photo"
+msgstr "Foto de l'avatar"
+
+#. translators: Content suitability rating: https://en.wikipedia.org/wiki/Motion_Picture_Association_of_America_film_rating_system
+#: includes/class-simple-local-avatars.php:614
+msgid "G &#8212; Suitable for all audiences"
+msgstr "G &#8212; Apte per a tots els públics"
+
+#. translators: Content suitability rating: https://en.wikipedia.org/wiki/Motion_Picture_Association_of_America_film_rating_system
+#: includes/class-simple-local-avatars.php:616
+msgid "PG &#8212; Possibly offensive, usually for audiences 13 and above"
+msgstr "PG &#8212; Possiblement ofensiu, normalment per a més grans de 13 anys"
+
+#. translators: Content suitability rating: https://en.wikipedia.org/wiki/Motion_Picture_Association_of_America_film_rating_system
+#: includes/class-simple-local-avatars.php:618
+msgid "R &#8212; Intended for adult audiences above 17"
+msgstr "R &#8212; Per a públic adult, més grans de 17 anys"
+
+#. translators: Content suitability rating: https://en.wikipedia.org/wiki/Motion_Picture_Association_of_America_film_rating_system
+#: includes/class-simple-local-avatars.php:620
+msgid "X &#8212; Even more mature than above"
+msgstr "X &#8212; Encara més adult que l'anterior"
+
+#: includes/class-simple-local-avatars.php:642
+msgid "Local Avatars Only"
+msgstr "Només avatars locals"
+
+#: includes/class-simple-local-avatars.php:649
+#: includes/class-simple-local-avatars.php:759
+msgid "Only allow local avatars (still uses Gravatar for default avatars)"
+msgstr "Permet només avatars locals (els avatars per defecte continuen sent del Gravatar)"
+
+#: includes/class-simple-local-avatars.php:654
+msgid "Local Upload Permissions"
+msgstr "Permisos per pujar avatars locals"
+
+#: includes/class-simple-local-avatars.php:661
+#: includes/class-simple-local-avatars.php:774
+msgid "Only allow users with file upload capabilities to upload local avatars (Authors and above)"
+msgstr "Permet pujar avatars locals només als usuaris que poden pujar fitxers (autors i superiors)"
+
+#: includes/class-simple-local-avatars.php:668
+#: includes/class-simple-local-avatars.php:782
+msgid "Shared network avatars"
+msgstr "Avatars compartits a la xarxa"
+
+#: includes/class-simple-local-avatars.php:675
+#: includes/class-simple-local-avatars.php:789
+msgid "Uploaded avatars will be shared across the entire network, instead of being unique per site"
+msgstr "Els avatars pujats es comparteixen a tota la xarxa, en lloc de ser diferents a cada lloc"
+
+#: includes/class-simple-local-avatars.php:690
+msgid "Migrate Other Local Avatars"
+msgstr "Migra altres avatars locals"
+
+#: includes/class-simple-local-avatars.php:697
+msgid "Clear local avatar cache"
+msgstr "Buida la memòria cau dels avatars locals"
+
+#: includes/class-simple-local-avatars.php:703
+msgid "Clear cache of stored avatars"
+msgstr "Buida la memòria cau dels avatars desats"
+
+#: includes/class-simple-local-avatars.php:736
+msgid "Simple Local Avatars Settings"
+msgstr "Configuració de Simple Local Avatars"
+
+#: includes/class-simple-local-avatars.php:740
+#: includes/class-simple-local-avatars.php:744
+msgid "Mode"
+msgstr "Mode"
+
+#: includes/class-simple-local-avatars.php:745
+msgid "Default to the settings below when creating a new site"
+msgstr "Fes servir la configuració següent per defecte en crear un lloc nou"
+
+#: includes/class-simple-local-avatars.php:746
+msgid "Enforce the settings below across all sites"
+msgstr "Aplica la configuració següent a tots els llocs"
+
+#: includes/class-simple-local-avatars.php:752
+msgid "Local avatars only"
+msgstr "Només avatars locals"
+
+#: includes/class-simple-local-avatars.php:767
+msgid "Local upload permissions"
+msgstr "Permisos per pujar avatars locals"
+
+#: includes/class-simple-local-avatars.php:874
+msgid "Set as avatar"
+msgstr "Estableix com a avatar"
+
+#: includes/class-simple-local-avatars.php:875
+msgid "Select avatar and Crop"
+msgstr "Selecciona l'avatar i retalla'l"
+
+#: includes/class-simple-local-avatars.php:880
+msgid "Something went wrong while clearing cache, please try again."
+msgstr "S'ha produït un error en buidar la memòria cau. Torneu-ho a provar."
+
+#: includes/class-simple-local-avatars.php:881
+msgid "Choose default avatar"
+msgstr "Trieu l'avatar per defecte"
+
+#: includes/class-simple-local-avatars.php:882
+#: includes/class-simple-local-avatars.php:1784
+msgid "Number of avatars successfully migrated from WP User Avatar"
+msgstr "Nombre d'avatars migrats correctament del WP User Avatar"
+
+#: includes/class-simple-local-avatars.php:883
+#: includes/class-simple-local-avatars.php:1778
+msgid "No avatars were migrated from WP User Avatar."
+msgstr "No s'ha migrat cap avatar del WP User Avatar."
+
+#: includes/class-simple-local-avatars.php:884
+msgid "Migration in progress."
+msgstr "S'està fent la migració."
+
+#: includes/class-simple-local-avatars.php:933
+msgid "Clear cache"
+msgstr "Buida la memòria cau"
+
+#: includes/class-simple-local-avatars.php:945
+msgid "Simple Local Avatar settings are currently enforced across all sites on the network."
+msgstr "Ara mateix, la configuració de Simple Local Avatars s'aplica a tots els llocs de la xarxa."
+
+#: includes/class-simple-local-avatars.php:958
+msgid "Migrate avatars from WP User Avatar to Simple Local Avatars"
+msgstr "Migra els avatars del WP User Avatar a Simple Local Avatars"
+
+#: includes/class-simple-local-avatars.php:970
+msgid "Avatar"
+msgstr "Avatar"
+
+#: includes/class-simple-local-avatars.php:974
+msgid "Upload Avatar"
+msgstr "Puja un avatar"
+
+#: includes/class-simple-local-avatars.php:1010
+msgid "Choose an image from your computer:"
+msgstr "Trieu una imatge de l'ordinador:"
+
+#: includes/class-simple-local-avatars.php:1016
+msgid "Choose from Media Library"
+msgstr "Tria de la mediateca"
+
+#: includes/class-simple-local-avatars.php:1019
+msgid "Remove local avatar"
+msgstr "Elimina l'avatar local"
+
+#: includes/class-simple-local-avatars.php:1025
+msgid "No local avatar is set. Set up your avatar at Gravatar.com."
+msgstr "No hi ha cap avatar local. Podeu configurar el vostre avatar a Gravatar.com."
+
+#: includes/class-simple-local-avatars.php:1027
+msgid "You do not have media management permissions. To change your local avatar, contact the blog administrator."
+msgstr "No teniu permisos per gestionar fitxers multimèdia. Per canviar l'avatar local, contacteu amb l'administrador del bloc."
+
+#: includes/class-simple-local-avatars.php:1036
+#: includes/class-simple-local-avatars.php:1039
+msgid "Rating"
+msgstr "Classificació"
+
+#: includes/class-simple-local-avatars.php:1049
+msgid "If the local avatar is inappropriate for this site, Gravatar will be attempted."
+msgstr "Si l'avatar local no és adequat per a aquest lloc, es provarà el Gravatar."
+
+#: includes/class-simple-local-avatars.php:1118
+msgid "Only images can be uploaded as an avatar"
+msgstr "Com a avatar només es poden pujar imatges"
+
+#. translators: %s: Formatted size.
+#: includes/class-simple-local-avatars.php:1126
+#, php-format
+msgid "Max allowed avatar size is %s"
+msgstr "La mida màxima permesa de l'avatar és %s"
+
+#: includes/class-simple-local-avatars.php:1161
+msgid "There was an error uploading the avatar:"
+msgstr "S'ha produït un error en pujar l'avatar:"
+
+#: includes/class-simple-local-avatars.php:1201
+msgid "You do not have permission to edit this user."
+msgstr "No teniu permís per editar aquest usuari."
+
+#: includes/class-simple-local-avatars.php:1377
+msgid "Request did not contain a valid media_id field."
+msgstr "La sol·licitud no contenia un camp media_id vàlid."
+
+#: includes/class-simple-local-avatars.php:1388
+msgid "Media ID did not match a valid attachment."
+msgstr "L'identificador del fitxer multimèdia no correspon a cap adjunt vàlid."
+
+#: includes/class-simple-local-avatars.php:1393
+msgid "This attachment was not uploaded by this user."
+msgstr "Aquest adjunt no l'ha pujat aquest usuari."
+
+#. translators: 1: Offset, 2: Total users
+#: includes/class-simple-local-avatars.php:1519
+#, php-format
+msgid "Processing %1$s/%2$s users..."
+msgstr "S'estan processant els usuaris %1$s/%2$s…"
+
+#. translators: %s Total users
+#: includes/class-simple-local-avatars.php:1532
+#, php-format
+msgid "Completed clearing cache for all %s user(s) avatars."
+msgstr "S'ha buidat la memòria cau dels avatars de tots els usuaris (%s)."
+
+#: includes/class-simple-local-avatars.php:1590
+msgid "Choose Default Avatar"
+msgstr "Trieu l'avatar per defecte"
+
+#: includes/class-simple-local-avatars.php:1591
+msgid "Note that this avatar needs to be publicly available or a broken image will be shown."
+msgstr "Tingueu en compte que aquest avatar ha de ser accessible públicament. Si no ho és, es mostrarà una imatge trencada."
+
+#: includes/class-simple-local-avatars.php:1721
+msgid "You do not have sufficient permissions to access this page."
+msgstr "No teniu permisos suficients per accedir a aquesta pàgina."
+
+#: includes/class-simple-local-avatars.php:1770
+msgid "Do you want to migrate avatars from WP User Avatar?"
+msgstr "Voleu migrar els avatars del WP User Avatar?"
