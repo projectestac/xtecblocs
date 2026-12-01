@@ -56,7 +56,7 @@ entorns de prova i tasques pendents.
 | xtec-widget-data-users | Reescrita |
 | xtec-weekblog2 | Revisada |
 | xtec-link-player | Descartada |
-| disable-gutenberg (ginys) | Substituïda per la mu-plugin **xtec-classic-widgets** |
+| disable-gutenberg (ginys) | Substituïda per la mu-plugin **xtecblocs-custom** |
 | Tema fukasawa (personalitzacions) | Extensió **xtec-fukasawa** |
 | xtec-ms-manager | Revisada. A master és un submòdul; a la 7.x és dins el repositori |
 | xtec-eduhack, eduhack (EduHack) | Reescrites sense la creació de blogs, amb les mateixes rutes, perquè els 64 blogs EduHack no canviïn. Vegeu `MIGRACIO-EDUHACK.md` |
@@ -308,8 +308,8 @@ Versió 2.8.6 de WordPress.org, dins el repositori. Permet que cada usuari pugi 
   amb `blogs.dir`, una mida demanada des d'un altre blog es desava buida i l'avatar quedava trencat a tots els blogs.
 
 ### Mu-plugins
-- **xtec-admin-menu**: menú d'administració sempre desplegat.
-- **xtec-classic-widgets**: gestor clàssic de ginys a tota la xarxa (`use_widgets_block_editor` = `false`).
+- **xtecblocs-custom**: menú d'administració sempre desplegat (també surt del mode de pantalla completa de l'editor
+  d'entrades) i gestor clàssic de ginys a tota la xarxa (`use_widgets_block_editor` = `false`).
 
 ## 4. Tema fukasawa
 A master, fukasawa és la versió 1.10 (submòdul `projectestac/wordpress-theme-fukasawa`, `bbe0712`) amb
