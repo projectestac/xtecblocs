@@ -1,6 +1,6 @@
 # Migració d'XTECBlocs a WordPress 7.x
 
-Resum de la feina feta a la branca `xtecblocs-7.x` (octubre i novembre de 2026): extensions reescrites, decisions preses,
+Resum de la feina feta a la branca `xtecblocs-7.x` (d'octubre a desembre de 2026): extensions reescrites, decisions preses,
 entorns de prova i tasques pendents.
 
 ## 1. Entorns
@@ -8,7 +8,6 @@ entorns de prova i tasques pendents.
 | Entorn | WordPress | PHP | Branca | Notes |
 |---|---|---|---|---|
 | MV de desenvolupament (`blocs-aws.xtec.cat`) | 7.1 | 8.5 | `xtecblocs-7.x` | Multisite en subdirectoris, LudicrousDB |
-| Integració (`integracio.blocs.xtec.cat`) | 4.7.5 | 7.1 | `master` | Accessible amb VPN |
 | Producció | — | — | `master` | Balancejador que fa l'HTTPS; l'aplicació rep HTTP amb capçaleres `X-Forwarded-*` |
 
 ### MV
@@ -24,8 +23,6 @@ entorns de prova i tasques pendents.
   - Per tornar enrere: `git -C vms checkout Vagrantfile README.md`, restaurar `/etc/hosts` i `vagrant reload`.
 - El `php-fpm` de la MV té `PrivateTmp=true` i desa a la memòria cau els WSDL durant un dia. Si es canvia un WSDL per
   fer proves, les peticions web continuen fent servir la versió en memòria cau.
-- Docker té descarregades les imatges `php:7.1-cli` i `php:8.3-cli` (proves de compatibilitat). Es poden esborrar amb
-  `docker rmi php:7.1-cli php:8.3-cli`.
 
 ### Normes de codi
 - PSR-12, arrays amb `[]`, comparacions estrictes (`===`), paràmetres tipats i tipus de retorn, sense codi mort.
@@ -41,6 +38,20 @@ entorns de prova i tasques pendents.
 - El paquet del WordPress porta l'extensió **Akismet**, que no es fa servir: caldria una clau de pagament i els
   comentaris els protegeix CAPTCHA 4WP. Després de cada actualització del nucli cal esborrar
   `html/wp-content/plugins/akismet` abans del commit.
+- Després d'actualitzar el nucli, les extensions o els temes, cal actualitzar els paquets d'idioma (vegeu
+  «Traduccions»).
+
+### Traduccions
+- Paquets d'idioma oficials de wordpress.org del nucli, les extensions i els temes, a `wp-content/languages`, en
+  català (`ca`), castellà (`es_ES`), francès (`fr_FR`), gallec (`gl_ES`), basc (`eu`) i occità (`oci`). L'anglès no
+  cal: és la llengua original.
+- S'instal·len a la MV amb `wp language core|plugin|theme install --all <llengua>` i s'actualitzen amb
+  `wp language core update` i `wp language plugin|theme update --all`.
+- Si wordpress.org no té el paquet d'una llengua, no s'hi posa cap traducció. L'única excepció és la traducció
+  catalana de simple-local-avatars, feta a XTECBlocs.
+- CAPTCHA 4WP no té paquet en català. El missatge d'error que veuen els usuaris és l'opció de xarxa `error_message`
+  (vegeu les tasques pendents).
+- Les extensions pròpies (`xtec-*`) porten les traduccions a la seva carpeta `languages/`.
 
 ## 2. Estat de les extensions de master
 
@@ -56,7 +67,7 @@ entorns de prova i tasques pendents.
 | xtec-widget-data-users | Reescrita |
 | xtec-weekblog2 | Revisada |
 | xtec-link-player | Descartada |
-| disable-gutenberg (ginys) | Substituïda per la mu-plugin **xtec-classic-widgets** |
+| disable-gutenberg (ginys) | Substituïda per la mu-plugin **xtecblocs-custom** |
 | Tema fukasawa (personalitzacions) | Extensió **xtec-fukasawa** |
 | xtec-ms-manager | Revisada. A master és un submòdul; a la 7.x és dins el repositori |
 | xtec-eduhack, eduhack (EduHack) | Reescrites sense la creació de blogs, amb les mateixes rutes, perquè els 64 blogs EduHack no canviïn. Vegeu `MIGRACIO-EDUHACK.md` |
@@ -70,7 +81,10 @@ entorns de prova i tasques pendents.
 | google-calendar-events (Simple Calendar, submòdul) | Submòdul, branca `xtecblocs` (versió 4.3.4). Es porten els canvis XTEC de la branca `master` (Àgora, 3.5.0), adaptats a la 4.x: publicitat, clau d'API de Google de la xarxa, compatibilitat i administració simplificada per als administradors de blog |
 | simple-local-avatars (versió 2.0) | Versió oficial 2.8.6, dins el repositori, amb un canvi XTEC per a `blogs.dir`. No es porten els canvis XTEC que amagaven la classificació dels avatars. A producció, 1.699 usuaris tenen avatar propi |
 | add-to-any (submòdul, versió 1.7.9) | Submòdul, branca `xtecblocs` (versió 1.8.18). Només es porta l'Open Graph dels canvis XTEC, i s'hi treu la publicitat |
-| Extensions de tercers (widget-options, wordpress-social-login…) | **Pendents**. Es portarà: wordpress-social-login. widget-options no es porta: els blogs EduHack només la fan servir per a unes classes CSS, que farà xtec-eduhack. La llista no és tancada |
+| wordpress-social-login (submòdul) | Descartada |
+| widget-options (submòdul) | No es porta: els blogs EduHack només la fan servir per a unes classes CSS, que farà xtec-eduhack |
+| google-analyticator, link-manager, scribd-doc-embedder, simpler-ipaper, slideshare, slideshow-jquery-image-gallery, table-of-contents-plus, vipers-video-quicktags, wordpress-php-info | Descartades |
+| Temes classic-chalkboard, delicacy, freshy2, mystique, xtec-v1.1, xtec898encurs, xtecblocsdefault-formacio | Descartats |
 
 ## 3. Extensions i temes de la branca 7.x
 
@@ -109,8 +123,8 @@ Repositori `projectestac/wordpress-xtec-ldap-login`.
 
 | Branca del submòdul | Versió | Ús | Commits rellevants |
 |---|---|---|---|
-| `master` | 4.0 | Branca 7.x del repositori principal (PHP 8). És l'antiga `WIP-WordPress-7.1` | `40d6c33` Local users can always log in, `31029d3` Detected the OAuth callback by its path, `8dd8ea1` Hardened the OAuth login |
-| `RB-version-3.1` | 3.1 | Branca `master` del repositori principal i integració (PHP 7.1). És l'antic `master` | `b5ac873` Fixed the OAuth callback and hardened the OAuth login |
+| `master` | 4.0 | Branca 7.x del repositori principal (PHP 8). És l'antiga `WIP-WordPress-7.1` | `d49e2dc` Hidden the CAPTCHA of CAPTCHA 4WP until the login with password is chosen, `40d6c33` Local users can always log in, `31029d3` Detected the OAuth callback by its path, `8dd8ea1` Hardened the OAuth login |
+| `RB-version-3.1` | 3.1 | Branca `master` del repositori principal (PHP 7.1). És l'antic `master` | `b5ac873` Fixed the OAuth callback and hardened the OAuth login |
 
 `.gitmodules` segueix la branca `master` del submòdul.
 
@@ -307,9 +321,14 @@ Versió 2.8.6 de WordPress.org, dins el repositori. Permet que cada usuari pugi 
   L'extensió només converteix el camí d'un fitxer en URL per a la carpeta del blog actual o per a `uploads/sites`;
   amb `blogs.dir`, una mida demanada des d'un altre blog es desava buida i l'avatar quedava trencat a tots els blogs.
 
+### works.php
+Fitxer de monitorització (`https://<servidor>/works.php`), basat en el de master (`src/works.php`) i adaptat a PHP 8.
+Respon `OK` si pot consultar la base de dades i escriure a `blogs.dir`. Si no, respon `ERROR`, i la sortida de
+`ls -la` i `df -h` va al registre de PHP, perquè la pàgina és pública.
+
 ### Mu-plugins
-- **xtec-admin-menu**: menú d'administració sempre desplegat.
-- **xtec-classic-widgets**: gestor clàssic de ginys a tota la xarxa (`use_widgets_block_editor` = `false`).
+- **xtecblocs-custom**: menú d'administració sempre desplegat (també surt del mode de pantalla completa de l'editor
+  d'entrades) i gestor clàssic de ginys a tota la xarxa (`use_widgets_block_editor` = `false`).
 
 ## 4. Tema fukasawa
 A master, fukasawa és la versió 1.10 (submòdul `projectestac/wordpress-theme-fukasawa`, `bbe0712`) amb
@@ -338,21 +357,15 @@ Les categories i etiquetes s'afegeixen darrere l'extracte, i no surten a les ent
 imatge destacada, vídeo amb «Llegeix més»).
 
 ## 5. Tasques pendents
-1. **xtec-ldap-login**:
-   - desplegar `RB-version-3.1` a integració (WordPress 4.7 i PHP 7.1);
-   - fer el commit de la referència del submòdul al repositori principal.
-2. **Extensions de tercers pendents d'analitzar**: les que es portaran (wordpress-social-login…).
-3. **xtec-mail a producció**: revisar `xtec_mail_log` i la ruta del registre després del desplegament.
-4. **CAPTCHA 4WP a producció**: a Xarxa → CAPTCHA 4WP, posar les claus reals de reCAPTCHA v2 (poden ser les de
+1. **xtec-mail a producció**: revisar `xtec_mail_log` i la ruta del registre després del desplegament.
+2. **CAPTCHA 4WP a producció**: a Xarxa → CAPTCHA 4WP, posar les claus reals de reCAPTCHA v2 (poden ser les de
    wp-recaptcha), la llengua catalana, l'alta de `wp-signup.php` i «How to handle failed submissions» = «Fail
    submission». Comprovar-ho amb `select meta_value from wp_sitemeta where meta_key = 'c4wp_admin_options'`, que ha
-   de contenir `s:24:"pass_on_no_captcha_found";s:4:"fail"`.
-5. **simple-local-avatars a producció**: abans que cap administrador de blog desi la configuració de comentaris,
+   de contenir `s:24:"pass_on_no_captcha_found";s:4:"fail"`. Posar també en català el missatge d'error
+   (`error_message`), perquè l'extensió no té traducció catalana.
+3. **simple-local-avatars a producció**: abans que cap administrador de blog desi la configuració de comentaris,
    activar-la a la xarxa i, a Xarxa → Configuració → Avatars, triar «Enforce» i «Shared». Revisar també els blogs
    amb `avatar_default` = `wp_user_avatar` (a la MV, «Els dofins»), un valor que no és de cap extensió activa i fa que
    els usuaris sense avatar rebin la imatge per defecte de Gravatar.
-6. **Clau d'API de Google**: `WP_GOOGLE_API_KEY` és buida a `wp-config-dist.php` (a master tenia valor). Sense
+4. **Clau d'API de Google**: `WP_GOOGLE_API_KEY` és buida a `wp-config-dist.php` (a master tenia valor). Sense
    clau, cada blog que faci servir Simple Calendar n'ha de crear una.
-7. **Traduccions de les extensions**: només hi ha el paquet d'idioma català d'Akismet a `wp-content/languages/plugins`.
-   Simple Calendar, Polylang i altres extensions surten en anglès. Decidir com s'instal·len els paquets d'idioma.
-8. **MV**: decidir si es conserva el canvi de xarxa a 100.64.56.23 (`vms/`, sense commit).
