@@ -83,6 +83,10 @@ function xtec_users_preprocess_signup_form(): void
 {
     $restriction = xtec_users_signup_restriction();
     if ($restriction['reason'] === '') {
+        // Super admins have no limit, so the text of WordPress is right for them
+        if (!is_super_admin()) {
+            add_filter('gettext', 'xtec_users_signup_limit_text', 10, 3);
+        }
         return;
     }
 
@@ -111,6 +115,41 @@ function xtec_users_preprocess_signup_form(): void
     do_action('after_signup_form');
     get_footer('wp-signup');
     exit;
+}
+
+/**
+ * Replaces the text of the form of wp-signup.php that says that there is no limit to the number of sites with the
+ * maximum number of blogs per day.
+ *
+ * @param string $translation The translated text.
+ * @param string $text The original text.
+ * @param string $domain The text domain.
+ * @return string The translated text.
+ */
+function xtec_users_signup_limit_text(string $translation, string $text, string $domain): string
+{
+    $original = 'Welcome back, %s. By filling out the form below, you can <strong>add another site to your account</strong>. '
+        . 'There is no limit to the number of sites you can have, so create to your heart&#8217;s content, but write '
+        . 'responsibly!';
+
+    if ($domain !== 'default' || $text !== $original) {
+        return $translation;
+    }
+
+    $limit = xtec_users_max_blogs_per_day();
+    $translation = sprintf(
+        /* translators: 1: Name of the user, added by WordPress. 2: Maximum number of blogs per day. */
+        _n(
+            'Welcome back, %1$s. By filling out the form below, you can <strong>add another blog to your account</strong>. You can create up to %2$s blog a day.',
+            'Welcome back, %1$s. By filling out the form below, you can <strong>add another blog to your account</strong>. You can create up to %2$s blogs a day.',
+            $limit,
+            'xtec-users'
+        ),
+        '%s',
+        $limit
+    );
+
+    return $translation;
 }
 
 /**

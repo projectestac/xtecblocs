@@ -235,3 +235,8 @@ msgstr "servei d'atenció a l'usuari de la XTEC"
 
 msgid "If you have lost your password, contact the user who registered you in the blog service."
 msgstr "Si heu perdut la contrasenya, poseu-vos en contacte amb l'usuari que us va donar d'alta al servei de blocs."
+
+msgid "Welcome back, %1$s. By filling out the form below, you can <strong>add another blog to your account</strong>. You can create up to %2$s blog a day."
+msgid_plural "Welcome back, %1$s. By filling out the form below, you can <strong>add another blog to your account</strong>. You can create up to %2$s blogs a day."
+msgstr[0] "Us donem la benvinguda de nou, %1$s. En emplenar el formulari d'aquí sota, podeu <strong>afegir un altre bloc al vostre compte</strong>. Podeu crear fins a %2$s bloc al dia."
+msgstr[1] "Us donem la benvinguda de nou, %1$s. En emplenar el formulari d'aquí sota, podeu <strong>afegir un altre bloc al vostre compte</strong>. Podeu crear fins a %2$s blocs al dia."
