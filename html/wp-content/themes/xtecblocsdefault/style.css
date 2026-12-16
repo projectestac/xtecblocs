@@ -520,14 +520,14 @@ ul.cloudtags li a, ul.cloudtags li.mes a  {
     position: relative;
     padding: 0;
     width: 200px;
-    height: 41px;
+    height: 51px;
     overflow: hidden;
 }
 
 #sidebar #sidefooter p.logogencat a span{
     position: absolute;
     width: 214px;
-    height: 41px;
+    height: 51px;
     top: -10px;
     left: -90px;
     margin: 0;
