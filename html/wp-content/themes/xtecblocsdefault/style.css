@@ -331,23 +331,20 @@ div.darrerArticle p.data {
     display: none;
 }
 
-/* The banners shrink when the sidebar is narrower than them */
-#sidebar p.creabloc,
-#sidebar p.espaicursos {
+/* The banner shrinks when the sidebar is narrower than it */
+#sidebar p.creabloc {
     position: relative;
     width: calc(100% - 24px);
     max-width: 346px;
     margin: 35px auto 10px;
 }
 
-#sidebar p.creabloc a,
-#sidebar p.espaicursos a {
+#sidebar p.creabloc a {
     font-size: 10px;
     padding: 0;
 }
 
-#sidebar p.creabloc a span,
-#sidebar p.espaicursos a span {
+#sidebar p.creabloc a span {
     position: absolute;
     width: 100%;
     height: 65px;
@@ -356,11 +353,6 @@ div.darrerArticle p.data {
     margin: 0;
     background: url(images/css/creablog.png) no-repeat;
     background-size: contain;
-}
-
-#sidebar p.espaicursos a span {
-    height: 64px;
-    background-image: url(images/css/cursos-i-proves.png);
 }
 
 #blau {
@@ -383,28 +375,8 @@ div.darrerArticle p.data {
     width:12px;
 }
 
-#cel {
-    background: #91beec url(images/css/celfons.png) repeat-x;
-    height: 70px;
-    margin-top: -30px;
-}
-
-#cel .celleftcorner {
-    float:left;
-    background: url(images/css/celleftcorner.png) no-repeat;
-    height:74px;
-    width:12px;
-}
-
-#cel .celrightcorner {
-    float:right;
-    background: url(images/css/celrightcorner.png) no-repeat;
-    height:74px;
-    width:12px;
-}
-
 #sideleft {
-    margin: 0 0 0 -10px;
+    margin: 0 0 0 2px;
     padding: 0;
     text-align: left;
     float: left;
@@ -412,7 +384,7 @@ div.darrerArticle p.data {
 }
 
 #sideright {
-    margin: 0 -10px 0 0;
+    margin: 0 2px 0 0;
     text-align: left;
     width: 47%;
     float: right;
