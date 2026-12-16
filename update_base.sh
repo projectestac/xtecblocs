@@ -1,16 +1,16 @@
 #!/usr/bin/env bash
 #
-# Adds a commit with an official version of WordPress to the branch wordpress-vendor, which is the base of the branch
+# Adds a commit with an official version of WordPress to the branch upstream, which is the base of the branch
 # of XTECBlocs. The code comes from the tag of the version in the official repository (in English, without language
 # packs) and goes to html/. Neither the working tree nor the current branch are changed.
 #
 # Usage: ./update_base.sh <version> [<branch>]
 #   <version>  Official version of WordPress, such as 7.1.5
-#   <branch>   Branch to update (default: wordpress-vendor)
+#   <branch>   Branch to update (default: upstream)
 #
 # Afterwards, rebase the branch of XTECBlocs onto the updated branch:
 #   git branch backup/xtecblocs-7.x-<previous version> xtecblocs-7.x
-#   git rebase wordpress-vendor xtecblocs-7.x
+#   git rebase upstream xtecblocs-7.x
 
 set -euo pipefail
 
@@ -28,7 +28,7 @@ if [[ $# -lt 1 || $# -gt 2 ]]; then
 fi
 
 version="$1"
-branch="${2:-wordpress-vendor}"
+branch="${2:-upstream}"
 
 [[ "$version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]] || die "The version must be like 7.1 or 7.1.5: $version"
 
@@ -49,14 +49,15 @@ if [[ "$current_version" == "$version" ]]; then
     exit 0
 fi
 
-# Only the commit of the tag is downloaded, to a cache outside the repository
+# Only the commit of the tag is downloaded, to a cache outside the repository. The tag isn't kept: the commit is
+# taken from FETCH_HEAD
 if [[ ! -d "$CACHE_DIR" ]]; then
     git init --quiet --bare "$CACHE_DIR"
 fi
 echo "Downloading WordPress $version from $UPSTREAM_URL..."
-git -C "$CACHE_DIR" fetch --quiet --depth=1 --no-tags "$UPSTREAM_URL" "+refs/tags/$version:refs/tags/$version" \
+git -C "$CACHE_DIR" fetch --quiet --depth=1 --no-tags "$UPSTREAM_URL" "refs/tags/$version" \
     || die "The tag $version doesn't exist in $UPSTREAM_URL"
-upstream_commit=$(git -C "$CACHE_DIR" rev-parse "refs/tags/$version^{commit}")
+upstream_commit=$(git -C "$CACHE_DIR" rev-parse "FETCH_HEAD^{commit}")
 
 tag_version=$(git -C "$CACHE_DIR" show "$upstream_commit:wp-includes/version.php" \
     | sed -n "s/^\$wp_version = '\([^']*\)';.*/\1/p")
