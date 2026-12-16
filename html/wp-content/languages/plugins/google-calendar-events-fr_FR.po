@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - Simple Calendar &#8211; Google Calendar, Events, &amp; ICS Feeds - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-21 16:20:52+0000\n"
+"PO-Revision-Date: 2026-12-02 21:35:15+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -978,10 +978,6 @@ msgstr "Date et heure"
 msgid "This month"
 msgstr "Mois en cours"
 
-#: includes/admin/metaboxes/settings.php:428
-msgid "This year"
-msgstr "Année en cours"
-
 #: includes/admin/metaboxes/settings.php:443
 msgid "Other"
 msgstr "Autres options"
@@ -1018,18 +1014,22 @@ msgstr "Année(s) avant l’année en cours"
 msgid "Year(s) after current"
 msgstr "Année(s) après l’année en cours"
 
-#: includes/admin/metaboxes/settings.php:382
-msgid "This week"
-msgstr "Semaine en cours"
-
 #: includes/admin/metaboxes/settings.php:359
 msgid "Now"
 msgstr "Maintenant"
 
+#: includes/admin/metaboxes/settings.php:382
+msgid "This week"
+msgstr "Cette semaine"
+
+#: includes/admin/metaboxes/settings.php:428
+msgid "This year"
+msgstr "Cette année"
+
 #: includes/admin/metaboxes/settings.php:356
 #: includes/calendars/admin/default-calendar-admin.php:371
 msgid "Today"
-msgstr "Aujourd&rsquo;hui"
+msgstr "Aujourd’hui"
 
 #: includes/admin/metaboxes/settings.php:250 includes/post-types.php:310
 msgid "Events"
