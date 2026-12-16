@@ -1,0 +1,2857 @@
+# Translation of Themes - Ipsum in Galician
+# This file is distributed under the same license as the Themes - Ipsum package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-14 18:13:08+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: gl_ES\n"
+"Project-Id-Version: Themes - Ipsum\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Ipsum is a blank canvas built around the blogging experience, our proposal for what a default theme should be. Named after lorem ipsum, the placeholder that fills a page until real content arrives, it is composed enough to stand on its own and to be transformed the moment people start writing."
+msgstr "Ipsum é un lenzo en branco construído arredor da experiencia de blog, a nosa proposta de como debería ser un tema por defecto. Leva o nome de lorem ipsum, o marcador de posición que enche unha páxina ata que chega o contido real; está o bastante composto para sosterse por si mesmo e para transformarse no momento en que a xente comeza a escribir."
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Ipsum"
+msgstr "Ipsum"
+
+#: styles/typography/stix-two-text.json
+msgctxt "Style variation name"
+msgid "STIX Two Text"
+msgstr "STIX Two Text"
+
+#: styles/typography/jetbrains-mono.json
+msgctxt "Style variation name"
+msgid "JetBrains Mono"
+msgstr "JetBrains Mono"
+
+#: styles/typography/besley.json
+msgctxt "Style variation name"
+msgid "Besley"
+msgstr "Besley"
+
+#: styles/typography/archivo.json
+msgctxt "Style variation name"
+msgid "Archivo"
+msgstr "Archivo"
+
+#: styles/typography/archivo-condensed.json
+msgctxt "Style variation name"
+msgid "Archivo Condensed"
+msgstr "Archivo Condensed"
+
+#: styles/colors/07-after-hours.json
+msgctxt "Duotone name"
+msgid "Pink on black"
+msgstr "Rosa sobre negro"
+
+#: styles/colors/07-after-hours.json
+msgctxt "Style variation name"
+msgid "After Hours"
+msgstr "After Hours"
+
+#: styles/colors/06-evening.json
+msgctxt "Style variation name"
+msgid "Evening"
+msgstr "Evening"
+
+#: styles/colors/05-golden-hour.json
+msgctxt "Duotone name"
+msgid "Peach on maroon"
+msgstr "Pexego sobre granate"
+
+#: styles/colors/05-golden-hour.json
+msgctxt "Style variation name"
+msgid "Golden Hour"
+msgstr "Golden Hour"
+
+#: styles/colors/04-high-noon.json
+msgctxt "Duotone name"
+msgid "Black and acid"
+msgstr "Negro e ácido"
+
+#: styles/colors/04-high-noon.json
+msgctxt "Style variation name"
+msgid "High Noon"
+msgstr "High Noon"
+
+#: styles/colors/03-morning.json
+msgctxt "Duotone name"
+msgid "Moss on paper"
+msgstr "Mofo sobre papel"
+
+#: styles/colors/03-morning.json
+msgctxt "Style variation name"
+msgid "Morning"
+msgstr "Morning"
+
+#: styles/colors/02-sunrise.json
+msgctxt "Duotone name"
+msgid "Pumice on paper"
+msgstr "Pedra pomes sobre papel"
+
+#: styles/colors/02-sunrise.json
+msgctxt "Style variation name"
+msgid "Sunrise"
+msgstr "Sunrise"
+
+#: styles/colors/01-blue-hour.json
+msgctxt "Duotone name"
+msgid "Ink on paper"
+msgstr "Tinta sobre papel"
+
+#: styles/colors/01-blue-hour.json
+msgctxt "Style variation name"
+msgid "Blue Hour"
+msgstr "Blue Hour"
+
+#: styles/blocks/plain-on-color.json
+msgctxt "Style variation name"
+msgid "Plain on Color"
+msgstr "Liso sobre cor"
+
+#: styles/blocks/dot-separator.json
+msgctxt "Style variation name"
+msgid "Dot Separator"
+msgstr "Separador de puntos"
+
+#: styles/blocks/display.json
+msgctxt "Style variation name"
+msgid "Display"
+msgstr "Display"
+
+#: styles/blocks/crop-contents.json
+msgctxt "Style variation name"
+msgid "Crop Contents"
+msgstr "Recortar contido"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Navigation Overlay"
+msgstr "Superposición de navegación"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Search Bar"
+msgstr "Barra de busca"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer Wide"
+msgstr "Pé de páxina amplo"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Pé de páxina"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header Sticky"
+msgstr "Cabeceira fixa"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header Collapsed"
+msgstr "Cabeceira contraída"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Cabeceira"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "2X-Large"
+msgstr "2XL"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X-Large"
+msgstr "XL"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Grande"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Mediano"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Pequeno"
+
+#: theme.json styles/typography/archivo-condensed.json
+msgctxt "Font family name"
+msgid "Archivo Condensed"
+msgstr "Archivo Condensed"
+
+#: theme.json styles/typography/archivo-condensed.json
+#: styles/typography/archivo.json styles/typography/besley.json
+#: styles/typography/jetbrains-mono.json styles/typography/stix-two-text.json
+msgctxt "Font family name"
+msgid "JetBrains Mono"
+msgstr "JetBrains Mono"
+
+#: theme.json styles/typography/stix-two-text.json
+msgctxt "Font family name"
+msgid "STIX Two Text"
+msgstr "STIX Two Text"
+
+#: theme.json styles/typography/besley.json
+msgctxt "Font family name"
+msgid "Besley"
+msgstr "Besley"
+
+#: theme.json styles/typography/archivo.json
+msgctxt "Font family name"
+msgid "Archivo"
+msgstr "Archivo"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr "Inter"
+
+#: theme.json styles/typography/archivo-condensed.json
+#: styles/typography/archivo.json styles/typography/besley.json
+#: styles/typography/jetbrains-mono.json styles/typography/stix-two-text.json
+msgctxt "Font family name"
+msgid "Manrope"
+msgstr "Manrope"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2X-Large"
+msgstr "2XL"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Large"
+msgstr "XL"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr "Grande"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Regular"
+msgstr "Normal"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr "Pequeno"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Small"
+msgstr "XS"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2X-Small"
+msgstr "2XS"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Soft"
+msgstr "Suave"
+
+#: theme.json styles/colors/01-blue-hour.json styles/colors/02-sunrise.json
+#: styles/colors/03-morning.json styles/colors/04-high-noon.json
+#: styles/colors/05-golden-hour.json styles/colors/06-evening.json
+#: styles/colors/07-after-hours.json
+msgctxt "Color name"
+msgid "Border"
+msgstr "Bordo"
+
+#: theme.json styles/colors/01-blue-hour.json styles/colors/02-sunrise.json
+#: styles/colors/03-morning.json styles/colors/04-high-noon.json
+#: styles/colors/05-golden-hour.json styles/colors/06-evening.json
+#: styles/colors/07-after-hours.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr "Superficie"
+
+#: theme.json styles/colors/01-blue-hour.json styles/colors/02-sunrise.json
+#: styles/colors/03-morning.json styles/colors/04-high-noon.json
+#: styles/colors/05-golden-hour.json styles/colors/06-evening.json
+#: styles/colors/07-after-hours.json
+msgctxt "Color name"
+msgid "Strong Contrast"
+msgstr "Contraste forte"
+
+#: theme.json styles/colors/01-blue-hour.json styles/colors/02-sunrise.json
+#: styles/colors/03-morning.json styles/colors/04-high-noon.json
+#: styles/colors/05-golden-hour.json styles/colors/06-evening.json
+#: styles/colors/07-after-hours.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Acento"
+
+#: theme.json styles/colors/01-blue-hour.json styles/colors/02-sunrise.json
+#: styles/colors/03-morning.json styles/colors/04-high-noon.json
+#: styles/colors/05-golden-hour.json styles/colors/06-evening.json
+#: styles/colors/07-after-hours.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr "Contraste"
+
+#: theme.json styles/colors/01-blue-hour.json styles/colors/02-sunrise.json
+#: styles/colors/03-morning.json styles/colors/04-high-noon.json
+#: styles/colors/05-golden-hour.json styles/colors/06-evening.json
+#: styles/colors/07-after-hours.json
+msgctxt "Color name"
+msgid "Base"
+msgstr "Base"
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical hard wash to base"
+msgstr "Degradado vertical forte cara á base"
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical soft wash to base"
+msgstr "Degradado vertical suave cara á base"
+
+#: theme.json styles/colors/06-evening.json
+msgctxt "Duotone name"
+msgid "Black and white"
+msgstr "Branco e negro"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Pages No Title"
+msgstr "Páxinas sen título"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Pages Sidebar"
+msgstr "Páxinas con barra lateral"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Posts Sidebar"
+msgstr "Entradas individuais con barra lateral"
+
+#: patterns/text-statement.php
+msgctxt "Pattern description"
+msgid "A one-line statement on an inverted card. It has the opening quotation mark on top, centered, and room for a single link."
+msgstr "Unha declaración dunha liña nunha tarxeta invertida. Ten as comiñas de apertura enriba, centradas, e espazo para unha única ligazón."
+
+#: patterns/text-statement.php
+msgctxt "Pattern title"
+msgid "Text Statement"
+msgstr "Declaración de texto"
+
+#: patterns/text-statement-wide.php:15
+msgctxt "Name of the Text Statement Wide Wrapper element"
+msgid "Text Statement Wide Wrapper"
+msgstr "Contedor amplo da declaración de texto"
+
+#: patterns/text-statement-wide.php:14
+msgctxt "Name of the Text Statement Wide element"
+msgid "Text Statement Wide"
+msgstr "Declaración de texto ampla"
+
+#: patterns/text-statement-wide.php
+msgctxt "Pattern description"
+msgid "The statement at band width, without the card. It has the quotation mark and one oversized line, left aligned."
+msgstr "A declaración co ancho da banda, sen a tarxeta. Ten as comiñas e unha liña de gran tamaño, aliñada á esquerda."
+
+#: patterns/text-statement-wide.php
+msgctxt "Pattern title"
+msgid "Text Statement Wide"
+msgstr "Declaración de texto ampla"
+
+#: patterns/text-faqs.php:64
+msgid "Yes—that’s the point. Replace them with the three or four things readers actually ask you, and keep each answer shorter than you first want to."
+msgstr "Si, ese é o obxectivo. Substitúeas polas tres ou catro cousas que os lectores che preguntan de verdade e fai cada resposta máis curta do que ao principio queres."
+
+#: patterns/text-faqs.php:59
+msgid "Are these questions placeholders?"
+msgstr "Son estas preguntas marcadores de posición?"
+
+#: patterns/text-faqs.php:52
+msgid "When a post is ready. The subscription form knows before anyone else does."
+msgstr "Cando unha entrada está lista. O formulario de subscrición sábeo antes ca ninguén."
+
+#: patterns/text-faqs.php:47
+msgid "When do new posts go up?"
+msgstr "Cando se publican novas entradas?"
+
+#: patterns/text-faqs.php:40
+msgid "The essays. Or open the archive and pick a title you like—the dates matter less than they look."
+msgstr "Os ensaios. Ou abre o arquivo e elixe un título que che guste; as datas importan menos do que parece."
+
+#: patterns/text-faqs.php:35
+msgid "Where should I start?"
+msgstr "Por onde debería comezar?"
+
+#: patterns/text-faqs.php:28
+msgid "A teacher in Porto. The longer introduction lives on the About page, but the short version is: books, slow mornings, and the occasional recipe that actually works."
+msgstr "Unha profesora do Porto. A presentación máis longa está na páxina Acerca de, pero en resumo: libros, mañás pausadas e, de cando en cando, unha receita que de verdade funciona."
+
+#: patterns/text-faqs.php:23
+msgid "Who writes here?"
+msgstr "Quen escribe aquí?"
+
+#: patterns/text-faqs.php:17
+msgid "Frequently Asked Questions"
+msgstr "Preguntas frecuentes"
+
+#: patterns/text-faqs.php:15
+msgctxt "Name of the Text FAQs Wrapper element"
+msgid "Text FAQs Wrapper"
+msgstr "Contedor de preguntas frecuentes de texto"
+
+#: patterns/text-faqs.php:14
+msgctxt "Name of the Text FAQs element"
+msgid "Text FAQs"
+msgstr "Preguntas frecuentes de texto"
+
+#: patterns/text-faqs.php
+msgctxt "Pattern description"
+msgid "Questions and answers in accordions. They’re stacked flush with dotted rules, and the first one is open."
+msgstr "Preguntas e respostas en acordeóns. Están apiladas sen separación con regras de puntos, e a primeira está aberta."
+
+#: patterns/text-faqs.php
+msgctxt "Pattern title"
+msgid "Text FAQs"
+msgstr "Preguntas frecuentes de texto"
+
+#: patterns/text-alternating.php:70
+msgid "Writing has a soundtrack, even when it’s just the keyboard. Sometimes a recording makes it into a post; this is where those live."
+msgstr "Escribir ten unha banda sonora, aínda que sexa só o teclado. Ás veces unha gravación chega a unha entrada; aquí é onde viven."
+
+#: patterns/text-alternating.php:66
+msgid "Sounds"
+msgstr "Sons"
+
+#: patterns/text-alternating.php:59
+msgctxt "Alt text for the Sounds section image"
+msgid "Pale winding lines crossing dark green grass, seen from above."
+msgstr "Liñas pálidas e sinuosas que cruzan herba verde escura, vistas desde arriba."
+
+#: patterns/text-alternating.php:51
+msgctxt "Alt text for the Pictures section image"
+msgid "Close-up of ruffled white petals against a dark green background."
+msgstr "Primeiro plano de pétalos brancos enrugados sobre un fondo verde escuro."
+
+#: patterns/text-alternating.php:44
+msgid "Photographs are placeholders too, in their way—each one standing in for the hour it was taken. These stand for the hours between posts."
+msgstr "As fotografías tamén son marcadores de posición, a seu xeito: cada unha representa a hora na que se tomou. Estas representan as horas entre entradas."
+
+#: patterns/text-alternating.php:40
+msgid "Pictures"
+msgstr "Imaxes"
+
+#: patterns/text-alternating.php:30
+msgid "Longer thoughts, written slowly and published when they’re ready. They start somewhere small—a sentence misheard, a note in a margin—and take their time getting to the point."
+msgstr "Pensamentos máis longos, escritos con calma e publicados cando están listos. Comezan nalgo pequeno (unha frase mal oída, unha nota nunha marxe) e tómanse o seu tempo para chegar ao punto."
+
+#: patterns/text-alternating.php:26
+msgid "Essays"
+msgstr "Ensaios"
+
+#: patterns/text-alternating.php:19
+msgctxt "Alt text for the Essays section image"
+msgid "Pale branching channels running through dark green moss, seen from above."
+msgstr "Canles pálidas ramificadas que atravesan un musgo verde escuro, vistas desde arriba."
+
+#: patterns/text-alternating.php:15
+msgctxt "Name of the Text Alternating element"
+msgid "Text Alternating"
+msgstr "Texto alternado"
+
+#: patterns/text-alternating.php
+msgctxt "Pattern description"
+msgid "Rows that alternate image and text, to introduce the blog’s sections."
+msgstr "Filas que alternan imaxe e texto para presentar as seccións do blog."
+
+#: patterns/text-alternating.php
+msgctxt "Pattern title"
+msgid "Text Alternating"
+msgstr "Texto alternado"
+
+#: patterns/page-soon.php:31
+msgid "Get the first post"
+msgstr "Recibir a primeira entrada"
+
+#: patterns/page-soon.php:26
+msgid "This page is a placeholder in the most honest sense: a blog is being written behind it. There will be essays that take their time, pictures standing in for the hours they were taken, and the occasional sound worth pressing play on. Leave your address and the first post will find you the moment it's ready."
+msgstr "Esta páxina é un marcador de posición no sentido máis honesto: detrás dela estase a escribir un blog. Haberá ensaios que se toman o seu tempo, imaxes que representan as horas nas que se tomaron e, de cando en cando, un son que merece que lle deas ao play. Deixa o teu enderezo e a primeira entrada chegarache en canto estea lista."
+
+#: patterns/page-soon.php:24
+msgctxt "Name of the Paragraph and Buttons element"
+msgid "Paragraph and Buttons"
+msgstr "Parágrafo e botóns"
+
+#: patterns/page-soon.php:21
+msgid "Until real words arrive."
+msgstr "Ata que cheguen as palabras de verdade."
+
+#: patterns/page-soon.php:19
+msgctxt "Name of the Cover Inner Wrapper element"
+msgid "Cover Inner Wrapper"
+msgstr "Contedor interior da portada"
+
+#: patterns/page-soon.php:17
+msgctxt "Name of the coming soon group"
+msgid "Coming Soon"
+msgstr "Proximamente"
+
+#: patterns/page-soon.php
+msgctxt "Pattern description"
+msgid "A full-height coming soon cover. It has the tagline as the headline, a short note from the author, and a button to subscribe."
+msgstr "Unha portada de altura completa de proximamente. Ten o lema como titular, unha breve nota do autor e un botón para subscribirse."
+
+#: patterns/page-soon.php
+msgctxt "Pattern title"
+msgid "Coming Soon"
+msgstr "Proximamente"
+
+#: patterns/page-blog-home.php:98
+msgid "Leave your address, and new essays will arrive as they’re published—no noise."
+msgstr "Deixa o teu enderezo e os novos ensaios chegarán segundo se publiquen, sen ruído."
+
+#: patterns/page-blog-home.php:94
+msgid "The next post can find you."
+msgstr "A seguinte entrada pode atoparte."
+
+#: patterns/page-blog-home.php:91
+msgctxt "Name of the Subscribe Wrapper element"
+msgid "Subscribe Wrapper"
+msgstr "Contedor de subscrición"
+
+#: patterns/page-blog-home.php:90
+msgctxt "Name of the Subscribe element"
+msgid "Subscribe"
+msgstr "Subscrición"
+
+#: patterns/page-blog-home.php:26
+msgctxt "Name of the Full Posts element"
+msgid "Full Posts"
+msgstr "Entradas completas"
+
+#: patterns/page-blog-home.php:21 patterns/text-statement-wide.php:19
+#: patterns/text-statement.php:19
+msgid "From the <a href=\"#\">essays</a>"
+msgstr "Dos <a href=\"#\">ensaios</a>"
+
+#: patterns/page-blog-home.php:20 patterns/text-statement-wide.php:18
+#: patterns/text-statement.php:18
+msgid "Write the sentence first. The page can wait."
+msgstr "Escribe primeiro a frase. A páxina pode agardar."
+
+#: patterns/page-blog-home.php:17 patterns/text-statement.php:15
+msgctxt "Name of the Text Statement Wrapper element"
+msgid "Text Statement Wrapper"
+msgstr "Contedor da declaración de texto"
+
+#: patterns/page-blog-home.php:16 patterns/text-statement.php:14
+msgctxt "Name of the Text Statement element"
+msgid "Text Statement"
+msgstr "Declaración de texto"
+
+#: patterns/page-blog-home.php
+msgctxt "Pattern description"
+msgid "A blog home as a page. It has the opening statement, the latest posts in full, and the subscribe invitation."
+msgstr "Un inicio de blog como páxina. Ten a declaración inicial, as últimas entradas completas e o convite á subscrición."
+
+#: patterns/page-blog-home.php
+msgctxt "Pattern title"
+msgid "Page Blog Home"
+msgstr "Páxina de inicio do blog"
+
+#: patterns/page-bio.php:33
+msgid "Teacher in Porto, keeping a quiet blog of essays, pictures, and sounds—notes on books, slow mornings, and the occasional recipe that actually works. Start with the essays, or just say hi."
+msgstr "Profesora no Porto, que leva un blog tranquilo de ensaios, imaxes e sons: notas sobre libros, mañás pausadas e, de cando en cando, unha receita que de verdade funciona. Comeza polos ensaios ou simplemente di ola."
+
+#: patterns/page-bio.php:17
+msgctxt "Name of the bio page group"
+msgid "Page Bio"
+msgstr "Páxina de biografía"
+
+#: patterns/page-bio.php
+msgctxt "Pattern description"
+msgid "An inverted bio card. It has a portrait beside the name, a short introduction, and social links."
+msgstr "Unha tarxeta de biografía invertida. Ten un retrato xunto ao nome, unha breve presentación e ligazóns sociais."
+
+#: patterns/page-bio.php
+msgctxt "Pattern title"
+msgid "Page Bio"
+msgstr "Páxina de biografía"
+
+#: patterns/overlay-profile.php:62
+msgid "Get the next post!"
+msgstr "Recibe a seguinte entrada!"
+
+#: patterns/overlay-profile.php:59
+msgctxt "Name of the overlay footer group"
+msgid "Overlay Footer"
+msgstr "Pé da superposición"
+
+#: patterns/overlay-profile.php:54
+msgid "RSS"
+msgstr "RSS"
+
+#: patterns/overlay-profile.php:50
+msgid "See the dates"
+msgstr "Ver as datas"
+
+#: patterns/overlay-profile.php:46
+msgid "Say hello"
+msgstr "Saúda"
+
+#: patterns/overlay-profile.php:40
+msgctxt "Name of the extra links group"
+msgid "Extra Links"
+msgstr "Ligazóns adicionais"
+
+#: patterns/overlay-profile.php:37
+msgctxt "Name of the menu group"
+msgid "Menu"
+msgstr "Menú"
+
+#: patterns/overlay-profile.php:32
+msgid "Teacher in Porto"
+msgstr "Profesora no Porto"
+
+#: patterns/overlay-profile.php:31
+msgctxt "Name of the role paragraph"
+msgid "Role"
+msgstr "Perfil"
+
+#: patterns/overlay-profile.php:28 patterns/page-bio.php:29
+msgid "Lorem"
+msgstr "Lorem"
+
+#: patterns/overlay-profile.php:26
+msgctxt "Name of the group holding the author name and role"
+msgid "Name and Role"
+msgstr "Nome e perfil"
+
+#: patterns/overlay-profile.php:21
+msgctxt "Name of the identity group"
+msgid "Identity"
+msgstr "Identidade"
+
+#: patterns/overlay-profile.php:16
+msgctxt "Name of the profile overlay group"
+msgid "Overlay Profile"
+msgstr "Superposición de perfil"
+
+#: patterns/overlay-profile.php
+msgctxt "Pattern description"
+msgid "A navigation overlay led by the author. It has the author’s avatar, name and role over the menu, extra links, and a full-width subscribe button."
+msgstr "Unha superposición de navegación encabezada polo autor. Ten o avatar, o nome e o perfil do autor sobre o menú, ligazóns adicionais e un botón de subscrición de ancho completo."
+
+#: patterns/overlay-profile.php
+msgctxt "Pattern title"
+msgid "Overlay Profile"
+msgstr "Superposición de perfil"
+
+#: patterns/overlay-contents.php:23
+msgid "Menu"
+msgstr "Menú"
+
+#: patterns/overlay-contents.php:22
+msgctxt "Name of the navigation title heading"
+msgid "Nav Title"
+msgstr "Título de navegación"
+
+#: patterns/overlay-contents.php:21
+msgctxt "Name of the group holding the site title and navigation"
+msgid "Title and Navigation"
+msgstr "Título e navegación"
+
+#: patterns/overlay-contents.php:16
+msgctxt "Name of the navigation overlay contents group"
+msgid "Overlay Contents"
+msgstr "Contido da superposición"
+
+#: patterns/overlay-contents.php
+msgctxt "Pattern description"
+msgid "A navigation overlay that works as the site’s table of contents. It has a large menu with its submenus in view and a search field underneath."
+msgstr "Unha superposición de navegación que funciona como índice do sitio. Ten un menú grande cos seus submenús á vista e un campo de busca debaixo."
+
+#: patterns/overlay-contents.php
+msgctxt "Pattern title"
+msgid "Overlay Contents"
+msgstr "Contido da superposición"
+
+#: patterns/navigation-overlay.php:33
+msgctxt "Name of the navigation group"
+msgid "Navigation"
+msgstr "Navegación"
+
+#: patterns/navigation-overlay.php:22
+msgctxt "Name of the site logo group"
+msgid "Site Logo"
+msgstr "Logotipo do sitio"
+
+#: patterns/navigation-overlay.php:21
+msgctxt "Name of the group wrapping the site logo"
+msgid "Site Logo Wrapper"
+msgstr "Contedor do logotipo do sitio"
+
+#: patterns/navigation-overlay.php:20
+msgctxt "Name of the navigation content group"
+msgid "Navigation Content"
+msgstr "Contido da navegación"
+
+#: patterns/navigation-overlay.php:16 patterns/overlay-contents.php:17
+#: patterns/overlay-profile.php:17
+msgctxt "Name of the action bar group"
+msgid "Action Bar"
+msgstr "Barra de accións"
+
+#: patterns/navigation-overlay.php:15
+msgctxt "Name of the navigation overlay group"
+msgid "Navigation Overlay"
+msgstr "Superposición de navegación"
+
+#: patterns/navigation-overlay.php
+msgctxt "Pattern description"
+msgid "The theme’s default navigation overlay, on an inverted background. It has a centered logo, site title and tagline, and a large vertical menu."
+msgstr "A superposición de navegación por defecto do tema, sobre un fondo invertido. Ten un logotipo centrado, o título e o lema do sitio, e un menú vertical grande."
+
+#: patterns/navigation-overlay.php
+msgctxt "Pattern title"
+msgid "Navigation Overlay"
+msgstr "Superposición de navegación"
+
+#: patterns/kind-words.php:36
+msgid "Maria Mercer, Leipzig"
+msgstr "Maria Mercer, Leipzig"
+
+#: patterns/kind-words.php:35
+msgid "“Reads like a letter from a friend who takes their time. Even the quiet weeks feel on purpose.”"
+msgstr "«Le coma unha carta dunha amizade que se toma o seu tempo. Ata as semanas tranquilas parecen escollidas.»"
+
+#: patterns/kind-words.php:30
+msgctxt "Alt text for a reader portrait"
+msgid "Black-and-white portrait of a smiling woman with curly hair."
+msgstr "Retrato en branco e negro dunha muller sorrinte de pelo rizado."
+
+#: patterns/kind-words.php:24
+msgid "June Alvarado, Porto"
+msgstr "June Alvarado, Porto"
+
+#: patterns/kind-words.php:23
+msgid "“I subscribed for the essays and stayed for the pictures. It’s the only email I open slowly.”"
+msgstr "«Subscribinme polos ensaios e quedei polas imaxes. É o único correo electrónico que abro con calma.»"
+
+#: patterns/kind-words.php:18
+msgctxt "Alt text for a reader portrait"
+msgid "Black-and-white portrait of a woman with short curly hair in a dark blazer."
+msgstr "Retrato en branco e negro dunha muller de pelo curto e rizado cun blazer escuro."
+
+#: patterns/kind-words.php:16 patterns/kind-words.php:28
+msgctxt "Name of the quote card group"
+msgid "Quote Outer Block"
+msgstr "Bloque exterior da cita"
+
+#: patterns/kind-words.php:15
+msgctxt "Name of the kind words group"
+msgid "Kind Words"
+msgstr "Palabras amables"
+
+#: patterns/kind-words.php
+msgctxt "Pattern description"
+msgid "Two reader testimonials on tinted cards. Each quote has an avatar with rounded corners and a one-line attribution."
+msgstr "Dous testemuños de lectores en tarxetas tintadas. Cada cita ten un avatar de esquinas redondeadas e unha atribución dunha liña."
+
+#: patterns/kind-words.php
+msgctxt "Pattern title"
+msgid "Kind Words"
+msgstr "Palabras amables"
+
+#: patterns/hidden-single.php
+msgctxt "Pattern description"
+msgid "The Single Posts template. It has the theme header, the featured image, title, date and categories, content, tags and author card, then the Comments and Keep Reading sections, the theme footer, and the search bar pinned to the bottom."
+msgstr "O modelo de Entradas individuais. Ten a cabeceira do tema, a imaxe destacada, o título, a data e as categorías, o contido, as etiquetas e a tarxeta do autor, despois as seccións de Comentarios e Segue lendo, o pé de páxina do tema e a barra de busca fixada na parte inferior."
+
+#: patterns/hidden-single.php
+msgctxt "Pattern title"
+msgid "Single Posts"
+msgstr "Entradas individuais"
+
+#. translators: The post author name follows in a separate block. If your
+#. language puts the name first, translate this as a label, such as "Author:".
+#: patterns/hidden-single-sidebar.php:49 patterns/hidden-single.php:47
+msgctxt "Label before the post author name"
+msgid "Written by"
+msgstr "Escrito por"
+
+#: patterns/hidden-single-sidebar.php:48 patterns/hidden-single.php:46
+msgctxt "Name of the byline paragraph"
+msgid "Written by"
+msgstr "Escrito por"
+
+#: patterns/hidden-single-sidebar.php:47 patterns/hidden-single.php:45
+msgctxt "Name of the group holding the byline and author name"
+msgid "Written by Author Name"
+msgstr "Escrito por Nome do autor"
+
+#: patterns/hidden-single-sidebar.php:44 patterns/hidden-single.php:42
+msgctxt "Name of the group holding the author avatar and name"
+msgid "Avatar and Author"
+msgstr "Avatar e autor"
+
+#: patterns/hidden-single-sidebar.php:43 patterns/hidden-single.php:41
+msgctxt "Name of the author card group"
+msgid "Author Card"
+msgstr "Tarxeta do autor"
+
+#: patterns/hidden-single-sidebar.php:41 patterns/hidden-single.php:39
+msgid "Tags: "
+msgstr "Etiquetas: "
+
+#: patterns/hidden-single-sidebar.php:40
+msgctxt "Name of the group holding the tags and author"
+msgid "Tags and author"
+msgstr "Etiquetas e autor"
+
+#: patterns/hidden-single-sidebar.php
+msgctxt "Pattern description"
+msgid "The Single Posts Sidebar template. It has the post with its tags, author card, Comments and Keep Reading sections beside the Sidebar part on the wide width, between the theme header and the wide theme footer, with the search bar pinned to the bottom."
+msgstr "O modelo de Entrada individual con barra lateral. Ten a entrada coas súas etiquetas, a tarxeta do autor, os comentarios e as seccións de Seguir lendo xunto á parte da barra lateral en ancho amplo, entre a cabeceira do tema e o pé de páxina amplo do tema, coa barra de busca fixada na parte inferior."
+
+#: patterns/hidden-single-sidebar.php
+msgctxt "Pattern title"
+msgid "Single Posts Sidebar"
+msgstr "Entrada individual con barra lateral"
+
+#: patterns/hidden-sidebar.php:24
+msgid "Recent posts"
+msgstr "Entradas recentes"
+
+#: patterns/hidden-sidebar.php:23
+msgctxt "Name of the recent posts heading"
+msgid "Recent Posts Label"
+msgstr "Etiqueta das entradas recentes"
+
+#: patterns/hidden-sidebar.php:22
+msgctxt "Name of the recent posts group"
+msgid "Recent Posts"
+msgstr "Entradas recentes"
+
+#: patterns/hidden-sidebar.php:15
+msgctxt "Name of the categories heading"
+msgid "Categories Label"
+msgstr "Etiqueta das categorías"
+
+#: patterns/hidden-sidebar.php:14
+msgctxt "Name of the categories group"
+msgid "Categories"
+msgstr "Categorías"
+
+#: patterns/hidden-sidebar.php:13
+msgctxt "Name of the sidebar group"
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: patterns/hidden-sidebar.php
+msgctxt "Pattern description"
+msgid "The Sidebar template part. It has the categories list and the five latest posts, each a title and how long ago it was published. The sidebar templates place it in a column beside the main content."
+msgstr "A parte de modelo da barra lateral. Ten a lista de categorías e as cinco últimas entradas, cada unha cun título e o tempo que pasou desde a publicación. Os modelos con barra lateral sitúana nunha columna xunto ao contido principal."
+
+#: patterns/hidden-sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: patterns/hidden-search.php:51
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Síntoo, pero nada concorda cos teus termos de busca. Inténtao con outras palabras chave."
+
+#: patterns/hidden-search.php
+msgctxt "Pattern description"
+msgid "The Search Results template. It has the theme header, the results title over the search field, the matching posts in the Archive Compact listing with a no-results message and pagination, and the theme footer."
+msgstr "O modelo de Resultados da busca. Ten a cabeceira do tema, o título dos resultados sobre o campo de busca, as entradas coincidentes no listado Arquivo compacto cunha mensaxe de sen resultados e paxinación, e o pé de páxina do tema."
+
+#: patterns/hidden-search.php
+msgctxt "Pattern title"
+msgid "Search Results"
+msgstr "Resultados da busca"
+
+#: patterns/hidden-search-bar.php:13
+msgctxt "Name of the search bar group"
+msgid "Search Bar"
+msgstr "Barra de busca"
+
+#: patterns/hidden-search-bar.php
+msgctxt "Pattern description"
+msgid "The Search Bar template part. It has a search button on the right that opens into a field. Most templates place it after the theme footer and pin it to the bottom of the screen."
+msgstr "A parte de modelo da barra de busca. Ten un botón de busca á dereita que se abre nun campo. A maioría dos modelos sitúana despois do pé de páxina do tema e fíxana na parte inferior da pantalla."
+
+#: patterns/hidden-search-bar.php
+msgctxt "Pattern title"
+msgid "Search Bar"
+msgstr "Barra de busca"
+
+#: patterns/hidden-page.php
+msgctxt "Pattern description"
+msgid "The Pages template. It has the theme header, the featured image, title and content, the theme footer, and the search bar pinned to the bottom."
+msgstr "O modelo de Páxinas. Ten a cabeceira do tema, a imaxe destacada, o título e o contido, o pé de páxina do tema e a barra de busca fixada na parte inferior."
+
+#: patterns/hidden-page.php
+msgctxt "Pattern title"
+msgid "Pages"
+msgstr "Páxinas"
+
+#: patterns/hidden-page-sidebar.php
+msgctxt "Pattern description"
+msgid "The Pages Sidebar template. It has the featured image, title and content beside the Sidebar part on the wide width, between the theme header and the wide theme footer, with the search bar pinned to the bottom."
+msgstr "O modelo de Páxinas con barra lateral. Ten a imaxe destacada, o título e o contido xunto á parte da barra lateral en ancho amplo, entre a cabeceira do tema e o pé de páxina amplo do tema, coa barra de busca fixada na parte inferior."
+
+#: patterns/hidden-page-sidebar.php
+msgctxt "Pattern title"
+msgid "Pages Sidebar"
+msgstr "Páxinas con barra lateral"
+
+#: patterns/hidden-page-no-title.php:17 patterns/hidden-page-sidebar.php:27
+#: patterns/hidden-single-sidebar.php:37 patterns/hidden-single.php:35
+#: patterns/page-blog-home.php:48
+msgctxt "Name of the group holding the post content"
+msgid "Post Content"
+msgstr "Contido da entrada"
+
+#: patterns/hidden-page-no-title.php
+msgctxt "Pattern description"
+msgid "The Pages No Title template, for pages built from patterns. It has the theme header, the page content with no title or featured image, the theme footer, and the search bar pinned to the bottom."
+msgstr "O modelo de Páxinas sen título, para páxinas construídas con padróns. Ten a cabeceira do tema, o contido da páxina sen título nin imaxe destacada, o pé de páxina do tema e a barra de busca fixada na parte inferior."
+
+#: patterns/hidden-page-no-title.php
+msgctxt "Pattern title"
+msgid "Pages No Title"
+msgstr "Páxinas sen título"
+
+#: patterns/hidden-keep-reading.php:20 patterns/hidden-sidebar.php:29
+msgctxt "Name of the group holding one recent post"
+msgid "Recent Post"
+msgstr "Entrada recente"
+
+#: patterns/hidden-keep-reading.php:15
+msgid "Keep Reading"
+msgstr "Seguir lendo"
+
+#: patterns/hidden-keep-reading.php:14
+msgctxt "Name of the keep reading heading"
+msgid "Keep Reading Label"
+msgstr "Etiqueta de Seguir lendo"
+
+#: patterns/hidden-keep-reading.php:13
+msgctxt "Name of the keep reading group"
+msgid "Keep Reading"
+msgstr "Seguir lendo"
+
+#: patterns/hidden-keep-reading.php
+msgctxt "Pattern description"
+msgid "The end of the Single Posts templates. It has a small “Keep Reading” label over the three latest other posts, each a title and how long ago it was published."
+msgstr "O final dos modelos de Entrada individual. Ten unha pequena etiqueta «Seguir lendo» sobre as tres últimas outras entradas, cada unha cun título e o tempo que pasou desde a publicación."
+
+#: patterns/hidden-keep-reading.php
+msgctxt "Pattern title"
+msgid "Keep Reading"
+msgstr "Seguir lendo"
+
+#: patterns/hidden-index.php
+msgctxt "Pattern description"
+msgid "The Index template, also the blog home. It has the theme header, the latest posts in the Archive Full listing with pagination, the theme footer, and the search bar pinned to the bottom."
+msgstr "O modelo de Índice, tamén a páxina de inicio do blog. Ten a cabeceira do tema, as últimas entradas no listado Arquivo completo con paxinación, o pé de páxina do tema e a barra de busca fixada na parte inferior."
+
+#: patterns/hidden-index.php
+msgctxt "Pattern title"
+msgid "Index"
+msgstr "Índice"
+
+#: patterns/hidden-index-sidebar.php:18 patterns/hidden-index.php:18
+msgid "Posts"
+msgstr "Entradas"
+
+#: patterns/hidden-index-sidebar.php:17 patterns/hidden-index.php:17
+msgctxt "Name of the visually hidden posts heading"
+msgid "Posts Heading"
+msgstr "Título das entradas"
+
+#: patterns/hidden-index-sidebar.php
+msgctxt "Pattern description"
+msgid "The Index Sidebar template. It has the latest posts in full, as in Archive Full, beside the Sidebar part on the wide width, between the theme header and the wide theme footer, with the search bar pinned to the bottom."
+msgstr "O modelo de Índice con barra lateral. Ten as últimas entradas completas, como en Arquivo completo, xunto á parte da barra lateral en ancho amplo, entre a cabeceira do tema e o pé de páxina amplo do tema, coa barra de busca fixada na parte inferior."
+
+#: patterns/hidden-index-sidebar.php
+msgctxt "Pattern title"
+msgid "Index Sidebar"
+msgstr "Índice con barra lateral"
+
+#: patterns/hidden-comments.php:30
+msgctxt "Name of the group holding the comment date and edit link"
+msgid "Comment Date and Edit"
+msgstr "Data do comentario e edición"
+
+#: patterns/hidden-comments.php:27
+msgctxt "Name of the group holding the comment date and author"
+msgid "Comment Date and Author"
+msgstr "Data e autor do comentario"
+
+#: patterns/hidden-comments.php:24
+msgctxt "Name of the group holding the comment details"
+msgid "Comment Template Details"
+msgstr "Detalles do modelo de comentario"
+
+#: patterns/hidden-comments.php:23
+msgctxt "Name of the group wrapping each comment"
+msgid "Comment Template Wrapper"
+msgstr "Envoltorio do modelo de comentario"
+
+#: patterns/hidden-comments.php:16
+msgid "Comments"
+msgstr "Comentarios"
+
+#: patterns/hidden-comments.php:14
+msgctxt "Name of the group holding the comments heading and count"
+msgid "Comments Titles"
+msgstr "Títulos dos comentarios"
+
+#: patterns/hidden-comments.php
+msgctxt "Pattern description"
+msgid "The comments section of the Single Posts templates. It has a heading with the comment count, the comments with pagination, and the comment form. Each comment shows its avatar, author, date, and edit and reply links."
+msgstr "A sección de comentarios dos modelos de Entrada individual. Ten un título co número de comentarios, os comentarios con paxinación e o formulario de comentarios. Cada comentario mostra o seu avatar, autor, data e ligazóns de edición e resposta."
+
+#: patterns/hidden-comments.php
+msgctxt "Pattern title"
+msgid "Comments"
+msgstr "Comentarios"
+
+#: patterns/hidden-archive.php:17
+msgctxt "Group containing the archive title"
+msgid "Section Title"
+msgstr "Título da sección"
+
+#: patterns/hidden-archive.php:16
+msgctxt "Group block defining the main content area"
+msgid "Body"
+msgstr "Corpo"
+
+#: patterns/hidden-archive.php
+msgctxt "Pattern description"
+msgid "The All Archives template for categories, tags, authors and dates. It has the theme header, the archive title over the Archive Compact listing, the theme footer, and the search bar pinned to the bottom."
+msgstr "O modelo de Todos os arquivos para categorías, etiquetas, autores e datas. Ten a cabeceira do tema, o título do arquivo sobre o listado Arquivo compacto, o pé de páxina do tema e a barra de busca fixada na parte inferior."
+
+#: patterns/hidden-archive.php
+msgctxt "Pattern title"
+msgid "All Archives"
+msgstr "Todos os arquivos"
+
+#: patterns/hidden-archive-sidebar.php
+msgctxt "Pattern description"
+msgid "The All Archives Sidebar template. It has the archive title and the Archive Simple listing beside the Sidebar part on the wide width, between the theme header and the wide theme footer, with the search bar pinned to the bottom."
+msgstr "O modelo de Todos os arquivos con barra lateral. Ten o título do arquivo e o listado Arquivo simple xunto á parte da barra lateral en ancho amplo, entre a cabeceira do tema e o pé de páxina amplo do tema, coa barra de busca fixada na parte inferior."
+
+#: patterns/hidden-archive-sidebar.php
+msgctxt "Pattern title"
+msgid "All Archives Sidebar"
+msgstr "Todos os arquivos con barra lateral"
+
+#: patterns/hidden-404.php:27 patterns/hidden-search-bar.php:14
+#: patterns/hidden-search.php:20 patterns/overlay-contents.php:29
+msgctxt "Accessible name of the search form"
+msgid "Site"
+msgstr "Sitio"
+
+#: patterns/hidden-404.php:27 patterns/hidden-search.php:20
+msgid "Type here..."
+msgstr "Escribe aquí…"
+
+#: patterns/hidden-404.php:23
+msgid "The page you are looking for doesn't exist, or it has been moved. Please try searching using the form below."
+msgstr "A páxina que buscas non existe ou foi movida. Proba a buscar co formulario de abaixo."
+
+#: patterns/hidden-404.php:19
+msgid "Page not found."
+msgstr "Non se atopou a páxina."
+
+#: patterns/hidden-404.php:16 patterns/hidden-archive-sidebar.php:16
+#: patterns/hidden-index-sidebar.php:16 patterns/hidden-index.php:16
+#: patterns/hidden-page-no-title.php:16 patterns/hidden-page-sidebar.php:16
+#: patterns/hidden-page.php:16 patterns/hidden-search.php:16
+#: patterns/hidden-single-sidebar.php:16 patterns/hidden-single.php:16
+msgctxt "Name of the main content area group"
+msgid "Body"
+msgstr "Corpo"
+
+#: patterns/hidden-404.php
+msgctxt "Pattern description"
+msgid "The 404 template. It has the theme header, a “Page not found.” heading and a short note over the search field, and the theme footer."
+msgstr "O modelo 404. Ten a cabeceira do tema, un título «Páxina non atopada.» e unha nota breve sobre o campo de busca, e o pé de páxina do tema."
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "404"
+msgstr "404"
+
+#: patterns/hero-epigraph.php:41
+msgid "Read the blog."
+msgstr "Le o blog."
+
+#: patterns/hero-epigraph.php:39
+msgctxt "Name of the group holding the read the blog line"
+msgid "Read the blog line"
+msgstr "Liña de ler o blog"
+
+#. Translators: %1$s is a line break HTML element
+#: patterns/hero-epigraph.php:34
+msgid "I cook, I run, and I write about both%1$s—usually in that order."
+msgstr "Cociño, corro e escribo sobre ambas cousas%1$s, normalmente nesa orde."
+
+#: patterns/hero-epigraph.php:16
+msgctxt "Name of the hero epigraph group"
+msgid "Hero Epigraph"
+msgstr "Epígrafe do hero"
+
+#: patterns/hero-epigraph.php
+msgctxt "Pattern description"
+msgid "A full-height opening statement. The site title and menu sit on top, over one oversized line about the blog and an invitation to read."
+msgstr "Unha declaración de apertura a toda altura. O título do sitio e o menú ficam arriba, sobre unha liña sobredimensionada acerca do blog e un convite a ler."
+
+#: patterns/hero-epigraph.php
+msgctxt "Pattern title"
+msgid "Hero Epigraph"
+msgstr "Epígrafe do hero"
+
+#: patterns/hero-colophon.php:26
+msgid "Teacher in Porto. This is where I keep my notes on books, slow mornings, and the occasional recipe that actually works."
+msgstr "Profesora en Porto. Aquí gardo as miñas notas sobre libros, mañás tranquilas e a receita ocasional que realmente funciona."
+
+#: patterns/hero-colophon.php:22
+msgid "Howdy, I’m Lorem"
+msgstr "Ola, son Lorem"
+
+#: patterns/hero-colophon.php:20
+msgctxt "Name of the colophon text group"
+msgid "Colophon Text"
+msgstr "Texto do colofón"
+
+#: patterns/hero-colophon.php:17
+msgctxt "Name of the colophon card group"
+msgid "Colophon Card"
+msgstr "Tarxeta do colofón"
+
+#: patterns/hero-colophon.php:16
+msgctxt "Name of the hero colophon group"
+msgid "Hero Colophon"
+msgstr "Colofón do hero"
+
+#: patterns/hero-colophon.php
+msgctxt "Pattern description"
+msgid "A tinted blogger card introducing the person behind the blog. It has the site icon, a greeting, a short bio and the menu."
+msgstr "Unha tarxeta de blogueiro con ton que presenta a persoa detrás do blog. Ten a icona do sitio, unha saudación, unha biografía breve e o menú."
+
+#: patterns/hero-colophon.php
+msgctxt "Pattern title"
+msgid "Hero Colophon"
+msgstr "Colofón do hero"
+
+#: patterns/header-vertical.php:17
+msgctxt "Name of the vertical stack group"
+msgid "Vertical Stack"
+msgstr "Pila vertical"
+
+#: patterns/header-vertical.php:16
+msgctxt "Name of the vertical header wrapper group"
+msgid "Header Vertical Wrapper"
+msgstr "Envoltorio da cabeceira vertical"
+
+#: patterns/header-vertical.php:15
+msgctxt "Name of the vertical header group"
+msgid "Header Vertical"
+msgstr "Cabeceira vertical"
+
+#: patterns/header-vertical.php
+msgctxt "Pattern description"
+msgid "A sticky header rail as tall as the screen. It has the menu button on top, with the site title running vertically beneath it."
+msgstr "Unha columna de cabeceira fixa tan alta como a pantalla. Ten o botón do menú arriba, co título do sitio en vertical debaixo."
+
+#: patterns/header-vertical.php
+msgctxt "Pattern title"
+msgid "Header Vertical"
+msgstr "Cabeceira vertical"
+
+#: patterns/header-sticky.php:18
+msgctxt "Name of the group holding the site logo and title"
+msgid "Site Logo and Title"
+msgstr "Logotipo e título do sitio"
+
+#: patterns/header-sticky.php:16
+msgctxt "Name of the sticky header group"
+msgid "Header Sticky"
+msgstr "Cabeceira fixa"
+
+#: patterns/header-sticky.php
+msgctxt "Pattern description"
+msgid "A sticky full-width header bar with the site logo, title and navigation."
+msgstr "Unha barra de cabeceira fixa de ancho completo co logotipo, o título e a navegación do sitio."
+
+#: patterns/header-sticky.php
+msgctxt "Pattern title"
+msgid "Header Sticky"
+msgstr "Cabeceira fixa"
+
+#: patterns/header-default.php
+msgctxt "Pattern description"
+msgid "The theme’s default header, with the site title and tagline on the left and the navigation on the right."
+msgstr "A cabeceira por defecto do tema, co título e o lema do sitio á esquerda e a navegación á dereita."
+
+#: patterns/header-default.php
+msgctxt "Pattern title"
+msgid "Header Default"
+msgstr "Cabeceira por defecto"
+
+#: patterns/header-collapsed.php:26 patterns/header-default.php:23
+#: patterns/header-sticky.php:24 patterns/header-vertical.php:18
+#: patterns/hero-colophon.php:29 patterns/hero-epigraph.php:26
+#: patterns/navigation-overlay.php:34 patterns/overlay-contents.php:26
+#: patterns/overlay-profile.php:38
+msgctxt "Accessible name of the main site navigation"
+msgid "Primary"
+msgstr "Principal"
+
+#: patterns/header-collapsed.php:25
+msgctxt "Name of the inverted card holding the navigation"
+msgid "Navigation Card"
+msgstr "Tarxeta de navegación"
+
+#: patterns/header-collapsed.php:17
+msgctxt "Name of the group holding the site logo, title and tagline"
+msgid "Site Logo, Title and Tagline"
+msgstr "Logotipo, título e lema do sitio"
+
+#: patterns/header-collapsed.php:16 patterns/header-default.php:16
+#: patterns/header-sticky.php:17 patterns/hero-epigraph.php:19
+msgctxt "Name of the header row group"
+msgid "Header Row"
+msgstr "Fila da cabeceira"
+
+#: patterns/header-collapsed.php:15 patterns/header-default.php:15
+#: patterns/header-sticky.php:15 patterns/hero-epigraph.php:18
+msgctxt "Name of the group wrapping the header"
+msgid "Header Wrapper"
+msgstr "Envoltorio da cabeceira"
+
+#: patterns/header-collapsed.php
+msgctxt "Pattern description"
+msgid "Header with the site logo, title and tagline on the left and the navigation always collapsed behind a menu button."
+msgstr "Cabeceira co logotipo, o título e o lema do sitio á esquerda e a navegación sempre recollida tras un botón de menú."
+
+#: patterns/header-collapsed.php
+msgctxt "Pattern title"
+msgid "Header Collapsed"
+msgstr "Cabeceira recollida"
+
+#: patterns/gallery-offset.php:14
+msgctxt "Name of the offset gallery group"
+msgid "Gallery Offset Wide"
+msgstr "Galería desprazada ampla"
+
+#: patterns/gallery-offset.php
+msgctxt "Pattern description"
+msgid "Three offset columns of photographs with rounded corners, in mixed ratios."
+msgstr "Tres columnas desprazadas de fotografías con esquinas arredondadas, en proporcións mixtas."
+
+#: patterns/gallery-offset.php
+msgctxt "Pattern title"
+msgid "Gallery Offset"
+msgstr "Galería desprazada"
+
+#: patterns/gallery-offset-full.php:82 patterns/gallery-offset.php:82
+msgctxt "Alt text for the editorial portrait image"
+msgid "A person in profile, in shadow against a blue sky."
+msgstr "Unha persoa de perfil, en sombra contra un ceo azul."
+
+#: patterns/gallery-offset-full.php:74 patterns/gallery-offset.php:74
+msgctxt "Alt text for the desk fan image"
+msgid "A desk fan blurred mid-spin against a blue background."
+msgstr "Un ventilador de mesa borroso en pleno xiro sobre un fondo azul."
+
+#: patterns/gallery-offset-full.php:39 patterns/gallery-offset.php:39
+msgctxt "Name of the spacer that offsets the middle gallery column"
+msgid "Column Offset"
+msgstr "Desprazamento da columna"
+
+#: patterns/gallery-offset-full.php:21 patterns/gallery-offset-full.php:29
+#: patterns/gallery-offset-full.php:47 patterns/gallery-offset-full.php:55
+#: patterns/gallery-offset-full.php:69 patterns/gallery-offset-full.php:77
+#: patterns/gallery-offset.php:21 patterns/gallery-offset.php:29
+#: patterns/gallery-offset.php:47 patterns/gallery-offset.php:55
+#: patterns/gallery-offset.php:69 patterns/gallery-offset.php:77
+msgctxt "Name of the spacer between gallery images"
+msgid "Image Gap"
+msgstr "Separación entre imaxes"
+
+#: patterns/gallery-offset-full.php:14
+msgctxt "Name of the full-width offset gallery group"
+msgid "Gallery Offset Full Width"
+msgstr "Galería desprazada de ancho completo"
+
+#: patterns/gallery-offset-full.php
+msgctxt "Pattern description"
+msgid "The offset gallery at full width. Its three columns hold photographs with rounded corners, in mixed ratios."
+msgstr "A galería desprazada a ancho completo. As súas tres columnas teñen fotografías con esquinas arredondadas, en proporcións mixtas."
+
+#: patterns/gallery-offset-full.php
+msgctxt "Pattern title"
+msgid "Gallery Offset Full"
+msgstr "Galería desprazada completa"
+
+#: patterns/gallery-grid.php:69
+msgctxt "Alt text for the sculpture image"
+msgid "A black ribbon-like sculpture curving across a pale background."
+msgstr "Unha escultura negra con forma de cinta que se curva sobre un fondo pálido."
+
+#: patterns/gallery-grid.php:65
+msgctxt "Alt text for the facade image"
+msgid "A blurred figure walking past an orange facade."
+msgstr "Unha figura borrosa que pasa diante dunha fachada laranxa."
+
+#: patterns/gallery-grid.php:14
+msgctxt "Name of the gallery grid group"
+msgid "Gallery Grid"
+msgstr "Cuadrícula da galería"
+
+#: patterns/gallery-grid.php
+msgctxt "Pattern description"
+msgid "A square photo grid at reading width, with a text tile linking to the gallery’s Instagram."
+msgstr "Unha cuadrícula de fotos cadradas ao ancho de lectura, cun mosaico de texto que enlaza co Instagram da galería."
+
+#: patterns/gallery-grid.php
+msgctxt "Pattern title"
+msgid "Gallery Grid"
+msgstr "Cuadrícula da galería"
+
+#: patterns/gallery-grid-wide.php:14
+msgctxt "Name of the wide gallery grid group"
+msgid "Gallery Grid Wide"
+msgstr "Cuadrícula da galería ampla"
+
+#: patterns/gallery-grid-wide.php
+msgctxt "Pattern description"
+msgid "The square photo grid at band width, with a text tile linking to the gallery’s Instagram."
+msgstr "A cuadrícula de fotos cadradas ao ancho de banda, cun mosaico de texto que enlaza co Instagram da galería."
+
+#: patterns/gallery-grid-wide.php
+msgctxt "Pattern title"
+msgid "Gallery Grid Wide"
+msgstr "Cuadrícula da galería ampla"
+
+#: patterns/gallery-grid-full.php:61 patterns/gallery-grid-wide.php:61
+#: patterns/gallery-grid.php:61 patterns/gallery-offset-full.php:60
+#: patterns/gallery-offset.php:60
+msgctxt "Alt text for the lead letter image"
+msgid "The number 27 fading into blue and pink light."
+msgstr "O número 27 esvaecéndose nunha luz azul e rosa."
+
+#: patterns/gallery-grid-full.php:57 patterns/gallery-grid-wide.php:57
+#: patterns/gallery-grid.php:57
+msgctxt "Alt text for the studio close-up image"
+msgid "Metal cylinders standing on a gray surface."
+msgstr "Cilindros de metal sobre unha superficie gris."
+
+#: patterns/gallery-grid-full.php:53 patterns/gallery-grid-wide.php:53
+#: patterns/gallery-grid.php:53
+msgctxt "Alt text for the back view of the monobloc chair image"
+msgid "A blurred plastic chair seen from behind, in iridescent pastel tones."
+msgstr "Unha cadeira de plástico borrosa vista por detrás, en tons pastel irisados."
+
+#: patterns/gallery-grid-full.php:49 patterns/gallery-grid-wide.php:49
+#: patterns/gallery-grid.php:49 patterns/gallery-offset-full.php:66
+#: patterns/gallery-offset.php:66
+msgctxt "Alt text for the capital letter image"
+msgid "A capital A pressed into brushed metal."
+msgstr "Unha A maiúscula estampada en metal cepillado."
+
+#: patterns/gallery-grid-full.php:37 patterns/gallery-grid-wide.php:37
+#: patterns/gallery-grid.php:37 patterns/gallery-offset-full.php:34
+#: patterns/gallery-offset.php:34
+msgctxt "Alt text for the pendant lamp image"
+msgid "A glowing pendant lamp above a warm orange room."
+msgstr "Unha lámpada colgante luminosa sobre unha estancia laranxa cálida."
+
+#: patterns/gallery-grid-full.php:33 patterns/gallery-grid-wide.php:33
+#: patterns/gallery-grid.php:33 patterns/gallery-offset-full.php:26
+#: patterns/gallery-offset.php:26
+msgctxt "Alt text for the staircase image"
+msgid "A black staircase climbing a white wall."
+msgstr "Unha escaleira negra que sobe por unha parede branca."
+
+#: patterns/gallery-grid-full.php:29 patterns/gallery-grid-wide.php:29
+#: patterns/gallery-grid.php:29 patterns/gallery-offset-full.php:18
+#: patterns/gallery-offset.php:18
+msgctxt "Alt text for the metal table image"
+msgid "A dark metal tabletop on a single thin leg against a hazy sky."
+msgstr "Un tablero de metal escuro sobre unha única pata fina contra un ceo brumoso."
+
+#: patterns/gallery-grid-full.php:23 patterns/gallery-grid-wide.php:23
+#: patterns/gallery-grid.php:23
+msgid "@ipsum"
+msgstr "@ipsum"
+
+#: patterns/gallery-grid-full.php:19 patterns/gallery-grid-wide.php:19
+#: patterns/gallery-grid.php:19
+msgid "Instagram"
+msgstr "Instagram"
+
+#: patterns/gallery-grid-full.php:17 patterns/gallery-grid-wide.php:17
+#: patterns/gallery-grid.php:17
+msgctxt "Name of the tile info stack group"
+msgid "Info Stack"
+msgstr "Pila de información"
+
+#: patterns/gallery-grid-full.php:16 patterns/gallery-grid-wide.php:16
+#: patterns/gallery-grid.php:16
+msgctxt "Name of the gallery text tile"
+msgid "Grid Unit"
+msgstr "Unidade da cuadrícula"
+
+#: patterns/gallery-grid-full.php:14
+msgctxt "Name of the full-width gallery grid group"
+msgid "Gallery Grid Full"
+msgstr "Cuadrícula da galería completa"
+
+#: patterns/gallery-grid-full.php
+msgctxt "Pattern description"
+msgid "The square photo grid at full width, with a text tile linking to the gallery’s Instagram."
+msgstr "A cuadrícula de fotos cadradas a ancho completo, cun mosaico de texto que enlaza co Instagram da galería."
+
+#: patterns/gallery-grid-full.php
+msgctxt "Pattern title"
+msgid "Gallery Grid Full"
+msgstr "Cuadrícula da galería completa"
+
+#: patterns/format-link.php:23
+msgid "https://example.com"
+msgstr "https://example.com"
+
+#: patterns/format-link.php:21
+msgctxt "Name of the link line group"
+msgid "Link Line"
+msgstr "Liña de ligazón"
+
+#: patterns/format-link.php:18
+msgid "Elsewhere: a long read on how lorem ipsum took over design—five centuries of scrambled Cicero standing in for the words to come."
+msgstr "Noutro lugar: unha lectura longa sobre como o lorem ipsum se apoderou do deseño, cinco séculos de Cicerón desordenado no lugar das palabras por vir."
+
+#: patterns/format-link.php:16
+msgctxt "Name of the link format card group"
+msgid "Format Link Wrapper"
+msgstr "Envoltorio do formato ligazón"
+
+#: patterns/format-link.php:15
+msgctxt "Name of the link format group"
+msgid "Format Link"
+msgstr "Formato ligazón"
+
+#: patterns/format-link.php
+msgctxt "Pattern description"
+msgid "A link-format post body. It has a bold line about the destination, with the link set off by a dotted rule."
+msgstr "O corpo dunha entrada de formato ligazón. Ten unha liña en negriña sobre o destino, coa ligazón destacada por unha regra de puntos."
+
+#: patterns/format-link.php
+msgctxt "Pattern title"
+msgid "Format Link"
+msgstr "Formato ligazón"
+
+#: patterns/format-audio.php:27
+msgid "The first recording to make it into a post: three minutes of typing, stretched until it sounds like weather"
+msgstr "A primeira gravación que chegou a unha entrada: tres minutos de teclear, estirados ata que soan a tempo atmosférico"
+
+#: patterns/format-audio.php:23
+msgid "The keyboard, slowed down"
+msgstr "O teclado, a cámara lenta"
+
+#: patterns/format-audio.php:18 patterns/gallery-grid-full.php:45
+#: patterns/gallery-grid-wide.php:45 patterns/gallery-grid.php:45
+#: patterns/gallery-offset-full.php:44 patterns/gallery-offset.php:44
+msgctxt "Alt text for the monobloc chair image"
+msgid "A blurred plastic chair in blue and cream tones."
+msgstr "Unha cadeira de plástico borrosa en tons azuis e crema."
+
+#: patterns/format-audio.php:16
+msgctxt "Name of the audio format card group"
+msgid "Format Audio Wrapper"
+msgstr "Envoltorio do formato audio"
+
+#: patterns/format-audio.php:15
+msgctxt "Name of the audio format group"
+msgid "Format Audio"
+msgstr "Formato audio"
+
+#: patterns/format-audio.php
+msgctxt "Pattern description"
+msgid "An audio-format post body. It has cover art, a title and a one-line description over the player."
+msgstr "O corpo dunha entrada de formato audio. Ten a portada, un título e unha descrición dunha liña sobre o reprodutor."
+
+#: patterns/format-audio.php
+msgctxt "Pattern title"
+msgid "Format Audio"
+msgstr "Formato audio"
+
+#: patterns/footer.php:15
+msgctxt "Name of the footer group"
+msgid "Footer"
+msgstr "Pé de páxina"
+
+#: patterns/footer.php
+msgctxt "Pattern description"
+msgid "The theme’s default footer, with the credit line and social links in a compact row."
+msgstr "O pé de páxina por defecto do tema, coa liña de créditos e as ligazóns sociais nunha fila compacta."
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr "Pé de páxina"
+
+#: patterns/footer-wide.php:16 patterns/footer.php:16
+msgctxt "Name of the footer row group"
+msgid "Footer Row"
+msgstr "Fila do pé de páxina"
+
+#: patterns/footer-wide.php:15
+msgctxt "Name of the wide footer group"
+msgid "Footer Wide"
+msgstr "Pé de páxina amplo"
+
+#: patterns/footer-wide.php
+msgctxt "Pattern description"
+msgid "The default footer stretched to the wide width, with the credit line and social links at either end of the row. The sidebar templates use it."
+msgstr "O pé de páxina por defecto estendido ao ancho amplo, coa liña de créditos e as ligazóns sociais nos dous extremos da fila. Os modelos con barra lateral úsano."
+
+#: patterns/footer-wide.php
+msgctxt "Pattern title"
+msgid "Footer Wide"
+msgstr "Pé de páxina amplo"
+
+#: patterns/footer-subscribe.php:48
+msgid "↑"
+msgstr "↑"
+
+#: patterns/footer-subscribe.php:48
+msgid "Back to top"
+msgstr "Volver arriba"
+
+#: patterns/footer-subscribe.php:47
+msgctxt "Name of the back to top paragraph"
+msgid "Back to Top"
+msgstr "Volver arriba"
+
+#: patterns/footer-subscribe.php:34
+msgctxt "Name of the credit line row group"
+msgid "Credit Line"
+msgstr "Liña de créditos"
+
+#: patterns/footer-subscribe.php:29 patterns/overlay-profile.php:42
+#: patterns/page-blog-home.php:104
+msgid "Subscribe"
+msgstr "Subscribirse"
+
+#: patterns/footer-subscribe.php:23
+msgid "New essays arrive as they’re published—no noise."
+msgstr "Os novos ensaios chegan cando se publican, sen ruído."
+
+#: patterns/footer-subscribe.php:19
+msgid "The quiet kind of newsletter."
+msgstr "O tipo tranquilo de boletín."
+
+#: patterns/footer-subscribe.php:17
+msgctxt "Name of the subscribe title group"
+msgid "Title Wrapper"
+msgstr "Envoltorio do título"
+
+#: patterns/footer-subscribe.php:16
+msgctxt "Name of the subscribe card group"
+msgid "Subscribe Card"
+msgstr "Tarxeta de subscrición"
+
+#: patterns/footer-subscribe.php:15
+msgctxt "Name of the subscribe footer group"
+msgid "Footer Subscribe"
+msgstr "Pé de páxina de subscrición"
+
+#: patterns/footer-subscribe.php
+msgctxt "Pattern description"
+msgid "A footer that leads with the subscribe invitation, over the credit line. The inverted card holds a quiet pitch and a full-width button."
+msgstr "Un pé de páxina que comeza co convite á subscrición, sobre a liña de créditos. A tarxeta invertida contén unha proposta tranquila e un botón de ancho completo."
+
+#: patterns/footer-subscribe.php
+msgctxt "Pattern title"
+msgid "Footer Subscribe"
+msgstr "Pé de páxina de subscrición"
+
+#: patterns/footer-social.php:16
+msgctxt "Name of the title and social links group"
+msgid "Title and Social Links"
+msgstr "Título e ligazóns sociais"
+
+#: patterns/footer-social.php:15
+msgctxt "Name of the social footer group"
+msgid "Footer Social"
+msgstr "Pé de páxina social"
+
+#: patterns/footer-social.php
+msgctxt "Pattern description"
+msgid "A centered footer. It has the social icons over the site title in uppercase, with the credit line beneath."
+msgstr "Un pé de páxina centrado. Ten as iconas sociais sobre o título do sitio en maiúsculas, coa liña de créditos debaixo."
+
+#: patterns/footer-social.php
+msgctxt "Pattern title"
+msgid "Footer Social"
+msgstr "Pé de páxina social"
+
+#. translators: Designed with WordPress. %s: WordPress link.
+#: patterns/footer-centered.php:28 patterns/footer-social.php:35
+#: patterns/footer-subscribe.php:40 patterns/footer-wide.php:22
+#: patterns/footer.php:22
+msgid "Designed with %s"
+msgstr "Deseñado con %s"
+
+#: patterns/footer-centered.php:23 patterns/footer-social.php:30
+#: patterns/footer-subscribe.php:35
+msgctxt "Name of the credit line paragraph"
+msgid "Credit Line"
+msgstr "Liña de créditos"
+
+#: patterns/footer-centered.php:18
+msgctxt "Name of the fit-text site name paragraph"
+msgid "Title - Fit Text"
+msgstr "Título: texto axustado"
+
+#: patterns/footer-centered.php:17 patterns/header-default.php:17
+#: patterns/hero-epigraph.php:20 patterns/navigation-overlay.php:27
+msgctxt "Name of the group holding the site title and tagline"
+msgid "Title and Tagline"
+msgstr "Título e lema"
+
+#: patterns/footer-centered.php:16
+msgctxt "Name of the centered footer card group"
+msgid "Footer Centered Wrapper"
+msgstr "Envoltorio do pé de páxina centrado"
+
+#: patterns/footer-centered.php:15
+msgctxt "Name of the centered footer group"
+msgid "Footer Centered"
+msgstr "Pé de páxina centrado"
+
+#: patterns/footer-centered.php
+msgctxt "Pattern description"
+msgid "A centered footer on an inverted card. The site name runs large over the tagline, with the credit line beneath."
+msgstr "Un pé de páxina centrado sobre unha tarxeta invertida. O nome do sitio aparece en grande sobre o lema, coa liña de créditos debaixo."
+
+#: patterns/footer-centered.php
+msgctxt "Pattern title"
+msgid "Footer Centered"
+msgstr "Pé de páxina centrado"
+
+#: patterns/events-list.php:126
+msgid "Online, from anywhere"
+msgstr "En liña, desde calquera lugar"
+
+#: patterns/events-list.php:121
+msgid "Sat, Jan 9"
+msgstr "Sáb, 9 xan"
+
+#: patterns/events-list.php:114
+msgid "Forever in draft: a conversation"
+msgstr "Para sempre en borrador: unha conversa"
+
+#: patterns/events-list.php:112
+msgctxt "Name of the fourth event row group"
+msgid "Event Row 4"
+msgstr "Fila de evento 4"
+
+#: patterns/events-list.php:98
+msgid "São Paulo, Brazil"
+msgstr "São Paulo, Brasil"
+
+#: patterns/events-list.php:93
+msgid "Fri, Dec 11"
+msgstr "Ven, 11 dec"
+
+#: patterns/events-list.php:86
+msgid "Sounds, played loud"
+msgstr "Sons, a todo volume"
+
+#: patterns/events-list.php:84
+msgctxt "Name of the third event row group"
+msgid "Event Row 3"
+msgstr "Fila de evento 3"
+
+#: patterns/events-list.php:70
+msgid "Lisbon, Portugal"
+msgstr "Lisboa, Portugal"
+
+#: patterns/events-list.php:65
+msgid "Sat, Nov 28"
+msgstr "Sáb, 28 nov"
+
+#: patterns/events-list.php:58
+msgid "Pictures, printed small"
+msgstr "Imaxes, impresas en pequeno"
+
+#: patterns/events-list.php:56
+msgctxt "Name of the second event row group"
+msgid "Event Row 2"
+msgstr "Fila de evento 2"
+
+#: patterns/events-list.php:48 patterns/events-list.php:76
+#: patterns/events-list.php:104 patterns/events-list.php:132
+msgid "Reserve a seat"
+msgstr "Reserva un asento"
+
+#: patterns/events-list.php:47 patterns/events-list.php:75
+#: patterns/events-list.php:103 patterns/events-list.php:131
+#: patterns/format-link.php:22 patterns/overlay-profile.php:41
+#: patterns/overlay-profile.php:45 patterns/overlay-profile.php:49
+#: patterns/overlay-profile.php:53
+msgctxt "Name of the link paragraph"
+msgid "Link"
+msgstr "Ligazón"
+
+#: patterns/events-list.php:46 patterns/events-list.php:74
+#: patterns/events-list.php:102 patterns/events-list.php:130
+msgctxt "Name of the link and icon group"
+msgid "Link and Icon"
+msgstr "Ligazón e icona"
+
+#: patterns/events-list.php:42
+msgid "Porto, Portugal"
+msgstr "Porto, Portugal"
+
+#: patterns/events-list.php:37
+msgid "Thu, Nov 12"
+msgstr "Xov, 12 nov"
+
+#: patterns/events-list.php:35 patterns/events-list.php:63
+#: patterns/events-list.php:91 patterns/events-list.php:119
+msgctxt "Name of the group holding the event date"
+msgid "Event Date"
+msgstr "Data do evento"
+
+#: patterns/events-list.php:34 patterns/events-list.php:62
+#: patterns/events-list.php:90 patterns/events-list.php:118
+msgctxt "Name of the group holding the event date and place"
+msgid "Date and Place"
+msgstr "Data e lugar"
+
+#: patterns/events-list.php:33 patterns/events-list.php:61
+#: patterns/events-list.php:89 patterns/events-list.php:117
+msgctxt "Name of the group holding the event date, place and link"
+msgid "Event Details"
+msgstr "Detalles do evento"
+
+#: patterns/events-list.php:30
+msgid "Essays, read aloud"
+msgstr "Ensaios, lidos en voz alta"
+
+#: patterns/events-list.php:28
+msgctxt "Name of the first event row group"
+msgid "Event Row 1"
+msgstr "Fila de evento 1"
+
+#: patterns/events-list.php:27
+msgctxt "Name of the events stack group"
+msgid "Events Stack"
+msgstr "Pilla de eventos"
+
+#: patterns/events-list.php:23
+msgid "The blog steps off the screen now and then. These are the dates."
+msgstr "O blog sae da pantalla de cando en vez. Estas son as datas."
+
+#: patterns/events-list.php:19
+msgid "Out of the browser"
+msgstr "Fóra do navegador"
+
+#: patterns/events-list.php:17 patterns/format-audio.php:21
+msgctxt "Name of the title and description group"
+msgid "Title and Description"
+msgstr "Título e descrición"
+
+#: patterns/events-list.php:16
+msgctxt "Name of the events list wrapper group"
+msgid "Events List Wrapper"
+msgstr "Contedor da lista de eventos"
+
+#: patterns/events-list.php:15
+msgctxt "Name of the events list group"
+msgid "Events List"
+msgstr "Lista de eventos"
+
+#: patterns/events-list.php
+msgctxt "Pattern description"
+msgid "A stack of event rows under dotted rules. Each row has the title, date and place, with a reserve link on the right."
+msgstr "Unha pilla de filas de eventos baixo regras punteadas. Cada fila ten o título, a data e o lugar, cunha ligazón de reserva á dereita."
+
+#: patterns/events-list.php
+msgctxt "Pattern title"
+msgid "Events List"
+msgstr "Lista de eventos"
+
+#: patterns/cta-search.php:20
+msgctxt "Accessible name of the search form"
+msgid "Posts"
+msgstr "Entradas"
+
+#: patterns/cta-search.php:20
+msgid "A word you remember…"
+msgstr "Unha palabra que lembres…"
+
+#: patterns/cta-search.php:20 patterns/hidden-404.php:27
+#: patterns/hidden-search-bar.php:14 patterns/hidden-search.php:20
+#: patterns/overlay-contents.php:29
+msgid "Search"
+msgstr "Buscar"
+
+#: patterns/cta-search.php:17
+msgid "Find the post you half-remember."
+msgstr "Atopa a entrada que lembras a medias."
+
+#: patterns/cta-search.php:15
+msgctxt "Name of the group holding the search call to action heading and field"
+msgid "CTA Search Wrapper"
+msgstr "Contedor da busca da chamada á acción"
+
+#: patterns/cta-search.php:14
+msgctxt "Name of the search call to action group"
+msgid "CTA Search"
+msgstr "Busca da chamada á acción"
+
+#: patterns/cta-search.php
+msgctxt "Pattern description"
+msgid "A search invitation, with a display heading over the search field."
+msgstr "Un convite á busca, cun título destacado sobre o campo de busca."
+
+#: patterns/cta-search.php
+msgctxt "Pattern title"
+msgid "Search Call to Action"
+msgstr "Chamada á acción de busca"
+
+#: patterns/cta-membership.php:38
+msgid "View plans"
+msgstr "Ver plans"
+
+#: patterns/cta-membership.php:34
+msgid "Join Us"
+msgstr "Únete"
+
+#: patterns/cta-membership.php:28
+msgid "Friends get every essay, the unposted monthly letter, first seats when the blog exits, a print from the archive now and then—and the good feeling of running a quiet space. Cancel anytime. No hard feelings."
+msgstr "Os amigos reciben cada ensaio, a carta mensual sen publicar, os primeiros asentos cando o blog sae á rúa, unha copia do arquivo de cando en vez… e a boa sensación de manter un espazo tranquilo. Cancela cando queiras. Sen rancor."
+
+#: patterns/cta-membership.php:24
+msgid "Become a friend of the blog"
+msgstr "Fai te amigo do blog"
+
+#: patterns/cta-membership.php:22 patterns/page-bio.php:27
+#: patterns/page-blog-home.php:92 patterns/text-alternating.php:24
+#: patterns/text-alternating.php:38 patterns/text-alternating.php:64
+msgctxt "Name of the Title and Paragraph element"
+msgid "Title and Paragraph"
+msgstr "Título e parágrafo"
+
+#: patterns/cta-membership.php:21
+msgctxt "Name of the membership copy group"
+msgid "Copy"
+msgstr "Texto"
+
+#: patterns/cta-membership.php:17
+msgctxt "Name of the site screenshot cover"
+msgid "Site Screenshot"
+msgstr "Captura do sitio"
+
+#: patterns/cta-membership.php:17 patterns/cta-membership.php:18
+#: patterns/gallery-grid-full.php:41 patterns/gallery-grid-wide.php:41
+#: patterns/gallery-grid.php:41 patterns/gallery-offset-full.php:52
+#: patterns/gallery-offset.php:52
+msgctxt "Alt text for the polygons image"
+msgid "Rows of glossy black hollow cones catching the light."
+msgstr "Filas de conos negros ocos e brillantes que captan a luz."
+
+#: patterns/cta-membership.php:16
+msgctxt "Name of the membership card group"
+msgid "Membership Call to Action Wrapper"
+msgstr "Contedor da chamada á acción de afiliación"
+
+#: patterns/cta-membership.php:15
+msgctxt "Name of the membership call to action group"
+msgid "Membership Call to Action"
+msgstr "Chamada á acción de afiliación"
+
+#: patterns/cta-membership.php
+msgctxt "Pattern description"
+msgid "A membership invitation on a tinted card. It has the site screenshot cover above the pitch and two buttons."
+msgstr "Un convite de afiliación nunha tarxeta tinguida. Ten a capa da captura do sitio sobre a proposta e dous botóns."
+
+#: patterns/cta-membership.php
+msgctxt "Pattern title"
+msgid "Membership Call to Action"
+msgstr "Chamada á acción de afiliación"
+
+#: patterns/contact-say-hi.php:20
+msgctxt "Name of the spacer under the contact heading"
+msgid "Heading Gap"
+msgstr "Espazo do título"
+
+#: patterns/contact-say-hi.php:17
+msgid "Got questions? <br><a href=\"#\" rel=\"nofollow\">Feel free to reach out.</a>"
+msgstr "Tes preguntas? <br><a href=\"#\" rel=\"nofollow\">Non dubides en escribirnos.</a>"
+
+#: patterns/contact-say-hi.php:15
+msgctxt "Name of the say hi contact wrapper group"
+msgid "Contact Say Hi Wrapper"
+msgstr "Contedor de contacto Di ola"
+
+#: patterns/contact-say-hi.php:14
+msgctxt "Name of the say hi contact group"
+msgid "Contact Say Hi"
+msgstr "Contacto Di ola"
+
+#: patterns/contact-say-hi.php
+msgctxt "Pattern description"
+msgid "A centered contact invitation. A display heading with the reach-out link sits over a row of social icons."
+msgstr "Un convite de contacto centrado. Un título destacado coa ligazón de contacto sitúase sobre unha fila de iconas sociais."
+
+#: patterns/contact-say-hi.php
+msgctxt "Pattern title"
+msgid "Contact Say Hi"
+msgstr "Contacto Di ola"
+
+#: patterns/archive-standard.php:15
+msgctxt "Name of the Archive Standard query"
+msgid "Archive Standard"
+msgstr "Arquivo estándar"
+
+#: patterns/archive-standard.php
+msgctxt "Pattern description"
+msgid "The classic listing. Each post shows its featured image, title, meta, and an excerpt with a Read more link."
+msgstr "A listaxe clásica. Cada entrada mostra a súa imaxe destacada, título, meta e un extracto cunha ligazón de ler máis."
+
+#: patterns/archive-standard.php
+msgctxt "Pattern title"
+msgid "Archive Standard"
+msgstr "Arquivo estándar"
+
+#: patterns/archive-simple.php:17 patterns/hidden-archive-sidebar.php:25
+msgctxt "Name of the archive row group"
+msgid "Archive Row"
+msgstr "Fila de arquivo"
+
+#: patterns/archive-simple.php:15 patterns/hidden-archive-sidebar.php:23
+msgctxt "Name of the Archive Simple query"
+msgid "Archive Simple"
+msgstr "Arquivo simple"
+
+#: patterns/archive-simple.php
+msgctxt "Pattern description"
+msgid "A lean chronological list of titles, dates, categories, and reading time. It inherits the template’s query, so turn that off when using it inside a page."
+msgstr "Unha lista cronolóxica sinxela de títulos, datas, categorías e tempo de lectura. Herda a consulta do modelo, así que desactívao ao usala dentro dunha páxina."
+
+#: patterns/archive-simple.php
+msgctxt "Pattern title"
+msgid "Archive Simple"
+msgstr "Arquivo simple"
+
+#: patterns/archive-photographic.php:17
+msgctxt "Name of the photo card group"
+msgid "Photo Card"
+msgstr "Tarxeta de foto"
+
+#: patterns/archive-photographic.php:15
+msgctxt "Name of the Archive Photographic query"
+msgid "Archive Photographic"
+msgstr "Arquivo fotográfico"
+
+#: patterns/archive-photographic.php
+msgctxt "Pattern description"
+msgid "The images lead: a grid of square photographs with small captions of title and date."
+msgstr "As imaxes levan o protagonismo: unha cuadrícula de fotografías cadradas con pequenas lendas de título e data."
+
+#: patterns/archive-photographic.php
+msgctxt "Pattern title"
+msgid "Archive Photographic"
+msgstr "Arquivo fotográfico"
+
+#: patterns/archive-minimal.php:17
+msgctxt "Name of the minimal row group"
+msgid "Minimal Row"
+msgstr "Fila mínima"
+
+#: patterns/archive-minimal.php:15
+msgctxt "Name of the Archive Minimal query"
+msgid "Archive Minimal"
+msgstr "Arquivo mínimo"
+
+#: patterns/archive-minimal.php
+msgctxt "Pattern description"
+msgid "Big post titles and a whisper of meta, nothing else."
+msgstr "Títulos de entrada grandes e un chisco de meta, nada máis."
+
+#: patterns/archive-minimal.php
+msgctxt "Pattern title"
+msgid "Archive Minimal"
+msgstr "Arquivo mínimo"
+
+#: patterns/archive-lead.php:22
+msgctxt "Name of the archive list query"
+msgid "Archive List"
+msgstr "Lista de arquivo"
+
+#: patterns/archive-lead.php:18
+msgid "Watch, Read, Listen"
+msgstr "Ver, ler, escoitar"
+
+#: patterns/archive-lead.php:16 patterns/hidden-archive-sidebar.php:19
+#: patterns/hidden-search.php:17
+msgctxt "Name of the group holding the section title"
+msgid "Section Title"
+msgstr "Título da sección"
+
+#: patterns/archive-lead.php:15
+msgctxt "Name of the archive lead group"
+msgid "Archive Lead"
+msgstr "Cabeceira de arquivo"
+
+#: patterns/archive-lead.php
+msgctxt "Pattern description"
+msgid "A section lead. It has a small Manrope label over the five latest posts in the compact, imageless listing."
+msgstr "Unha cabeceira de sección. Ten unha pequena etiqueta en Manrope sobre as cinco últimas entradas nunha listaxe compacta e sen imaxes."
+
+#: patterns/archive-lead.php
+msgctxt "Pattern title"
+msgid "Archive Lead"
+msgstr "Cabeceira de arquivo"
+
+#: patterns/archive-full.php:50 patterns/hidden-index-sidebar.php:58
+#: patterns/hidden-index.php:56 patterns/page-blog-home.php:64
+msgctxt "Name of the arrow after the comments call to action"
+msgid "Call to Action Arrow"
+msgstr "Frecha da chamada á acción"
+
+#: patterns/archive-full.php:46 patterns/hidden-index-sidebar.php:54
+#: patterns/hidden-index.php:52 patterns/page-blog-home.php:60
+msgctxt "Name of the comments call to action paragraph"
+msgid "Comments Call to Action"
+msgstr "Chamada á acción dos comentarios"
+
+#: patterns/archive-full.php:39 patterns/hidden-index-sidebar.php:47
+#: patterns/hidden-index.php:45 patterns/page-blog-home.php:53
+msgctxt "Name of the group holding the comments and the call to action"
+msgid "Comments and Call to Action"
+msgstr "Comentarios e chamada á acción"
+
+#: patterns/archive-full.php:38 patterns/hidden-index-sidebar.php:46
+#: patterns/hidden-index.php:44 patterns/page-blog-home.php:52
+msgctxt "Name of the group wrapping the comments"
+msgid "Comments Wrapper"
+msgstr "Contedor dos comentarios"
+
+#: patterns/archive-full.php:18 patterns/archive-standard.php:18
+#: patterns/hidden-index-sidebar.php:26 patterns/hidden-index.php:24
+#: patterns/hidden-page-sidebar.php:19 patterns/hidden-page.php:17
+#: patterns/hidden-single-sidebar.php:19 patterns/hidden-single.php:17
+#: patterns/page-blog-home.php:30
+msgctxt "Name of the group wrapping the featured image"
+msgid "Featured Image Wrapper"
+msgstr "Contedor da imaxe destacada"
+
+#: patterns/archive-full.php
+msgctxt "Pattern description"
+msgid "A listing of whole posts, like the home feed. Each post shows its featured image, title, meta, full content, and the conversation link."
+msgstr "Unha listaxe de entradas completas, como o feed de inicio. Cada entrada mostra a súa imaxe destacada, título, meta, contido completo e a ligazón á conversa."
+
+#: patterns/archive-full.php
+msgctxt "Pattern title"
+msgid "Archive Full"
+msgstr "Arquivo completo"
+
+#: patterns/archive-compact.php:35 patterns/archive-full.php:51
+#: patterns/archive-lead.php:42 patterns/archive-standard.php:39
+#: patterns/hidden-index-sidebar.php:59 patterns/hidden-index.php:57
+#: patterns/hidden-search.php:43 patterns/page-blog-home.php:65
+msgid "›"
+msgstr "›"
+
+#: patterns/archive-compact.php:35 patterns/archive-lead.php:42
+#: patterns/archive-standard.php:39 patterns/hidden-search.php:43
+msgid "Read more"
+msgstr "Ler máis"
+
+#: patterns/archive-compact.php:32 patterns/archive-lead.php:39
+#: patterns/archive-standard.php:36 patterns/hidden-search.php:40
+msgctxt "Name of the group holding the post excerpt and read more link"
+msgid "Post Template Copy"
+msgstr "Texto do modelo de entrada"
+
+#: patterns/archive-compact.php:25 patterns/archive-full.php:29
+#: patterns/archive-full.php:43 patterns/archive-lead.php:32
+#: patterns/archive-simple.php:24 patterns/archive-simple.php:30
+#: patterns/archive-standard.php:29 patterns/hidden-archive-sidebar.php:32
+#: patterns/hidden-archive-sidebar.php:38 patterns/hidden-index-sidebar.php:37
+#: patterns/hidden-index-sidebar.php:51 patterns/hidden-index.php:35
+#: patterns/hidden-index.php:49 patterns/hidden-search.php:33
+#: patterns/hidden-single-sidebar.php:30 patterns/hidden-single.php:28
+#: patterns/page-blog-home.php:41 patterns/page-blog-home.php:57
+msgid "·"
+msgstr "·"
+
+#: patterns/archive-compact.php:24 patterns/archive-full.php:28
+#: patterns/archive-full.php:42 patterns/archive-lead.php:31
+#: patterns/archive-simple.php:23 patterns/archive-simple.php:29
+#: patterns/archive-standard.php:28 patterns/hidden-archive-sidebar.php:31
+#: patterns/hidden-archive-sidebar.php:37 patterns/hidden-index-sidebar.php:36
+#: patterns/hidden-index-sidebar.php:50 patterns/hidden-index.php:34
+#: patterns/hidden-index.php:48 patterns/hidden-search.php:32
+#: patterns/hidden-single-sidebar.php:29 patterns/hidden-single.php:27
+#: patterns/page-blog-home.php:40 patterns/page-blog-home.php:56
+msgctxt "Name of the paragraph separating post meta items"
+msgid "Meta Separator"
+msgstr "Separador de meta"
+
+#: patterns/archive-compact.php:21 patterns/archive-full.php:25
+#: patterns/archive-lead.php:28 patterns/archive-simple.php:20
+#: patterns/archive-standard.php:25 patterns/hidden-archive-sidebar.php:28
+#: patterns/hidden-index-sidebar.php:33 patterns/hidden-index.php:31
+#: patterns/hidden-search.php:29 patterns/hidden-single-sidebar.php:26
+#: patterns/hidden-single.php:24 patterns/page-blog-home.php:37
+msgctxt "Name of the group holding the post date and categories"
+msgid "Date and Categories"
+msgstr "Data e categorías"
+
+#: patterns/archive-compact.php:18 patterns/archive-full.php:22
+#: patterns/archive-lead.php:25 patterns/archive-standard.php:22
+#: patterns/hidden-404.php:17 patterns/hidden-index-sidebar.php:30
+#: patterns/hidden-index.php:28 patterns/hidden-page-sidebar.php:23
+#: patterns/hidden-page.php:21 patterns/hidden-search.php:26
+#: patterns/hidden-single-sidebar.php:23 patterns/hidden-single.php:21
+#: patterns/page-blog-home.php:34
+msgctxt "Name of the group holding the post title"
+msgid "Post Title"
+msgstr "Título da entrada"
+
+#: patterns/archive-compact.php:17 patterns/archive-full.php:17
+#: patterns/archive-lead.php:24 patterns/archive-standard.php:17
+#: patterns/hidden-index-sidebar.php:25 patterns/hidden-index.php:23
+#: patterns/hidden-search.php:25 patterns/page-blog-home.php:29
+msgctxt "Name of the group wrapping each post in a list"
+msgid "Post Template Wrapper"
+msgstr "Contedor do modelo de entrada"
+
+#: patterns/archive-compact.php:15 patterns/hidden-search.php:23
+msgctxt "Name of the Archive Compact query"
+msgid "Archive Compact"
+msgstr "Arquivo compacto"
+
+#: patterns/archive-compact.php
+msgctxt "Pattern description"
+msgid "The Standard listing without images. Each post shows its title, meta, and an excerpt."
+msgstr "A listaxe estándar sen imaxes. Cada entrada mostra o seu título, meta e un extracto."
+
+#: patterns/archive-compact.php
+msgctxt "Pattern title"
+msgid "Archive Compact"
+msgstr "Arquivo compacto"
+
+#: patterns/archive-columns.php:36 patterns/archive-compact.php:48
+#: patterns/archive-full.php:66 patterns/archive-minimal.php:32
+#: patterns/archive-photographic.php:32 patterns/archive-simple.php:46
+#: patterns/archive-standard.php:52 patterns/hidden-archive-sidebar.php:54
+#: patterns/hidden-index-sidebar.php:74 patterns/hidden-index.php:72
+#: patterns/hidden-search.php:56 patterns/page-blog-home.php:80
+msgctxt "Name of the group wrapping the pagination"
+msgid "Pagination Wrapper"
+msgstr "Contedor da paxinación"
+
+#: patterns/archive-columns.php:31 patterns/archive-compact.php:43
+#: patterns/archive-full.php:61 patterns/archive-lead.php:50
+#: patterns/archive-minimal.php:27 patterns/archive-photographic.php:27
+#: patterns/archive-simple.php:41 patterns/archive-standard.php:47
+#: patterns/hidden-archive-sidebar.php:49 patterns/hidden-index-sidebar.php:69
+#: patterns/hidden-index.php:67 patterns/page-blog-home.php:75
+msgid "No posts have been published in this section yet."
+msgstr "Aínda non se publicou ningunha entrada nesta sección."
+
+#: patterns/archive-columns.php:28 patterns/archive-compact.php:40
+#: patterns/archive-full.php:58 patterns/archive-lead.php:47
+#: patterns/archive-minimal.php:24 patterns/archive-photographic.php:24
+#: patterns/archive-simple.php:38 patterns/archive-standard.php:44
+#: patterns/hidden-archive-sidebar.php:46 patterns/hidden-index-sidebar.php:66
+#: patterns/hidden-index.php:64 patterns/hidden-search.php:48
+#: patterns/page-blog-home.php:72
+msgctxt "Name of the group shown when a query has no results"
+msgid "No Results Wrapper"
+msgstr "Contedor sen resultados"
+
+#: patterns/archive-columns.php:20
+msgctxt "Name of the group holding the post title and meta"
+msgid "Title and Meta"
+msgstr "Título e meta"
+
+#: patterns/archive-columns.php:17
+msgctxt "Name of the group holding the media and content"
+msgid "Media and Content"
+msgstr "Medios e contido"
+
+#: patterns/archive-columns.php:15
+msgctxt "Name of the Archive Columns query"
+msgid "Archive Columns"
+msgstr "Arquivo en columnas"
+
+#: patterns/archive-columns.php
+msgctxt "Pattern description"
+msgid "Featured image beside title and meta in a responsive row. The image takes a fixed width on desktop and the full width on small screens."
+msgstr "Imaxe destacada xunto ao título e a meta nunha fila adaptable. A imaxe ocupa un ancho fixo en ordenador e todo o ancho en pantallas pequenas."
+
+#: patterns/archive-columns.php
+msgctxt "Pattern title"
+msgid "Archive Columns"
+msgstr "Arquivo en columnas"
+
+#: patterns/about-row.php:32 patterns/overlay-profile.php:23
+#: patterns/page-bio.php:22
+msgid "Portrait of the author."
+msgstr "Retrato do autor."
+
+#: patterns/about-row.php:26
+msgid "Nothing here is optimized, scheduled, or sponsored; posts appear when they’re ready and stay up long after the trends move on. The name is borrowed from the oldest placeholder in publishing, and the page tries to live up to it—holding its shape until your own words move in."
+msgstr "Aquí nada está optimizado, programado nin patrocinado; as entradas aparecen cando están listas e quedan moito despois de que pasen as modas. O nome tómase do marcador de posición máis antigo da edición, e a páxina intenta estar á altura: mantén a súa forma ata que cheguen as túas propias palabras."
+
+#: patterns/about-row.php:22
+msgid "This blog belongs to Lorem—teacher by day, keeper of a quiet corner of the web by night. It runs on three sections: essays that take their time, pictures standing in for the hours between posts, and the occasional sound worth pressing play on."
+msgstr "Este blog pertence a Lorem: profesor de día, gardián dun currunchiño tranquilo da web de noite. Funciona con tres seccións: ensaios que se toman o seu tempo, imaxes que ocupan as horas entre entradas e algún son que merece que se prema o play."
+
+#: patterns/about-row.php:18
+msgid "About this blog"
+msgstr "Acerca deste blog"
+
+#: patterns/about-row.php:14
+msgctxt "Name of the about row group"
+msgid "About Row"
+msgstr "Fila Acerca de"
+
+#: patterns/about-row.php
+msgctxt "Pattern description"
+msgid "An about section on an inverted band. The blog’s story runs beside the author’s square portrait, under a fit-text heading."
+msgstr "Unha sección Acerca de nunha banda invertida. A historia do blog corre xunto ao retrato cadrado do autor, baixo un título de texto axustado."
+
+#: patterns/about-row.php
+msgctxt "Pattern title"
+msgid "About Row"
+msgstr "Fila Acerca de"
+
+#: inc/abilities.php:863
+msgid "Hidden patterns are there to fill templates and template parts, not to be inserted on their own."
+msgstr "Os padróns ocultos están para encher modelos e partes de modelo, non para inserirse por si sós."
+
+#: inc/abilities.php:862
+msgid "Each template and template part holds a single Pattern block, and that pattern holds the markup. To change one on this site, save new markup to the template or template part itself."
+msgstr "Cada modelo e parte de modelo contén un único bloque Padrón, e ese padrón contén o marcado. Para cambiar un neste sitio, garda o novo marcado no propio modelo ou parte de modelo."
+
+#: inc/abilities.php:861
+msgid "Style with the presets in this guide, by slug, rather than with literal values. Every style variation redefines the colors, so a literal color keeps the look of one variation under all the others."
+msgstr "Aplica estilos cos predefinidos desta guía, por slug, en vez de con valores literais. Cada variación de estilo redefine as cores, así que unha cor literal mantén o aspecto dunha variación en todas as demais."
+
+#: inc/abilities.php:553
+msgid "How the theme is meant to be built with."
+msgstr "Como se pretende construír o tema."
+
+#: inc/abilities.php:552
+msgid "Guidelines"
+msgstr "Directrices"
+
+#: inc/abilities.php:545
+msgid "What the area is for."
+msgstr "Para que serve a área."
+
+#: inc/abilities.php:540
+msgid "The human-readable area label."
+msgstr "A etiqueta da área legible por persoas."
+
+#: inc/abilities.php:535
+msgid "The template part area slug."
+msgstr "O slug da área da parte de modelo."
+
+#: inc/abilities.php:530
+msgid "The areas a template part can belong to on this site."
+msgstr "As áreas ás que pode pertencer unha parte de modelo neste sitio."
+
+#: inc/abilities.php:529
+msgid "Template Part Areas"
+msgstr "Áreas da parte do modelo"
+
+#: inc/abilities.php:523
+msgid "Whether the template part has a saved customization on this site."
+msgstr "Se a parte de modelo ten unha personalización gardada neste sitio."
+
+#: inc/abilities.php:518
+msgid "The pattern slug when the template part markup is a single Pattern block, otherwise null. A customized template part can still reference a pattern."
+msgstr "O slug do padrón cando o marcado da parte de modelo é un único bloque Padrón; se non, null. Unha parte de modelo personalizada aínda pode referenciar un padrón."
+
+#: inc/abilities.php:513
+msgid "The template part area, such as header, footer, or uncategorized, or null when the part has no area term."
+msgstr "A área da parte de modelo, como header, footer ou uncategorized, ou null cando a parte non ten termo de área."
+
+#: inc/abilities.php:512 inc/abilities.php:534
+msgid "Area"
+msgstr "Área"
+
+#: inc/abilities.php:508
+msgid "The template part title."
+msgstr "O título da parte de modelo."
+
+#: inc/abilities.php:503
+msgid "The template part slug."
+msgstr "O slug da parte de modelo."
+
+#: inc/abilities.php:498
+msgid "The template parts available on the site, including theme parts and any customized copies, with their area and the pattern each delegates to when its markup is a single Pattern block."
+msgstr "As partes de modelo dispoñibles no sitio, incluídas as partes do tema e as copias personalizadas, coa súa área e o padrón ao que delega cada unha cando o seu marcado é un único bloque Padrón."
+
+#: inc/abilities.php:497
+msgid "Template Parts"
+msgstr "Partes de modelo"
+
+#: inc/abilities.php:490
+msgid "Post types the template applies to. Omitted when empty."
+msgstr "Tipos de contido aos que se aplica o modelo. Omítese cando está baleiro."
+
+#: inc/abilities.php:484
+msgid "Whether the template has a saved customization on this site."
+msgstr "Se o modelo ten unha personalización gardada neste sitio."
+
+#: inc/abilities.php:483 inc/abilities.php:522
+msgid "Customized"
+msgstr "Personalizado"
+
+#: inc/abilities.php:479
+msgid "The pattern slug when the template markup is a single Pattern block, otherwise null. A customized template can still reference a pattern."
+msgstr "O slug do padrón cando o marcado do modelo é un único bloque Padrón; se non, null. Un modelo personalizado aínda pode referenciar un padrón."
+
+#: inc/abilities.php:478 inc/abilities.php:517
+msgid "Pattern"
+msgstr "Padrón"
+
+#: inc/abilities.php:474
+msgid "The template description."
+msgstr "A descrición do modelo."
+
+#: inc/abilities.php:469
+msgid "The template title."
+msgstr "O título do modelo."
+
+#: inc/abilities.php:464
+msgid "The template slug."
+msgstr "O slug do modelo."
+
+#: inc/abilities.php:459
+msgid "The block templates available on the site, including theme templates and any customized copies, with the pattern each delegates to when its markup is a single Pattern block."
+msgstr "Os modelos de bloques dispoñibles no sitio, incluídos os modelos do tema e as copias personalizadas, co padrón ao que delega cada un cando o seu marcado é un único bloque Padrón."
+
+#: inc/abilities.php:458
+msgid "Templates"
+msgstr "Modelos"
+
+#: inc/abilities.php:452
+msgid "Whether the pattern is excluded from the inserter. Hidden does not mean private; these patterns typically fill templates and template parts."
+msgstr "Se o padrón está excluído do inseridor. Oculto non significa privado; estes padróns adoitan encher modelos e partes de modelo."
+
+#: inc/abilities.php:451
+msgid "Hidden"
+msgstr "Oculto"
+
+#: inc/abilities.php:446
+msgid "Limits which post types the pattern is available for. Omitted when empty."
+msgstr "Limita os tipos de contido para os que está dispoñible o padrón. Omítese cando está baleiro."
+
+#: inc/abilities.php:445 inc/abilities.php:489
+msgid "Post Types"
+msgstr "Tipos de contido"
+
+#: inc/abilities.php:439
+msgid "Template types this pattern is meant to fill. Omitted when empty."
+msgstr "Tipos de modelo que este padrón pretende encher. Omítese cando está baleiro."
+
+#: inc/abilities.php:438
+msgid "Template Types"
+msgstr "Tipos de modelo"
+
+#: inc/abilities.php:432
+msgid "Block types this pattern is associated with, such as for the block transformer. Omitted when empty."
+msgstr "Tipos de bloque coos que se asocia este padrón, como para o transformador de bloques. Omítese cando está baleiro."
+
+#: inc/abilities.php:425
+msgid "Pattern categories for the inserter."
+msgstr "Categorías de padróns para o inseridor."
+
+#: inc/abilities.php:424 patterns/hidden-sidebar.php:16
+msgid "Categories"
+msgstr "Categorías"
+
+#: inc/abilities.php:419
+msgid "The pattern description."
+msgstr "A descrición do padrón."
+
+#: inc/abilities.php:418 inc/abilities.php:473 inc/abilities.php:544
+msgid "Description"
+msgstr "Descrición"
+
+#: inc/abilities.php:414
+msgid "The pattern title."
+msgstr "O título do padrón."
+
+#: inc/abilities.php:409
+msgid "The pattern slug."
+msgstr "O slug do padrón."
+
+#: inc/abilities.php:404
+msgid "The patterns registered by the active theme, without their markup, which is at /wp/v2/block-patterns/patterns. Includes both insertable patterns and hidden ones that fill templates and template parts. Optional fields (blockTypes, templateTypes, postTypes) are omitted when empty."
+msgstr "Os padróns rexistrados polo tema activo, sen o seu marcado, que está en /wp/v2/block-patterns/patterns. Inclúe tanto os padróns inseribles como os ocultos que enchen modelos e partes de modelo. Os campos opcionais (blockTypes, templateTypes, postTypes) omítense cando están baleiros."
+
+#: inc/abilities.php:403
+msgid "Patterns"
+msgstr "Padróns"
+
+#: inc/abilities.php:396
+msgid "The block names this style can be applied to."
+msgstr "Os nomes de bloque aos que se pode aplicar este estilo."
+
+#: inc/abilities.php:395 inc/abilities.php:431
+msgid "Block Types"
+msgstr "Tipos de bloque"
+
+#: inc/abilities.php:390
+msgid "The CSS class to add to the block, such as is-style-outline."
+msgstr "A clase CSS que engadir ao bloque, como is-style-outline."
+
+#: inc/abilities.php:389
+msgid "Class Name"
+msgstr "Nome da clase"
+
+#: inc/abilities.php:385
+msgid "The human-readable block style label."
+msgstr "A etiqueta legible por persoas do estilo de bloque."
+
+#: inc/abilities.php:384 inc/abilities.php:539
+msgid "Label"
+msgstr "Etiqueta"
+
+#: inc/abilities.php:380
+msgid "The block style slug."
+msgstr "O slug do estilo de bloque."
+
+#: inc/abilities.php:375
+msgid "The block styles registered on this site, beyond the ones blocks define themselves. Add className to a block of one of the blockTypes to apply it."
+msgstr "Os estilos de bloque rexistrados neste sitio, ademais dos que os propios bloques definen. Engade className a un bloque dun dos blockTypes para aplicalo."
+
+#: inc/abilities.php:374
+msgid "Block Styles"
+msgstr "Estilos de bloque"
+
+#: inc/abilities.php:367
+msgid "Style property names the variation sets on each block, keyed by block name."
+msgstr "Nomes das propiedades de estilo que a variación establece en cada bloque, indexados polo nome do bloque."
+
+#: inc/abilities.php:366
+msgid "Blocks"
+msgstr "Bloques"
+
+#: inc/abilities.php:353
+msgid "Palette colors the variation sets, keyed by slug."
+msgstr "Cores da paleta que establece a variación, indexadas por slug."
+
+#: inc/abilities.php:347
+msgid "The style variation title."
+msgstr "O título da variación de estilo."
+
+#: inc/abilities.php:346 inc/abilities.php:413 inc/abilities.php:468
+#: inc/abilities.php:507
+msgid "Title"
+msgstr "Título"
+
+#: inc/abilities.php:342
+msgid "The style variations available for this theme. Each item lists only what that variation changes: colorScheme and colors for the palette, bodyFont and headingFont for the fonts, and blocks for the style properties it sets on each block. Optional fields are omitted when the variation does not change them. Their full data is at /wp/v2/global-styles/themes/{stylesheet}/variations."
+msgstr "As variacións de estilo dispoñibles para este tema. Cada elemento enumera só o que cambia esa variación: colorScheme e colors para a paleta, bodyFont e headingFont para as tipografías, e blocks para as propiedades de estilo que establece en cada bloque. Os campos opcionais omítense cando a variación non os cambia. Os seus datos completos están en /wp/v2/global-styles/themes/{stylesheet}/variations."
+
+#: inc/abilities.php:341
+msgid "Style Variations"
+msgstr "Variacións de estilo"
+
+#: inc/abilities.php:334
+msgid "The wide-aligned content width, or null when unset."
+msgstr "O ancho do contido con aliñamento amplo, ou null se non está establecido."
+
+#: inc/abilities.php:333
+msgid "Wide Size"
+msgstr "Tamaño amplo"
+
+#: inc/abilities.php:329
+msgid "The default content width, or null when unset."
+msgstr "O ancho do contido por defecto, ou null se non está establecido."
+
+#: inc/abilities.php:328
+msgid "Content Size"
+msgstr "Tamaño do contido"
+
+#: inc/abilities.php:324
+msgid "The width of the content, and of wide-aligned blocks."
+msgstr "O ancho do contido e dos bloques con aliñamento amplo."
+
+#: inc/abilities.php:323
+msgid "Layout"
+msgstr "Deseño"
+
+#: inc/abilities.php:317
+msgid "The CSS spacing size value."
+msgstr "O valor CSS do tamaño de espazado."
+
+#: inc/abilities.php:312
+msgid "The spacing scale from the theme, then any custom sizes. Not sorted by size. The name is omitted when a preset does not set one."
+msgstr "A escala de espazado do tema, seguida dos tamaños personalizados. Non está ordenada por tamaño. O nome omítese cando un predefinido non o establece."
+
+#: inc/abilities.php:311
+msgid "Spacing"
+msgstr "Espazado"
+
+#: inc/abilities.php:302
+msgid "The CSS font-size value."
+msgstr "O valor CSS de font-size."
+
+#: inc/abilities.php:301 inc/abilities.php:316
+msgid "Size"
+msgstr "Tamaño"
+
+#: inc/abilities.php:297
+msgid "The font size presets from the theme, then any custom sizes. Not sorted by size. The name is omitted when a preset does not set one."
+msgstr "Os tamaños de tipografía predefinidos do tema, seguidos dos tamaños personalizados. Non están ordenados por tamaño. O nome omítese cando un predefinido non o establece."
+
+#: inc/abilities.php:296
+msgid "Font Sizes"
+msgstr "Tamaños de tipografía"
+
+#: inc/abilities.php:291
+msgid "The CSS font-family value."
+msgstr "O valor CSS de font-family."
+
+#: inc/abilities.php:290
+msgid "Font Family"
+msgstr "Familia tipográfica"
+
+#: inc/abilities.php:286
+msgid "The font family presets from the theme and any added on the site. The name is omitted when a preset does not set one."
+msgstr "As familias tipográficas predefinidas do tema e as engadidas no sitio. O nome omítese cando un predefinido non o establece."
+
+#: inc/abilities.php:285
+msgid "Font Families"
+msgstr "Familias tipográficas"
+
+#: inc/abilities.php:281
+msgid "The blocks set in another font than body text, such as buttons, navigation and post meta, grouped by font family slug or literal value."
+msgstr "Os bloques que usan unha tipografía distinta da do texto do corpo, como botóns, navegación e metadatos das entradas, agrupados polo slug da familia tipográfica ou polo valor literal."
+
+#: inc/abilities.php:280
+msgid "Block Fonts"
+msgstr "Tipografías dos bloques"
+
+#: inc/abilities.php:276 inc/abilities.php:362
+msgid "Heading Font"
+msgstr "Tipografía dos títulos"
+
+#: inc/abilities.php:272 inc/abilities.php:358
+msgid "Body Font"
+msgstr "Tipografía do corpo"
+
+#: inc/abilities.php:267
+msgid "Typography"
+msgstr "Tipografía"
+
+#: inc/abilities.php:260
+msgid "The two colors in the duotone filter."
+msgstr "As dúas cores do filtro bicolor."
+
+#: inc/abilities.php:254
+msgid "The duotone filter presets from the theme and any added on the site."
+msgstr "Os filtros bicolor predefinidos do tema e os engadidos no sitio."
+
+#: inc/abilities.php:253
+msgid "Duotone"
+msgstr "Bicolor"
+
+#: inc/abilities.php:248
+msgid "The CSS gradient value."
+msgstr "O valor CSS do gradiente."
+
+#: inc/abilities.php:247
+msgid "Gradient"
+msgstr "Gradiente"
+
+#: inc/abilities.php:243
+msgid "The gradient presets from the theme and any added on the site."
+msgstr "Os gradientes predefinidos do tema e os engadidos no sitio."
+
+#: inc/abilities.php:268
+msgid "The font families of body text and headings, the blocks that use another family, and the font family and font size presets. Font values are preset slugs, literal font-family values, or null. headingFont falls back to bodyFont when headings do not set their own family. Font size presets list theme sizes first, then any custom sizes; they are not sorted by size."
+msgstr "As familias tipográficas do texto do corpo e dos títulos, os bloques que usan outra familia, e os predefinidos de familia tipográfica e de tamaño de tipografía. Os valores de tipografía son slugs predefinidos, valores literais de font-family ou null. headingFont usa bodyFont cando os títulos non establecen a súa propia familia. Os predefinidos de tamaño de tipografía enumeran primeiro os tamaños do tema e despois os personalizados; non están ordenados por tamaño."
+
+#: inc/abilities.php:242
+msgid "Gradients"
+msgstr "Gradientes"
+
+#: inc/abilities.php:238
+msgid "Whether the active palette is light or dark."
+msgstr "Indica se a paleta activa é clara ou escura."
+
+#: inc/abilities.php:230
+msgid "The theme stylesheet slug."
+msgstr "O slug da folla de estilos do tema."
+
+#: inc/abilities.php:229
+msgid "Stylesheet"
+msgstr "Folla de estilos"
+
+#: inc/abilities.php:225
+msgid "The active theme name."
+msgstr "O nome do tema activo."
+
+#: inc/abilities.php:220
+msgid "The active theme. Its stylesheet is the one to use in REST routes such as /wp/v2/global-styles/themes/{stylesheet}."
+msgstr "O tema activo. A súa folla de estilos é a que se debe usar nas rutas REST como /wp/v2/global-styles/themes/{stylesheet}."
+
+#: inc/abilities.php:219
+msgid "Theme"
+msgstr "Tema"
+
+#: inc/abilities.php:210
+msgid "A font family preset slug, a literal font-family value, or null when unset. headingFont falls back to bodyFont when headings do not set their own family."
+msgstr "O slug dun predefinido de familia tipográfica, un valor literal de font-family ou null se non está establecido. headingFont usa bodyFont cando os títulos non establecen a súa propia familia."
+
+#: inc/abilities.php:203
+msgid "What the color is for. Present only for theme palette colors with a known role."
+msgstr "Para que serve a cor. Só está presente nas cores da paleta do tema cun perfil coñecido."
+
+#: inc/abilities.php:202
+msgid "Role"
+msgstr "Perfil"
+
+#: inc/abilities.php:196
+msgid "The CSS color value."
+msgstr "O valor CSS da cor."
+
+#: inc/abilities.php:195
+msgid "Color"
+msgstr "Cor"
+
+#: inc/abilities.php:191
+msgid "The color palette from the theme and any colors added on the site, with what each theme color is for. Every style variation redefines the same slugs. The role field is omitted for colors that have no known role."
+msgstr "A paleta de cores do tema e as cores engadidas no sitio, co uso de cada cor do tema. Cada variación de estilo redefine os mesmos slugs. O campo role omítese nas cores sen un perfil coñecido."
+
+#: inc/abilities.php:190 inc/abilities.php:259 inc/abilities.php:352
+msgid "Colors"
+msgstr "Cores"
+
+#: inc/abilities.php:179 inc/abilities.php:224 inc/abilities.php:379
+msgid "Name"
+msgstr "Nome"
+
+#: inc/abilities.php:175
+msgid "The preset slug."
+msgstr "O slug do predefinido."
+
+#: inc/abilities.php:174 inc/abilities.php:408 inc/abilities.php:463
+#: inc/abilities.php:502
+msgid "Slug"
+msgstr "Slug"
+
+#: inc/abilities.php:169
+msgid "The human-readable preset name. Omitted when the preset does not set one."
+msgstr "O nome lexible do predefinido. Omítese cando o predefinido non o establece."
+
+#: inc/abilities.php:168
+msgid "The human-readable preset name."
+msgstr "O nome lexible do predefinido."
+
+#: inc/abilities.php:145
+msgid "Whether the palette is light or dark."
+msgstr "Indica se a paleta é clara ou escura."
+
+#: inc/abilities.php:144
+msgid "Color Scheme"
+msgstr "Esquema de cor"
+
+#: inc/abilities.php:136
+msgid "A font family preset slug, a literal font-family value, or null when unset."
+msgstr "O slug dun predefinido de familia tipográfica, un valor literal de font-family ou null se non está establecido."
+
+#: inc/abilities.php:83
+msgid "Faint, translucent lines, such as borders, list markers and table rules. Not for text."
+msgstr "Liñas tenues e translúcidas, como bordos, marcadores de lista e regras de táboa. Non para texto."
+
+#: inc/abilities.php:82
+msgid "A subtle, translucent wash behind quotes, tags and table headers. It works on any background; keep Contrast text on it."
+msgstr "Un fondo sutil e translúcido detrás de citas, etiquetas e cabeceiras de táboa. Funciona sobre calquera fondo; mantén nel o texto Contraste."
+
+#: inc/abilities.php:81
+msgid "The strongest contrast with the background, not an accent: hover states, and the background of inverted sections such as the navigation overlay, with Base for the text."
+msgstr "O maior contraste co fondo, non un acento: estados ao pasar o cursor e o fondo de seccións invertidas, como a superposición da navegación, con Base para o texto."
+
+#: inc/abilities.php:80
+msgid "An accent for small highlights. The theme uses it only for the arrival bar. Links and buttons use Contrast, not this. Use it sparingly."
+msgstr "Un acento para pequenos destacados. O tema só o usa na barra de chegada. As ligazóns e os botóns usan Contraste, non este. Úsao con moderación."
+
+#: inc/abilities.php:79
+msgid "Body text, headings, links and buttons, on Base. It can be translucent, so on any other background use Strong Contrast."
+msgstr "Texto do corpo, títulos, ligazóns e botóns, sobre Base. Pode ser translúcido, así que sobre calquera outro fondo usa Contraste forte."
+
+#: inc/abilities.php:78
+msgid "The page background."
+msgstr "O fondo da páxina."
+
+#: inc/abilities.php:38
+msgid "Optional. Sections to return. When omitted or empty, returns the basic design sections (theme, colorScheme, colors, gradients, duotone, typography, spacing, layout, guidelines). When set, returns only the listed sections. Every section name in the enum is valid, including larger lists such as patterns, templates, template parts, template part areas, block styles, and style variations."
+msgstr "Opcional. Seccións que devolver. Se se omite ou está baleiro, devolve as seccións de deseño básicas (theme, colorScheme, colors, gradients, duotone, typography, spacing, layout, guidelines). Se se establece, devolve só as seccións enumeradas. Todos os nomes de sección da enumeración son válidos, incluídas listas máis grandes como padróns, modelos, partes de modelo, áreas de partes de modelo, estilos de bloque e variacións de estilo."
+
+#: inc/abilities.php:37
+msgid "Fields"
+msgstr "Campos"
+
+#: inc/abilities.php:30
+msgid "Returns the design guide of the Ipsum theme, read from the site as it is now. By default returns the basic design sections: the active theme, whether the palette is light or dark, the color palette and what each color is for, gradients, duotone, typography, spacing, layout widths, and guidelines. Pass fields to request specific sections, including larger lists such as style variations, block styles, patterns, templates, template parts, and template part areas. Read it before building pages, templates or styles."
+msgstr "Devolve a guía de deseño do tema Ipsum, lida do sitio tal e como está agora. Por defecto devolve as seccións de deseño básicas: o tema activo, se a paleta é clara ou escura, a paleta de cores e para que serve cada cor, gradientes, bicolor, tipografía, espazado, anchos de deseño e pautas. Pasa fields para solicitar seccións concretas, incluídas listas máis grandes como variacións de estilo, estilos de bloque, padróns, modelos, partes de modelo e áreas de partes de modelo. Léa antes de crear páxinas, modelos ou estilos."
+
+#: inc/abilities.php:29
+msgid "Get Design Guide"
+msgstr "Obter a guía de deseño"
+
+#: functions.php:314
+msgctxt "Block style label"
+msgid "Row Hover"
+msgstr "Fila ao pasar o cursor"
+
+#: functions.php:291
+msgctxt "Block style label"
+msgid "Outline"
+msgstr "Contorno"
+
+#: functions.php:267
+msgctxt "Block style label"
+msgid "Pinned to Bottom"
+msgstr "Fixado abaixo"
+
+#: functions.php:252
+msgctxt "Block style label"
+msgid "Sharp"
+msgstr "Nítido"
+
+#: functions.php:243
+msgctxt "Block style label"
+msgid "Evening"
+msgstr "Serán"
+
+#: functions.php:190
+msgid "Layouts for post formats, like audio and link posts."
+msgstr "Estruturas para formatos de entrada, como entradas de audio e de ligazóns."
+
+#: functions.php:189
+msgctxt "Block pattern category"
+msgid "Post formats"
+msgstr "Formatos de entrada"
+
+#: functions.php:182
+msgid "Full page layouts, ready to be applied to a page."
+msgstr "Estruturas de páxina completa, listas para aplicar a unha páxina."
+
+#: functions.php:181
+msgctxt "Block pattern category"
+msgid "Pages"
+msgstr "Páxinas"
+
+#: functions.php:162
+msgid "Displays post archives beside a sidebar with categories and recent posts."
+msgstr "Amosa os arquivos de entradas xunto a unha barra lateral con categorías e entradas recentes."
+
+#: functions.php:161
+msgctxt "Template name"
+msgid "All Archives Sidebar"
+msgstr "Todos os arquivos con barra lateral"
+
+#: functions.php:158
+msgid "Displays the latest posts beside a sidebar with categories and recent posts."
+msgstr "Amosa as últimas entradas xunto a unha barra lateral con categorías e entradas recentes."
+
+#: functions.php:157
+msgctxt "Template name"
+msgid "Index Sidebar"
+msgstr "Índice con barra lateral"
+
+#: functions.php:135
+msgid "Comments call to action"
+msgstr "Chamada á acción dos comentarios"
+
+#: functions.php:116
+msgid "Be the first to comment"
+msgstr "Sé a primeira persoa en comentar"
+
+#. translators: %s: Post title.
+#: functions.php:113
+msgid "Be the first to comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "Sé a primeira persoa en comentar<span class=\"screen-reader-text\"> en %s</span>"
+
+#: functions.php:108 patterns/archive-full.php:47
+#: patterns/hidden-index-sidebar.php:55 patterns/hidden-index.php:53
+#: patterns/page-blog-home.php:61
+msgid "Join the conversation"
+msgstr "Únete á conversa"
+
+#. translators: %s: Post title.
+#: functions.php:105
+msgid "Join the conversation<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "Únete á conversa<span class=\"screen-reader-text\"> en %s</span>"
+
+#. Author URI of the theme
+#: style.css patterns/footer-centered.php:29 patterns/footer-social.php:36
+#: patterns/footer-subscribe.php:41 patterns/footer-wide.php:23
+#: patterns/footer.php:23
+#, gp-priority: low
+msgid "https://wordpress.org"
+msgstr "https://wordpress.org"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "the WordPress team"
+msgstr "o equipo de WordPress"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/ipsum/"
+msgstr "https://wordpress.org/themes/ipsum/"
